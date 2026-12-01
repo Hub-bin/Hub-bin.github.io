@@ -23,8 +23,8 @@ request:
   user_agent: "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
 
 prefilter:
-  # 단순 짤방(이미지 1~2장 + 한 줄 캡션)을 걸러내고 스토리·정보형 글 위주로 선별
-  min_body_chars: 160
+  # 단순 짤방(0~50자 한 줄 캡션)을 걸러내고 스토리·이슈 소재 글 위주로 선별
+  min_body_chars: 70
   max_images_for_short_text: 8
   short_text_threshold: 350
   # 저작권/애드센스 정책 위반 가능성이 높은 키워드 1차 차단

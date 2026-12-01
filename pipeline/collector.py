@@ -26,6 +26,7 @@ from db import (
     insert_article,
     load_config,
     resolve_repo_path,
+    similar_title_exists,
 )
 
 BASE_HOST = "https://gall.dcinside.com"
@@ -256,7 +257,7 @@ def collect(
 
                     if item.recommends < min_rec or item.views < min_views:
                         continue
-                    if article_exists(conn, item.gallery_id, item.post_no):
+                    if article_exists(conn, item.gallery_id, item.post_no) or similar_title_exists(conn, item.title):
                         stats["skipped_existing"] += 1
                         continue
 

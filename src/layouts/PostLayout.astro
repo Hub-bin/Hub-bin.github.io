@@ -1,4 +1,5 @@
 ---
+import type { MarkdownHeading } from 'astro';
 import BaseLayout from './BaseLayout.astro';
 import AdSlot from '../components/AdSlot.astro';
 import PostCard from '../components/PostCard.astro';
@@ -9,10 +10,13 @@ import { formatKoreanDate, toUrlSlug, withBase } from '../lib/url';
 
 interface Props {
   post: BlogPost;
+  headings?: MarkdownHeading[];
+  newerPost?: BlogPost | null;
+  olderPost?: BlogPost | null;
   relatedPosts: BlogPost[];
 }
 
-const { post, relatedPosts } = Astro.props;
+const { post, headings = [], newerPost = null, olderPost = null, relatedPosts } = Astro.props;
 const {
   title,
   description,
@@ -26,6 +30,7 @@ const {
   sourceNote,
 } = post.data;
 
+const tocItems = headings.filter((h) => h.depth === 2 || h.depth === 3);
 const minutes = estimateReadingMinutes(post.body, readingMinutes);
 const canonicalUrl = new URL(Astro.url.pathname, Astro.site ?? Astro.url.origin).toString();
 const imageUrl = heroImage
@@ -90,7 +95,20 @@ const articleJsonLd = {
         </figure>
       )}
 
-      <AdSlot slot={import.meta.env.PUBLIC_ADSENSE_SLOT_TOP || ''} />
+      {tocItems.length >= 2 && (
+        <nav class="toc-box" aria-label="목차">
+          <div class="toc-title">이 글의 목차</div>
+          <ol>
+            {tocItems.map((item) => (
+              <li class={item.depth === 3 ? 'toc-sub' : ''}>
+                <a href={`#${item.slug}`}>{item.text}</a>
+              </li>
+            ))}
+          </ol>
+        </nav>
+      )}
+
+      <AdSlot slot={import.meta.env.PUBLIC_ADSENSE_SLOT_TOP || ''} format="fluid" layout="in-article" />
 
       <div class="prose">
         <slot />
@@ -106,17 +124,43 @@ const articleJsonLd = {
         </aside>
       )}
 
-      {tags.length > 0 && (
-        <div class="tag-list" aria-label="태그">
-          {tags.map((tag) => (
-            <a href={withBase(`/tags/${toUrlSlug(tag)}/`)} class="tag-chip">
-              #{tag}
-            </a>
-          ))}
-        </div>
-      )}
+      <div class="article-actions">
+        {tags.length > 0 && (
+          <div class="tag-list" style="margin-top: 0;" aria-label="태그">
+            {tags.map((tag) => (
+              <a href={withBase(`/tags/${toUrlSlug(tag)}/`)} class="tag-chip">
+                #{tag}
+              </a>
+            ))}
+          </div>
+        )}
+        <button type="button" id="copy-link-btn" class="share-btn">
+          링크 복사
+        </button>
+      </div>
 
       <AdSlot slot={import.meta.env.PUBLIC_ADSENSE_SLOT_BOTTOM || ''} />
+
+      {(newerPost || olderPost) && (
+        <nav class="prev-next-nav" aria-label="이전 및 다음 게시물">
+          {olderPost ? (
+            <a href={withBase(`/posts/${olderPost.id}/`)} class="prev-next-card">
+              <span class="prev-next-label">← 이전 이야기</span>
+              <strong>{olderPost.data.title}</strong>
+            </a>
+          ) : (
+            <div />
+          )}
+          {newerPost ? (
+            <a href={withBase(`/posts/${newerPost.id}/`)} class="prev-next-card prev-next-right">
+              <span class="prev-next-label">다음 이야기 →</span>
+              <strong>{newerPost.data.title}</strong>
+            </a>
+          ) : (
+            <div />
+          )}
+        </nav>
+      )}
     </article>
 
     {relatedPosts.length > 0 && (
@@ -130,4 +174,19 @@ const articleJsonLd = {
       </section>
     )}
   </div>
+
+  <script is:inline>
+    const copyBtn = document.getElementById('copy-link-btn');
+    copyBtn?.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(window.location.href);
+        copyBtn.textContent = '복사 완료!';
+        setTimeout(() => {
+          copyBtn.textContent = '링크 복사';
+        }, 1800);
+      } catch {
+        copyBtn.textContent = '복사 실패';
+      }
+    });
+  </script>
 </BaseLayout>

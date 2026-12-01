@@ -5,22 +5,35 @@ import { getPublishedPosts, getRelatedPosts, type BlogPost } from '../../lib/pos
 
 export async function getStaticPaths() {
   const posts = await getPublishedPosts();
-  return posts.map((post) => ({
+  return posts.map((post, index) => ({
     params: { slug: post.id },
-    props: { post, allPosts: posts },
+    props: {
+      post,
+      allPosts: posts,
+      newerPost: index > 0 ? posts[index - 1] : null,
+      olderPost: index < posts.length - 1 ? posts[index + 1] : null,
+    },
   }));
 }
 
 interface Props {
   post: BlogPost;
   allPosts: BlogPost[];
+  newerPost: BlogPost | null;
+  olderPost: BlogPost | null;
 }
 
-const { post, allPosts } = Astro.props;
-const { Content } = await render(post);
+const { post, allPosts, newerPost, olderPost } = Astro.props;
+const { Content, headings } = await render(post);
 const relatedPosts = getRelatedPosts(post, allPosts, 3);
 ---
 
-<PostLayout post={post} relatedPosts={relatedPosts}>
+<PostLayout
+  post={post}
+  headings={headings}
+  newerPost={newerPost}
+  olderPost={olderPost}
+  relatedPosts={relatedPosts}
+>
   <Content />
 </PostLayout>

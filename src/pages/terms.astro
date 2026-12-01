@@ -1,0 +1,46 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { CONTACT_EMAIL, SITE_TITLE } from '../lib/site';
+---
+
+<BaseLayout title="이용약관" description={`${SITE_TITLE}의 서비스 이용약관 및 저작권·면책 안내입니다.`}>
+  <div class="article-container">
+    <article class="page-card prose">
+      <h1>이용약관</h1>
+      <p>
+        본 약관은 {SITE_TITLE}(이하 "본 사이트")가 제공하는 모든 정보 콘텐츠의 열람 및 이용에 관한
+        기본 사항을 규정합니다.
+      </p>
+
+      <h2>1. 콘텐츠의 성격 및 면책 고지</h2>
+      <ul>
+        <li>
+          본 사이트의 모든 게시물은 공개된 화제와 자료를 바탕으로 정보 제공 및 교양 목적으로
+          작성되었습니다.
+        </li>
+        <li>
+          법률·의료·금융·투자 등 전문 판단이 필요한 영역의 글은 일반적인 배경지식을 설명하기 위한
+          것이며, 개별 사안에 대한 전문적 자문을 대체하지 않습니다.
+        </li>
+        <li>
+          최신 사실 확인을 위해 노력하고 있으나, 시간 경과에 따라 일부 통계나 제도가 변경될 수
+          있습니다.
+        </li>
+      </ul>
+
+      <h2>2. 저작권 및 인용</h2>
+      <p>
+        본 사이트가 직접 작성한 문장·구성 및 자체 제작 일러스트의 저작권은 본 사이트에 있습니다.
+        인용 시에는 출처와 링크를 명시해 주셔야 하며, 무단 전재 및 재배포를 금합니다. 본문에 포함된
+        외부 사진은 Public Domain 및 Creative Commons 등 재사용이 허용된 라이선스 자료만 사용하며
+        원저작자와 라이선스를 함께 표기합니다.
+      </p>
+
+      <h2>3. 권리 침해 신고 및 정정 요청</h2>
+      <p>
+        게시물 내용 중 사실과 다르거나 권리 침해 소지가 있는 부분은{' '}
+        <strong>{CONTACT_EMAIL}</strong> 로 알려주시면 확인 후 신속하게 수정 또는 삭제 조치합니다.
+      </p>
+    </article>
+  </div>
+</BaseLayout>

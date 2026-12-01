@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import re
 import sqlite3
 from datetime import datetime, timezone
 from pathlib import Path
@@ -69,12 +70,35 @@ def init_db(db_path: Path) -> None:
         conn.commit()
 
 
+GALLERY_TAG_RE = re.compile(r"^\s*(?:\[[^\]]+\]\s*)+")
+LEADING_MEME_PREFIX_RE = re.compile(r"^(?:싱글벙글|훌쩍훌쩍|치킨치킨|순애순애)\s*")
+
+
+def normalize_title_key(title: str) -> str:
+    """갤러리 말머리([싱갤] 등)와 공백·기호를 제거해 교차 중복 판별 키를 만듭니다."""
+    cleaned = GALLERY_TAG_RE.sub("", title or "").strip()
+    cleaned = LEADING_MEME_PREFIX_RE.sub("", cleaned).strip()
+    cleaned = re.sub(r"[^0-9a-zA-Z가-힣]+", "", cleaned).lower()
+    return cleaned
+
+
 def article_exists(conn: sqlite3.Connection, gallery_id: str, post_no: str) -> bool:
     row = conn.execute(
         "SELECT 1 FROM articles WHERE gallery_id = ? AND post_no = ?",
         (gallery_id, str(post_no)),
     ).fetchone()
     return row is not None
+
+
+def similar_title_exists(conn: sqlite3.Connection, title: str) -> bool:
+    target = normalize_title_key(title)
+    if len(target) < 6:
+        return False
+    rows = conn.execute("SELECT title FROM articles ORDER BY id DESC LIMIT 400").fetchall()
+    for row in rows:
+        if normalize_title_key(row["title"]) == target:
+            return True
+    return False
 
 
 def insert_article(conn: sqlite3.Connection, data: dict[str, Any]) -> int | None:

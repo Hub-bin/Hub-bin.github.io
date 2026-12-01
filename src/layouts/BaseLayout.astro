@@ -3,6 +3,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import {
   ADSENSE_CLIENT_ID,
+  GA_MEASUREMENT_ID,
   GOOGLE_SITE_VERIFICATION,
   SITE_DESCRIPTION,
   SITE_LANG,
@@ -102,6 +103,23 @@ const structuredData = jsonLd ?? defaultJsonLd;
         src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT_ID}`}
         crossorigin="anonymous"
       />
+    )}
+
+    {GA_MEASUREMENT_ID && (
+      <>
+        <script async src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`} />
+        <script
+          is:inline
+          define:vars={{ gaId: GA_MEASUREMENT_ID }}
+        >
+          window.dataLayer = window.dataLayer || [];
+          function gtag() {
+            window.dataLayer.push(arguments);
+          }
+          gtag('js', new Date());
+          gtag('config', gaId);
+        </script>
+      </>
     )}
   </head>
   <body>

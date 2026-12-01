@@ -1,0 +1,101 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getPublishedPosts } from '../lib/posts';
+import { CATEGORIES, SITE_TITLE } from '../lib/site';
+import { formatKoreanDate, toUrlSlug, withBase } from '../lib/url';
+
+const posts = await getPublishedPosts();
+---
+
+<BaseLayout
+  title="아카이브 · 검색"
+  description={`${SITE_TITLE}에 발행된 모든 이야기를 키워드와 카테고리로 빠르게 찾아보세요.`}
+>
+  <div class="container">
+    <section class="archive-header">
+      <h1>아카이브 · 검색</h1>
+      <p>지금까지 서재에 담긴 총 {posts.length}편의 이야기를 제목·태그·카테고리로 바로 찾을 수 있습니다.</p>
+      <div class="search-box">
+        <input
+          id="archive-search"
+          type="search"
+          placeholder="검색어를 입력하세요 (예: 크리스마스, 아타리, 치킨, 합의금)..."
+          aria-label="게시물 검색"
+          autocomplete="off"
+        />
+      </div>
+      <div class="pill-row" style="margin-bottom: 0;">
+        <button type="button" class="pill active" data-cat-filter="all">전체 ({posts.length})</button>
+        {CATEGORIES.map((cat) => {
+          const cnt = posts.filter((p) => p.data.category === cat).length;
+          return cnt > 0 ? (
+            <button type="button" class="pill" data-cat-filter={cat}>
+              {cat} ({cnt})
+            </button>
+          ) : null;
+        })}
+      </div>
+    </section>
+
+    <div id="archive-list" class="archive-list">
+      {posts.map((post) => (
+        <article
+          class="archive-row"
+          data-title={post.data.title.toLowerCase()}
+          data-desc={post.data.description.toLowerCase()}
+          data-category={post.data.category}
+          data-tags={post.data.tags.join(' ').toLowerCase()}
+        >
+          <div class="archive-row-meta">
+            <a href={withBase(`/category/${toUrlSlug(post.data.category)}/`)} class="category-badge">
+              {post.data.category}
+            </a>
+            <time datetime={post.data.pubDate.toISOString()}>{formatKoreanDate(post.data.pubDate)}</time>
+          </div>
+          <h2>
+            <a href={withBase(`/posts/${post.id}/`)}>{post.data.title}</a>
+          </h2>
+          <p>{post.data.description}</p>
+          <div class="card-tags">
+            {post.data.tags.map((tag) => (
+              <span>#{tag}</span>
+            ))}
+          </div>
+        </article>
+      ))}
+    </div>
+    <p id="archive-empty" class="archive-empty" hidden>검색 조건에 맞는 이야기가 없습니다.</p>
+  </div>
+
+  <script is:inline>
+    const input = document.getElementById('archive-search');
+    const rows = Array.from(document.querySelectorAll('.archive-row'));
+    const emptyEl = document.getElementById('archive-empty');
+    const buttons = Array.from(document.querySelectorAll('[data-cat-filter]'));
+    let activeCategory = 'all';
+
+    function applyFilter() {
+      const q = (input?.value || '').trim().toLowerCase();
+      let visible = 0;
+      for (const row of rows) {
+        const cat = row.dataset.category || '';
+        const matchCat = activeCategory === 'all' || cat === activeCategory;
+        const haystack = `${row.dataset.title} ${row.dataset.desc} ${row.dataset.tags} ${cat.toLowerCase()}`;
+        const matchQuery = !q || haystack.includes(q);
+        const show = matchCat && matchQuery;
+        row.hidden = !show;
+        if (show) visible += 1;
+      }
+      if (emptyEl) emptyEl.hidden = visible > 0;
+    }
+
+    input?.addEventListener('input', applyFilter);
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeCategory = btn.dataset.catFilter || 'all';
+        buttons.forEach((b) => b.classList.toggle('active', b === btn));
+        applyFilter();
+      });
+    });
+  </script>
+</BaseLayout>

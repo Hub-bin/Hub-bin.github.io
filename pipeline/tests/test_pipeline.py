@@ -12,7 +12,15 @@ PIPELINE_DIR = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(PIPELINE_DIR))
 
 from collector import evaluate_prefilter, parse_article_html, parse_list_html  # noqa: E402
-from db import article_exists, fetch_by_status, get_connection, init_db, insert_article  # noqa: E402
+from db import (  # noqa: E402
+    article_exists,
+    fetch_by_status,
+    get_connection,
+    init_db,
+    insert_article,
+    normalize_title_key,
+    similar_title_exists,
+)
 from media_finder import is_commercial_safe_license  # noqa: E402
 from publish_post import fix_korean_markdown_bold, publish_from_payload, sanitize_slug  # noqa: E402
 from scheduler import KST, build_buffer_report, find_next_available_slots  # noqa: E402
@@ -193,6 +201,30 @@ class PipelineTests(unittest.TestCase):
         self.assertTrue(is_commercial_safe_license("CC0"))
         self.assertFalse(is_commercial_safe_license("CC BY-NC 4.0"))
         self.assertFalse(is_commercial_safe_license("Copyrighted"))
+
+    def test_cross_gallery_title_dedup(self) -> None:
+        k1 = normalize_title_key("싱글벙글 제2의 아타리쇼크가 왔다는 게임업계")
+        k2 = normalize_title_key("[싱갤] 싱글벙글 제2의 아타리쇼크가 왔다는 게임업계")
+        self.assertEqual(k1, k2)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            db_path = Path(tmp) / "dedup.db"
+            init_db(db_path)
+            with get_connection(db_path) as conn:
+                insert_article(
+                    conn,
+                    {
+                        "gallery_id": "singlebungle1472",
+                        "gallery_name": "싱글벙글지구촌",
+                        "post_no": "100",
+                        "url": "https://example.invalid/100",
+                        "title": "싱글벙글 제2의 아타리쇼크가 왔다는 게임업계",
+                    },
+                )
+                self.assertTrue(
+                    similar_title_exists(conn, "[싱갤] 싱글벙글 제2의 아타리쇼크가 왔다는 게임업계")
+                )
+                self.assertFalse(similar_title_exists(conn, "전혀 다른 새로운 주제 글"))
 
 
 if __name__ == "__main__":
