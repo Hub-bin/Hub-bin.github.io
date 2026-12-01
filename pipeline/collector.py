@@ -217,14 +217,12 @@ def collect(
     )
 
     stats = {"scanned": 0, "collected": 0, "prefilter_rejected": 0, "skipped_existing": 0, "errors": 0}
-    fetched_count = 0
 
     with get_connection(db_path) as conn:
         for gallery in config["galleries"]:
             if only_gallery and gallery["id"] != only_gallery:
                 continue
-            if fetched_count >= limit:
-                break
+            fetched_count = 0
 
             min_rec = int(gallery.get("min_recommends", 20))
             min_views = int(gallery.get("min_views", 500))
