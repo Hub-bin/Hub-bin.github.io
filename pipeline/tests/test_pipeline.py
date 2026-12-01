@@ -11,7 +11,13 @@ from pathlib import Path
 PIPELINE_DIR = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(PIPELINE_DIR))
 
-from collector import evaluate_prefilter, parse_article_html, parse_list_html  # noqa: E402
+from collector import (  # noqa: E402
+    evaluate_prefilter,
+    parse_article_html,
+    parse_fmkorea_article_html,
+    parse_fmkorea_list_html,
+    parse_list_html,
+)
 from db import (  # noqa: E402
     article_exists,
     fetch_by_status,
@@ -225,6 +231,55 @@ class PipelineTests(unittest.TestCase):
                     similar_title_exists(conn, "[싱갤] 싱글벙글 제2의 아타리쇼크가 왔다는 게임업계")
                 )
                 self.assertFalse(similar_title_exists(conn, "전혀 다른 새로운 주제 글"))
+
+    def test_fmkorea_list_and_article_parsing(self) -> None:
+        sample_fm_list = """
+        <div class="fm_best_widget">
+          <ul>
+            <li class="li li_best2_pop1 li_best2_hotdeal0 li_best2_politics0">
+              <a href="/index.php?mid=best2&amp;document_srl=10613078541" class="pc_voted_count">
+                <span class="label">추천 </span><span class="count">1755</span>
+              </a>
+              <h3 class="title">
+                <a href="/index.php?mid=best2&amp;document_srl=10613078541">
+                  <span class="ellipsis-target">마운자로 이후 북미 헬스장 회원 역대 최다</span>
+                  <span class="comment_count">[816]</span>
+                </a>
+              </h3>
+              <span class="regdate">6 시간 전</span>
+              <span class="author"> / 다이다마</span>
+            </li>
+            <li class="li li_best2_pop1 li_best2_hotdeal1 li_best2_politics0">
+              <h3 class="title"><a href="/10613099999"><span class="ellipsis-target">[알리딜] 보조배터리</span></a></h3>
+            </li>
+            <li class="li li_best2_pop0 li_best2_hotdeal0 li_best2_politics1">
+              <h3 class="title"><a href="/10613088888"><span class="ellipsis-target">정치글 예시</span></a></h3>
+            </li>
+          </ul>
+        </div>
+        """
+        gallery = {"id": "fmkorea_best", "name": "에펨코리아 포텐 최신순", "site": "fmkorea", "type": "best_latest"}
+        items = parse_fmkorea_list_html(sample_fm_list, gallery)
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0].post_no, "10613078541")
+        self.assertEqual(items[0].recommends, 1755)
+        self.assertEqual(items[0].comments_count, 816)
+        self.assertEqual(items[0].author, "다이다마")
+        self.assertEqual(items[0].url, "https://www.fmkorea.com/10613078541")
+
+        sample_fm_post = """
+        <html><body>
+          <div class="side"><span>조회 수 <b>492654</b></span></div>
+          <article><div class="xe_content">
+            <p>북미에서는 비만 치료제 확산 이후 오히려 피트니스 클럽 등록자가 급증하고 있습니다.</p>
+            <img src="https://example.invalid/a.jpg" />
+          </div></article>
+        </body></html>
+        """
+        body, imgs, views = parse_fmkorea_article_html(sample_fm_post)
+        self.assertIn("피트니스 클럽", body)
+        self.assertEqual(imgs, 1)
+        self.assertEqual(views, 492654)
 
 
 if __name__ == "__main__":

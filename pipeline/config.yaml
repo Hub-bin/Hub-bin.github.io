@@ -2,6 +2,7 @@
 galleries:
   - id: singlebungle1472
     name: 싱글벙글지구촌
+    site: dcinside
     type: mgallery
     recommend_only: true
     min_recommends: 25
@@ -9,10 +10,18 @@ galleries:
     max_pages: 2
   - id: dcbest
     name: 실시간베스트
+    site: dcinside
     type: board
     recommend_only: false
     min_recommends: 40
     min_views: 3000
+    max_pages: 1
+  - id: fmkorea_best
+    name: 에펨코리아 포텐 최신순
+    site: fmkorea
+    type: best_latest
+    min_recommends: 80
+    min_views: 0
     max_pages: 1
 
 request:
