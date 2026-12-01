@@ -10,7 +10,7 @@ export const CONTACT_EMAIL = import.meta.env.PUBLIC_CONTACT_EMAIL || 'contact@ex
 // Google AdSense 승인 후 GitHub Repository Variables에 PUBLIC_ADSENSE_CLIENT (예: ca-pub-1234567890123456) 등록
 export const ADSENSE_CLIENT_ID = import.meta.env.PUBLIC_ADSENSE_CLIENT || '';
 export const GOOGLE_SITE_VERIFICATION = import.meta.env.PUBLIC_GOOGLE_VERIFICATION || '';
-export const GA_MEASUREMENT_ID = import.meta.env.PUBLIC_GA_ID || '';
+export const GA_MEASUREMENT_ID = import.meta.env.PUBLIC_GA_ID || 'G-QMDVFSBY3G';
 export const GTM_ID = import.meta.env.PUBLIC_GTM_ID || 'GTM-PJQGJ94F';
 
 export const CATEGORIES = [
