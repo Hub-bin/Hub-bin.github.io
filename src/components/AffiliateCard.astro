@@ -1,4 +1,6 @@
 ---
+import { AMAZON_ASSOCIATES_TAG } from '../lib/site';
+
 interface AffiliateItem {
   title: string;
   subtitle?: string;
@@ -14,34 +16,76 @@ interface Props {
 }
 
 const { items = [], lang = 'ko', disclosure } = Astro.props;
-const defaultDisclosure =
-  lang === 'en'
-    ? 'Disclosure: Some links above may be affiliate links. We may earn a small commission at no extra cost to you.'
-    : '고지: 위 추천 링크에는 제휴 링크(쿠팡 파트너스 등)가 포함될 수 있으며, 이에 따른 일정액의 수수료를 제공받을 수 있습니다.';
+
+function decorateAffiliateUrl(rawUrl: string): string {
+  if (!AMAZON_ASSOCIATES_TAG) return rawUrl;
+  try {
+    const parsed = new URL(rawUrl);
+    if (/(^|\.)amazon\.(com|co\.uk|ca|de|co\.jp)$/i.test(parsed.hostname)) {
+      if (!parsed.searchParams.has('tag')) {
+        parsed.searchParams.set('tag', AMAZON_ASSOCIATES_TAG);
+      }
+      return parsed.toString();
+    }
+  } catch {
+    return rawUrl;
+  }
+  return rawUrl;
+}
+
+const resolvedItems = items.map((item) => ({
+  ...item,
+  url: decorateAffiliateUrl(item.url),
+}));
+
+const hasCoupangLink = resolvedItems.some((item) => /coupang\.com/i.test(item.url));
+const hasAmazonAffiliateLink =
+  Boolean(AMAZON_ASSOCIATES_TAG) &&
+  resolvedItems.some((item) => /amazon\./i.test(item.url));
+
+// 쿠팡 파트너스 및 아마존 어소시에이트 약관상 필수 표기 문구 자동 적용
+let resolvedDisclosure = disclosure;
+if (hasCoupangLink) {
+  resolvedDisclosure =
+    '이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.';
+} else if (hasAmazonAffiliateLink && lang === 'en') {
+  resolvedDisclosure =
+    'As an Amazon Associate I earn from qualifying purchases.';
+} else if (!resolvedDisclosure) {
+  resolvedDisclosure =
+    lang === 'en'
+      ? 'Disclosure: Some links above may be affiliate links. We may earn a small commission at no extra cost to you.'
+      : '고지: 위 추천 링크에는 제휴 링크가 포함될 수 있으며, 이에 따른 일정액의 수수료를 제공받을 수 있습니다.';
+}
 ---
 
-{items.length > 0 && (
-  <aside class="affiliate-box" aria-label={lang === 'en' ? 'Recommended resources' : '관련 추천 도서 및 아이템'}>
+{resolvedItems.length > 0 && (
+  <aside
+    class="affiliate-box"
+    aria-label={lang === 'en' ? 'Recommended resources' : '관련 추천 도서 및 아이템'}
+  >
     <div class="affiliate-heading">
       {lang === 'en' ? 'Further Reading & Recommended Picks' : '함께 살펴보면 좋은 도서 · 추천 아이템'}
     </div>
     <div class="affiliate-grid">
-      {items.map((item) => (
+      {resolvedItems.map((item) => (
         <a
           href={item.url}
           class="affiliate-item"
           target="_blank"
-          rel="noopener noreferrer sponsored"
+          rel="noopener noreferrer sponsored nofollow"
         >
           <div>
             {item.badge && <span class="affiliate-badge">{item.badge}</span>}
             <div class="affiliate-title">{item.title}</div>
             {item.subtitle && <div class="affiliate-sub">{item.subtitle}</div>}
           </div>
-          <span class="affiliate-cta">{item.buttonText || (lang === 'en' ? 'Explore →' : '자세히 보기 →')}</span>
+          <span class="affiliate-cta">
+            {item.buttonText || (lang === 'en' ? 'Explore →' : '자세히 보기 →')}
+          </span>
         </a>
       ))}
     </div>
-    <p class="affiliate-disclosure">{disclosure || defaultDisclosure}</p>
+    <p class="affiliate-disclosure">{resolvedDisclosure}</p>
   </aside>
 )}

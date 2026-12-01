@@ -21,6 +21,10 @@ export const NAVER_SITE_VERIFICATION = import.meta.env.PUBLIC_NAVER_VERIFICATION
 export const GA_MEASUREMENT_ID = import.meta.env.PUBLIC_GA_ID || 'G-QMDVFSBY3G';
 export const GTM_ID = import.meta.env.PUBLIC_GTM_ID || 'GTM-PJQGJ94F';
 
+// 제휴 마케팅 연동 (가입 후 ID만 입력하면 전체 글에 자동 적용)
+export const AMAZON_ASSOCIATES_TAG = import.meta.env.PUBLIC_AMAZON_TAG || '';
+export const COUPANG_PARTNERS_ID = import.meta.env.PUBLIC_COUPANG_ID || '';
+
 export const CATEGORIES = [
   '세계·문화',
   '이슈·트렌드',

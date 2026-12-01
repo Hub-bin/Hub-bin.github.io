@@ -1,0 +1,44 @@
+# 쿠팡 파트너스 링크 일괄 관리 파일
+# 사용법:
+# 1. https://partners.coupang.com 에서 상품/검색 링크 생성 (https://link.coupang.com/a/...)
+# 2. 아래 각 글(slug)의 url 항목에 복사해 넣기
+# 3. `python3 pipeline/affiliate_links.py apply` 실행 후 git push!
+#    (쿠팡 필수 공정위 고지 문구도 자동으로 반영됩니다.)
+
+posts:
+  christmas-chicken-strawberry-cake-world-table:
+    - badge: "연말 홈파티 추천"
+      title: "크리스마스 미니 트리 · LED 조명 인기 상품 보기"
+      subtitle: "식탁 위에 올려두기 좋은 미니 트리 & 연말 홈파티 소품 모음"
+      url: "여기에_쿠팡파트너스_링크_붙여넣기"
+      buttonText: "쿠팡에서 보기 →"
+  best-buy-4k-bluray-physical-media-comeback:
+    - badge: "홈시네마 추천"
+      title: "4K 블루레이 플레이어 · 홈시어터 사운드바 보기"
+      subtitle: "압축 없는 고화질·고음질 감상을 위한 홈시네마 필수 아이템"
+      url: "여기에_쿠팡파트너스_링크_붙여넣기"
+      buttonText: "쿠팡에서 보기 →"
+  600-years-happiness-research-secret:
+    - badge: "추천 도서"
+      title: "행복 심리학 · 긍정심리학 베스트셀러 보기"
+      subtitle: "마틴 셀리그만·소냐 류보머스키 등 행복 과학 대표 저서"
+      url: "여기에_쿠팡파트너스_링크_붙여넣기"
+      buttonText: "쿠팡에서 보기 →"
+  ai-weather-forecast-vs-traditional-meteorology:
+    - badge: "생활 필수템"
+      title: "초경량 자동 3단 우산 · 방수 우양산 인기 상품"
+      subtitle: "갑작스러운 소나기에 대비해 가방에 넣고 다니기 좋은 휴대용 우산"
+      url: "여기에_쿠팡파트너스_링크_붙여넣기"
+      buttonText: "쿠팡에서 보기 →"
+  composite-metal-foam-car-safety:
+    - badge: "자동차 안전용품"
+      title: "차량용 비상 탈출 망치 · 블랙박스 인기 상품 보기"
+      subtitle: "운전자 안전을 지켜주는 필수 차량 안전용품 모음"
+      url: "여기에_쿠팡파트너스_링크_붙여넣기"
+      buttonText: "쿠팡에서 보기 →"
+  korean-chicken-shop-delivery-economics:
+    - badge: "가성비 홈치킨"
+      title: "에어프라이어 치킨 · 냉동 순살치킨 베스트 상품"
+      subtitle: "배달비 부담 없이 집에서 바삭하게 즐기는 인기 에어프라이어 치킨"
+      url: "여기에_쿠팡파트너스_링크_붙여넣기"
+      buttonText: "쿠팡에서 보기 →"

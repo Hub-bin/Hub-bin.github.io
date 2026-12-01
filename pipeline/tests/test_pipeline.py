@@ -11,6 +11,11 @@ from pathlib import Path
 PIPELINE_DIR = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(PIPELINE_DIR))
 
+from affiliate_links import (  # noqa: E402
+    COUPANG_REQUIRED_DISCLOSURE,
+    apply_affiliate_map,
+    build_coupang_hmac_authorization,
+)
 from collector import (  # noqa: E402
     evaluate_prefilter,
     parse_article_html,
@@ -331,6 +336,45 @@ class PipelineTests(unittest.TestCase):
             snippet = tmp_path / "social" / "en-metal-foam-safety.txt"
             self.assertTrue(snippet.exists())
             self.assertIn("/en/posts/metal-foam-safety/", snippet.read_text(encoding="utf-8"))
+
+    def test_coupang_hmac_and_affiliate_map_apply(self) -> None:
+        dt = datetime(2026, 12, 1, 10, 0, 0, tzinfo=timezone.utc)
+        header = build_coupang_hmac_authorization(
+            "POST",
+            "/v2/providers/affiliate_open_api/apis/openapi/v1/deeplink",
+            "test-ak",
+            "test-sk",
+            now=dt,
+        )
+        self.assertIn("CEA algorithm=HmacSHA256", header)
+        self.assertIn("access-key=test-ak", header)
+        self.assertIn("signed-date=261201T100000Z", header)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_path = Path(tmp)
+            posts_dir = tmp_path / "posts"
+            posts_dir.mkdir()
+            md_path = posts_dir / "sample-post.md"
+            md_path.write_text(
+                "---\nlang: ko\ntitle: 테스트\ndescription: 설명\npubDate: '2026-12-01T09:00:00+09:00'\n---\n\n본문입니다.\n",
+                encoding="utf-8",
+            )
+            map_path = tmp_path / "affiliate_map.yaml"
+            map_path.write_text(
+                """
+posts:
+  sample-post:
+    - badge: 추천
+      title: 쿠팡 상품
+      url: https://link.coupang.com/a/test123
+""",
+                encoding="utf-8",
+            )
+            updated = apply_affiliate_map(map_path=map_path, posts_dir=posts_dir)
+            self.assertEqual(updated, 1)
+            result = md_path.read_text(encoding="utf-8")
+            self.assertIn("https://link.coupang.com/a/test123", result)
+            self.assertIn(COUPANG_REQUIRED_DISCLOSURE, result)
 
 
 if __name__ == "__main__":
