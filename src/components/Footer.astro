@@ -9,6 +9,9 @@ interface Props {
 const { lang = 'ko' } = Astro.props;
 const isEn = lang === 'en';
 const year = new Date().getFullYear();
+const hitsBadgeUrl =
+  'https://hits.sh/hub-bin.github.io.svg?view=today-total&style=flat&label=Today%20%2F%20Total&color=0f766e&labelColor=292524';
+const hitsDetailUrl = 'https://hits.sh/hub-bin.github.io/';
 ---
 
 <footer class="site-footer">
@@ -17,6 +20,23 @@ const year = new Date().getFullYear();
       <div class="footer-brand">{isEn ? EN_SITE_TITLE : SITE_TITLE}</div>
       <p style="margin: 0 0 0.35rem; font-size: 0.82rem;">{isEn ? EN_SITE_SUBTITLE : SITE_SUBTITLE}</p>
       <p style="margin: 0; font-size: 0.78rem;">&copy; {year} {isEn ? EN_SITE_TITLE : SITE_TITLE}. All rights reserved.</p>
+      <div class="footer-hits">
+        <span class="footer-hits-label">{isEn ? 'Visitors' : '방문자'}</span>
+        <a
+          href={hitsDetailUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label={isEn ? 'Today and total visitor count' : '오늘 및 누적 방문자 수'}
+        >
+          <img
+            src={hitsBadgeUrl}
+            alt={isEn ? 'Today / Total Visits' : '오늘 / 누적 방문자 수'}
+            height="20"
+            loading="lazy"
+            decoding="async"
+          />
+        </a>
+      </div>
     </div>
     <div class="footer-links">
       <a href={withBase(isEn ? '/en/' : '/')}>{isEn ? 'Home' : '홈'}</a>

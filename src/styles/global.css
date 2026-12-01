@@ -698,6 +698,36 @@ main {
   color: #99f6e4;
 }
 
+.footer-hits {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.7rem;
+}
+
+.footer-hits-label {
+  font-size: 0.74rem;
+  color: #78716c;
+  letter-spacing: 0.02em;
+}
+
+.footer-hits a {
+  display: inline-flex;
+  align-items: center;
+  opacity: 0.92;
+  transition: opacity 0.15s ease;
+}
+
+.footer-hits a:hover {
+  opacity: 1;
+}
+
+.footer-hits img {
+  display: block;
+  height: 20px;
+  border-radius: 4px;
+}
+
 /* Table of Contents */
 .toc-box {
   margin: 0 0 2rem;
