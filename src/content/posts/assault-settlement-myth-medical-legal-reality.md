@@ -1,4 +1,6 @@
 ---
+lang: ko
+translationSlug: assault-settlement-myth-medical-legal-reality
 title: '''맞고 합의금 받으면 된다''는 통념이 위험한 진짜 이유: 의학적 후유증과 형사·민사 합의의 현실'
 description: 다툼이 생겼을 때 한 대 맞고 합의금을 받으면 이득이라는 농담 섞인 통념이 왜 현실에서는 치명적인 오산이 되는지, 안와골절·치아
   손상의 후유증과 배상명령·민사 강제집행의 실상을 정리했습니다.

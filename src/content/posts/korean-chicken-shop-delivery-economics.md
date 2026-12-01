@@ -1,4 +1,6 @@
 ---
+lang: ko
+translationSlug: korean-chicken-shop-delivery-economics
 title: '국민 야식 치킨집이 가장 버티기 힘들어졌다는 이유: 배달앱 수수료와 원가 구조의 변화'
 description: 치킨 가격은 2만 원대 중후반까지 올랐는데 정작 동네 치킨집 점주들은 왜 역대급 어려움을 호소할까요? 배달앱 수수료·배달비·필수
   품목 원가 구조와 최근 포장 할인 트렌드를 정리했습니다.

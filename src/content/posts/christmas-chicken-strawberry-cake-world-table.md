@@ -1,4 +1,6 @@
 ---
+lang: ko
+translationSlug: christmas-chicken-strawberry-cake-world-table
 title: '크리스마스에 통닭과 딸기 케이크를 먹는 이유: 동아시아와 유럽의 크리스마스 식탁 문화'
 description: 12월이면 자연스럽게 떠올리는 통닭과 딸기 생크림 케이크, 샴페인 조합은 어디서 시작됐을까요? 1974년 일본 KFC 마케팅과
   후지야 쇼트케이크의 기원부터 유럽의 전통 크리스마스 음식까지 한눈에 정리했습니다.
