@@ -1,0 +1,20 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { CONTACT_EMAIL, SITE_TITLE } from '../lib/site';
+---
+
+<BaseLayout title="문의 및 게시중단 요청" description={`${SITE_TITLE} 문의 및 정정·삭제 요청 안내입니다.`}>
+  <div class="article-container">
+    <article class="page-card prose">
+      <h1>문의 및 게시중단 요청</h1>
+      <p>
+        {SITE_TITLE}의 콘텐츠와 관련하여 오류 제보, 사실 정정 요청, 저작권·초상권 등 권리 보호를
+        위한 게시 중단 요청이나 협업 문의가 있으시면 아래 이메일로 연락해 주세요.
+      </p>
+      <ul>
+        <li><strong>이메일</strong>: {CONTACT_EMAIL}</li>
+        <li><strong>안내 사항</strong>: 해당 게시물의 URL과 요청 내용을 함께 기재해 주시면 확인 후 신속히 조치하겠습니다.</li>
+      </ul>
+    </article>
+  </div>
+</BaseLayout>

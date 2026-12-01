@@ -1,0 +1,24 @@
+# Dependencies & build output
+node_modules/
+dist/
+.astro/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python & pipeline runtime data (SQLite DB, work queue, cache)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+pipeline/data/
+pipeline/work/
+pipeline/logs/
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

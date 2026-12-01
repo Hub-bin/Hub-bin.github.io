@@ -1,0 +1,183 @@
+"""가공된 블로그 원고(JSON)를 검증 후 Astro 마크다운 포스트로 예약 발행합니다."""
+
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import subprocess
+import sys
+from pathlib import Path
+from typing import Any
+
+import yaml
+
+from db import (
+    REPO_ROOT,
+    get_connection,
+    init_db,
+    load_config,
+    resolve_repo_path,
+    update_article_status,
+)
+from scheduler import find_next_available_slots, parse_pub_date
+
+ALLOWED_CATEGORIES = {
+    "글로벌 이슈",
+    "역사·문화",
+    "과학·기술",
+    "흥미로운 사연",
+    "생활·상식",
+}
+
+
+def sanitize_slug(raw_slug: str) -> str:
+    slug = raw_slug.strip().lower()
+    slug = re.sub(r"[^a-z0-9-]+", "-", slug)
+    slug = re.sub(r"-+", "-", slug).strip("-")
+    if not slug:
+        raise ValueError("유효한 영문/숫자 slug가 필요합니다 (예: japan-vending-machine-culture).")
+    return slug
+
+
+def validate_post_payload(payload: dict[str, Any], *, min_body_chars: int = 800, force: bool = False) -> None:
+    for field in ("slug", "title", "description", "body"):
+        if not str(payload.get(field, "")).strip():
+            raise ValueError(f"필수 필드가 비어 있습니다: {field}")
+
+    category = str(payload.get("category", "글로벌 이슈")).strip()
+    if category not in ALLOWED_CATEGORIES:
+        raise ValueError(f"허용되지 않은 카테고리입니다: {category} (허용: {sorted(ALLOWED_CATEGORIES)})")
+
+    plain_body = re.sub(r"\s+", "", str(payload["body"]))
+    if not force and len(plain_body) < min_body_chars:
+        raise ValueError(
+            f"본문 길이가 너무 짧습니다 ({len(plain_body)}자 < {min_body_chars}자). "
+            "애드센스/SEO 품질을 위해 배경 설명을 보강하거나 --force 를 사용하세요."
+        )
+
+
+def render_markdown(frontmatter: dict[str, Any], body: str) -> str:
+    fm_yaml = yaml.safe_dump(
+        frontmatter,
+        allow_unicode=True,
+        sort_keys=False,
+        default_flow_style=False,
+    ).strip()
+    return f"---\n{fm_yaml}\n---\n\n{body.strip()}\n"
+
+
+def publish_from_payload(
+    payload: dict[str, Any],
+    *,
+    config: dict[str, Any] | None = None,
+    force: bool = False,
+) -> Path:
+    cfg = config or load_config()
+    validate_post_payload(payload, force=force)
+
+    slug = sanitize_slug(str(payload["slug"]))
+    posts_dir = resolve_repo_path(cfg["paths"]["posts_dir"])
+    posts_dir.mkdir(parents=True, exist_ok=True)
+    out_path = posts_dir / f"{slug}.md"
+
+    if out_path.exists() and not force:
+        raise FileExistsError(f"이미 존재하는 포스트입니다: {out_path}")
+
+    raw_pub_date = payload.get("pubDate")
+    if not raw_pub_date or str(raw_pub_date).strip().lower() == "auto":
+        next_slots = find_next_available_slots(posts_dir, cfg["schedule"]["slots_kst"], count=1)
+        pub_dt = next_slots[0]
+    else:
+        parsed = parse_pub_date(raw_pub_date)
+        if parsed is None:
+            raise ValueError(f"pubDate 형식이 올바르지 않습니다: {raw_pub_date}")
+        pub_dt = parsed
+
+    pub_date_iso = pub_dt.isoformat(timespec="seconds")
+
+    tags = payload.get("tags") or []
+    if isinstance(tags, str):
+        tags = [t.strip() for t in tags.split(",") if t.strip()]
+
+    frontmatter: dict[str, Any] = {
+        "title": str(payload["title"]).strip(),
+        "description": str(payload["description"]).strip(),
+        "pubDate": pub_date_iso,
+        "category": str(payload.get("category", "글로벌 이슈")).strip(),
+        "tags": [str(t).strip().lstrip("#") for t in tags if str(t).strip()],
+    }
+
+    if payload.get("heroImage"):
+        frontmatter["heroImage"] = str(payload["heroImage"]).strip()
+    if payload.get("heroAlt"):
+        frontmatter["heroAlt"] = str(payload["heroAlt"]).strip()
+    if payload.get("sourceNote"):
+        frontmatter["sourceNote"] = str(payload["sourceNote"]).strip()
+    frontmatter["draft"] = bool(payload.get("draft", False))
+
+    out_path.write_text(render_markdown(frontmatter, str(payload["body"])), encoding="utf-8")
+
+    article_id = payload.get("article_id")
+    if article_id is not None:
+        db_path = resolve_repo_path(cfg["paths"]["db_path"])
+        init_db(db_path)
+        with get_connection(db_path) as conn:
+            update_article_status(
+                conn,
+                int(article_id),
+                "published",
+                published_slug=slug,
+                scheduled_pub_date=pub_date_iso,
+            )
+
+    try:
+        display_path = out_path.relative_to(REPO_ROOT)
+    except ValueError:
+        display_path = out_path
+
+    print(f"[예약 발행 완료] {display_path}")
+    print(f"  제목: {frontmatter['title']}")
+    print(f"  공개 예정 시각(KST): {pub_date_iso}")
+    return out_path
+
+
+def git_commit_and_push(message: str) -> None:
+    subprocess.run(["git", "-C", str(REPO_ROOT), "add", "src/content/posts", "public/images"], check=True)
+    status = subprocess.run(
+        ["git", "-C", str(REPO_ROOT), "status", "--porcelain"],
+        capture_output=True,
+        text=True,
+        check=True,
+    )
+    if not status.stdout.strip():
+        print("커밋할 변경 사항이 없습니다.")
+        return
+    subprocess.run(["git", "-C", str(REPO_ROOT), "commit", "-m", message], check=True)
+    subprocess.run(["git", "-C", str(REPO_ROOT), "push"], check=True)
+    print("Git 커밋 및 푸시 완료!")
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="가공된 원고 JSON을 Astro 예약 포스트로 발행")
+    parser.add_argument("input_json", help="원고 JSON 파일 경로 ('-' 입력 시 stdin 사용)")
+    parser.add_argument("--force", action="store_true", help="길이 검증 완화 및 기존 파일 덮어쓰기")
+    parser.add_argument("--git-push", action="store_true", help="저장 후 즉시 git commit & push")
+    parser.add_argument("--commit-msg", default="chore: schedule curated blog post", help="Git 커밋 메시지")
+    args = parser.parse_args()
+
+    raw_text = sys.stdin.read() if args.input_json == "-" else Path(args.input_json).read_text(encoding="utf-8")
+    payload = json.loads(raw_text)
+
+    if isinstance(payload, list):
+        for item in payload:
+            publish_from_payload(item, force=args.force)
+    else:
+        publish_from_payload(payload, force=args.force)
+
+    if args.git_push:
+        git_commit_and_push(args.commit_msg)
+
+
+if __name__ == "__main__":
+    main()

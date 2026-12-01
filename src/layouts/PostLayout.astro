@@ -1,0 +1,132 @@
+---
+import BaseLayout from './BaseLayout.astro';
+import AdSlot from '../components/AdSlot.astro';
+import PostCard from '../components/PostCard.astro';
+import type { BlogPost } from '../lib/posts';
+import { estimateReadingMinutes } from '../lib/posts';
+import { SITE_LANG, SITE_TITLE } from '../lib/site';
+import { formatKoreanDate, toUrlSlug, withBase } from '../lib/url';
+
+interface Props {
+  post: BlogPost;
+  relatedPosts: BlogPost[];
+}
+
+const { post, relatedPosts } = Astro.props;
+const {
+  title,
+  description,
+  pubDate,
+  updatedDate,
+  category,
+  tags,
+  heroImage,
+  heroAlt,
+  readingMinutes,
+  sourceNote,
+} = post.data;
+
+const minutes = estimateReadingMinutes(post.body, readingMinutes);
+const canonicalUrl = new URL(Astro.url.pathname, Astro.site ?? Astro.url.origin).toString();
+const imageUrl = heroImage
+  ? new URL(withBase(heroImage), Astro.site ?? Astro.url.origin).toString()
+  : undefined;
+
+const articleJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BlogPosting',
+  headline: title,
+  description,
+  datePublished: pubDate.toISOString(),
+  dateModified: (updatedDate ?? pubDate).toISOString(),
+  inLanguage: SITE_LANG,
+  mainEntityOfPage: canonicalUrl,
+  ...(imageUrl ? { image: [imageUrl] } : {}),
+  author: {
+    '@type': 'Organization',
+    name: SITE_TITLE,
+  },
+  publisher: {
+    '@type': 'Organization',
+    name: SITE_TITLE,
+  },
+  articleSection: category,
+  keywords: tags.join(', '),
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  ogImage={heroImage}
+  ogType="article"
+  publishedTime={pubDate.toISOString()}
+  modifiedTime={(updatedDate ?? pubDate).toISOString()}
+  jsonLd={articleJsonLd}
+>
+  <div class="article-container">
+    <article class="article-surface">
+      <header class="article-header">
+        <a href={withBase(`/category/${toUrlSlug(category)}/`)} class="category-badge">
+          {category}
+        </a>
+        <h1>{title}</h1>
+        <p class="article-lead">{description}</p>
+        <div class="article-meta">
+          <time datetime={pubDate.toISOString()}>발행일: {formatKoreanDate(pubDate)}</time>
+          {updatedDate && (
+            <time datetime={updatedDate.toISOString()}>
+              수정일: {formatKoreanDate(updatedDate)}
+            </time>
+          )}
+          <span>읽는 시간 약 {minutes}분</span>
+        </div>
+      </header>
+
+      {heroImage && (
+        <figure class="article-hero">
+          <img src={withBase(heroImage)} alt={heroAlt || title} loading="eager" decoding="async" />
+        </figure>
+      )}
+
+      <AdSlot slot={import.meta.env.PUBLIC_ADSENSE_SLOT_TOP || ''} />
+
+      <div class="prose">
+        <slot />
+      </div>
+
+      {sourceNote && (
+        <aside class="source-box">
+          <strong>편집 및 참고 안내:</strong> {sourceNote} 본 게시물은 공개된 화제와 배경 자료를 바탕으로 자체 재구성·해설한 콘텐츠입니다. 사실 정정이나 권리 보호 요청은{' '}
+          <a href={withBase('/contact/')} style="text-decoration: underline;">
+            문의 페이지
+          </a>
+          로 알려주세요.
+        </aside>
+      )}
+
+      {tags.length > 0 && (
+        <div class="tag-list" aria-label="태그">
+          {tags.map((tag) => (
+            <a href={withBase(`/tags/${toUrlSlug(tag)}/`)} class="tag-chip">
+              #{tag}
+            </a>
+          ))}
+        </div>
+      )}
+
+      <AdSlot slot={import.meta.env.PUBLIC_ADSENSE_SLOT_BOTTOM || ''} />
+    </article>
+
+    {relatedPosts.length > 0 && (
+      <section class="related-section" aria-label="관련 글">
+        <h2>함께 읽으면 좋은 이야기</h2>
+        <div class="post-grid">
+          {relatedPosts.map((related) => (
+            <PostCard post={related} />
+          ))}
+        </div>
+      </section>
+    )}
+  </div>
+</BaseLayout>

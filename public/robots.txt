@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Sitemap은 GitHub Pages 배포 URL에 맞게 자동으로 sitemap-index.xml 경로로 생성됩니다.
+# Google Search Console에 https://<도메인>/sitemap-index.xml 을 등록하세요.

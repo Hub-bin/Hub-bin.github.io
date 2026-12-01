@@ -1,0 +1,27 @@
+---
+import { ADSENSE_CLIENT_ID } from '../lib/site';
+
+interface Props {
+  slot?: string;
+  format?: string;
+}
+
+const { slot = '', format = 'auto' } = Astro.props;
+const isConfigured = Boolean(ADSENSE_CLIENT_ID && slot);
+---
+
+{isConfigured && (
+  <div class="ad-wrapper" aria-label="광고">
+    <ins
+      class="adsbygoogle"
+      style="display:block"
+      data-ad-client={ADSENSE_CLIENT_ID}
+      data-ad-slot={slot}
+      data-ad-format={format}
+      data-full-width-responsive="true"
+    />
+    <script is:inline>
+      (window.adsbygoogle = window.adsbygoogle || []).push({});
+    </script>
+  </div>
+)}

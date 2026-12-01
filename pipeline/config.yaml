@@ -1,0 +1,67 @@
+# 블로그 자동화 파이프라인 설정
+galleries:
+  - id: singlebungle1472
+    name: 싱글벙글지구촌
+    type: mgallery
+    recommend_only: true
+    min_recommends: 25
+    min_views: 1000
+    max_pages: 2
+  - id: dcbest
+    name: 실시간베스트
+    type: board
+    recommend_only: false
+    min_recommends: 40
+    min_views: 3000
+    max_pages: 1
+
+request:
+  timeout_seconds: 12
+  delay_min_seconds: 2.5
+  delay_max_seconds: 4.0
+  max_articles_per_run: 12
+  user_agent: "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
+
+prefilter:
+  # 단순 짤방(이미지 1~2장 + 한 줄 캡션)을 걸러내고 스토리·정보형 글 위주로 선별
+  min_body_chars: 160
+  max_images_for_short_text: 8
+  short_text_threshold: 350
+  # 저작권/애드센스 정책 위반 가능성이 높은 키워드 1차 차단
+  blocked_keywords:
+    - "후방"
+    - "19금"
+    - "야짤"
+    - "성인"
+    - "혐짤"
+    - "고어"
+    - "자살"
+    - "자해"
+    - "도박"
+    - "토토"
+    - "불법"
+    - "만화 모음"
+    - "웹툰"
+    - "풀버전"
+    - "유출"
+    - "정치"
+    - "대선"
+    - "총선"
+    - "탄핵"
+
+schedule:
+  timezone: "Asia/Seoul"
+  # .github/workflows/deploy.yml 의 크론(09:05, 18:05 KST)과 짝을 이룹니다.
+  slots_kst:
+    - "09:00"
+    - "18:00"
+  # 평일 기준 최소 확보 목표 버퍼 (일)
+  target_buffer_days: 4
+  # 금요일에는 주말 + 월요일 저녁까지 버틸 수 있도록 5일치 권장
+  friday_buffer_days: 5
+
+paths:
+  db_path: "pipeline/data/pipeline.db"
+  work_dir: "pipeline/work"
+  posts_dir: "src/content/posts"
+  images_dir: "public/images"

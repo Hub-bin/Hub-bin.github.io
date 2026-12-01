@@ -1,0 +1,180 @@
+"""파이프라인 핵심 모듈 단위 테스트 (외부 네트워크 없이 오프라인 실행 가능)."""
+
+from __future__ import annotations
+
+import sys
+import tempfile
+import unittest
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+PIPELINE_DIR = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(PIPELINE_DIR))
+
+from collector import evaluate_prefilter, parse_article_html, parse_list_html  # noqa: E402
+from db import article_exists, fetch_by_status, get_connection, init_db, insert_article  # noqa: E402
+from publish_post import publish_from_payload, sanitize_slug  # noqa: E402
+from scheduler import KST, build_buffer_report, find_next_available_slots  # noqa: E402
+
+SAMPLE_LIST_HTML = """
+<table>
+  <tbody>
+    <tr class="ub-content us-post" data-type="icon_notice">
+      <td class="gall_num">공지</td>
+      <td class="gall_tit"><a href="/mgallery/board/view/?id=singlebungle1472&no=1">필독 공지</a></td>
+      <td class="gall_writer">운영자</td>
+      <td class="gall_date" title="2026-12-01 09:00:00">12.01</td>
+      <td class="gall_count">9999</td>
+      <td class="gall_recommend">100</td>
+    </tr>
+    <tr class="ub-content us-post" data-type="icon_pic">
+      <td class="gall_num">12345</td>
+      <td class="gall_tit">
+        <a href="/mgallery/board/view/?id=singlebungle1472&no=12345">북유럽 사람들이 겨울에 커피를 엄청 마시는 이유</a>
+        <span class="reply_num">[42]</span>
+      </td>
+      <td class="gall_writer">지구인</td>
+      <td class="gall_date" title="2026-12-01 11:30:00">11:30</td>
+      <td class="gall_count">4,520</td>
+      <td class="gall_recommend">87</td>
+    </tr>
+  </tbody>
+</table>
+"""
+
+SAMPLE_ARTICLE_HTML = """
+<html><body>
+<div class="write_div">
+  <p>핀란드와 노르웨이 등 북유럽 국가는 전 세계에서 1인당 커피 소비량이 가장 높은 지역으로 꼽힙니다.</p>
+  <p>겨울철 일조량이 극도로 짧아 실내에서 보내는 시간이 길어지면서 자연스럽게 따뜻한 음료를 나누는 문화가 발달했습니다.</p>
+  <img src="https://example.invalid/pic1.jpg" />
+  <script>console.log('ignore me');</script>
+  <p>특히 스웨덴의 피카(Fika) 문화처럼 커피와 함께 잠깐의 휴식을 갖는 습관이 직장과 일상 깊숙이 자리 잡았습니다.</p>
+  <p>- dc official App</p>
+</div>
+</body></html>
+"""
+
+
+class PipelineTests(unittest.TestCase):
+    def test_list_and_article_parsing(self) -> None:
+        gallery = {"id": "singlebungle1472", "name": "싱글벙글지구촌", "type": "mgallery"}
+        items = parse_list_html(SAMPLE_LIST_HTML, gallery)
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0].post_no, "12345")
+        self.assertEqual(items[0].views, 4520)
+        self.assertEqual(items[0].recommends, 87)
+        self.assertEqual(items[0].comments_count, 42)
+
+        body, img_count = parse_article_html(SAMPLE_ARTICLE_HTML)
+        self.assertEqual(img_count, 1)
+        self.assertIn("북유럽 국가", body)
+        self.assertNotIn("ignore me", body)
+        self.assertNotIn("dc official App", body)
+
+    def test_prefilter_rules(self) -> None:
+        cfg = {
+            "min_body_chars": 100,
+            "max_images_for_short_text": 8,
+            "short_text_threshold": 300,
+            "blocked_keywords": ["19금", "웹툰"],
+        }
+        body, img_count = parse_article_html(SAMPLE_ARTICLE_HTML)
+        ok, _ = evaluate_prefilter("북유럽 커피 문화", body, img_count, cfg)
+        self.assertTrue(ok)
+
+        ok_kw, reason_kw = evaluate_prefilter("인기 웹툰 모음", body, 1, cfg)
+        self.assertFalse(ok_kw)
+        self.assertIn("차단 키워드", reason_kw)
+
+        ok_short, _ = evaluate_prefilter("웃긴 짤", "ㅋㅋㅋ 이거 웃기네", 1, cfg)
+        self.assertFalse(ok_short)
+
+        ok_imgs, _ = evaluate_prefilter("만화 캡처", "가" * 150, 10, cfg)
+        self.assertFalse(ok_imgs)
+
+    def test_scheduler_and_publisher_end_to_end(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_path = Path(tmp)
+            posts_dir = tmp_path / "posts"
+            posts_dir.mkdir()
+            db_path = tmp_path / "pipeline.db"
+            init_db(db_path)
+
+            with get_connection(db_path) as conn:
+                art_id = insert_article(
+                    conn,
+                    {
+                        "gallery_id": "singlebungle1472",
+                        "gallery_name": "싱글벙글지구촌",
+                        "post_no": "12345",
+                        "url": "https://gall.dcinside.com/mgallery/board/view/?id=singlebungle1472&no=12345",
+                        "title": "북유럽 커피 문화",
+                        "views": 4520,
+                        "recommends": 87,
+                        "body_text": "테스트 본문",
+                        "status": "collected",
+                    },
+                )
+                self.assertIsNotNone(art_id)
+                self.assertTrue(article_exists(conn, "singlebungle1472", "12345"))
+
+            # 금요일 오후 14:00 KST 기준 테스트
+            friday_now = datetime(2026, 12, 4, 14, 0, tzinfo=KST)
+            slots = find_next_available_slots(
+                posts_dir, ["09:00", "18:00"], count=4, now=friday_now
+            )
+            self.assertEqual(slots[0], datetime(2026, 12, 4, 18, 0, tzinfo=KST))
+            self.assertEqual(slots[1], datetime(2026, 12, 5, 9, 0, tzinfo=KST))
+            self.assertEqual(slots[2], datetime(2026, 12, 5, 18, 0, tzinfo=KST))
+            self.assertEqual(slots[3], datetime(2026, 12, 6, 9, 0, tzinfo=KST))
+
+            cfg = {
+                "paths": {"db_path": str(db_path), "posts_dir": str(posts_dir)},
+                "schedule": {"slots_kst": ["09:00", "18:00"]},
+            }
+
+            long_body = ("## 핵심 배경\n\n북유럽의 커피 소비 문화는 역사적·기후적 요인이 맞물려 발전했습니다. " * 25)
+            out_md = publish_from_payload(
+                {
+                    "article_id": art_id,
+                    "slug": "nordic-coffee-culture",
+                    "title": "북유럽이 세계 최고 커피 소비국이 된 의외의 이유",
+                    "description": "핀란드와 스웨덴 등 북유럽 국가에서 커피가 일상 문화로 자리 잡은 기후적·역사적 배경을 정리했습니다.",
+                    "category": "역사·문화",
+                    "tags": ["북유럽", "커피문화", "피카"],
+                    "sourceNote": "해외 문화 화제를 바탕으로 배경지식을 보강해 재구성했습니다.",
+                    "body": long_body,
+                    "pubDate": (friday_now + timedelta(hours=4)).isoformat(),
+                },
+                config=cfg,
+            )
+            self.assertTrue(out_md.exists())
+            content = out_md.read_text(encoding="utf-8")
+            self.assertIn("nordic-coffee-culture", str(out_md))
+            self.assertIn("북유럽이 세계 최고 커피 소비국이 된 의외의 이유", content)
+
+            report = build_buffer_report(
+                posts_dir,
+                ["09:00", "18:00"],
+                target_buffer_days=4,
+                friday_buffer_days=5,
+                now=friday_now,
+            )
+            self.assertTrue(report["is_friday"])
+            self.assertEqual(report["recommended_days"], 5)
+            self.assertEqual(report["scheduled_count"], 1)
+
+            with get_connection(db_path) as conn:
+                published_rows = fetch_by_status(conn, ["published"], limit=10)
+                self.assertEqual(len(published_rows), 1)
+                self.assertEqual(published_rows[0]["published_slug"], "nordic-coffee-culture")
+
+    def test_sanitize_slug(self) -> None:
+        self.assertEqual(sanitize_slug("  Hello World!! 2026 "), "hello-world-2026")
+        with self.assertRaises(ValueError):
+            sanitize_slug("한글만있는슬러그")
+
+
+if __name__ == "__main__":
+    unittest.main()

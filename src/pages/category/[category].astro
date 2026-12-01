@@ -1,0 +1,50 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PostCard from '../../components/PostCard.astro';
+import { getPublishedPosts, type BlogPost } from '../../lib/posts';
+import { toUrlSlug, withBase } from '../../lib/url';
+
+export async function getStaticPaths() {
+  const posts = await getPublishedPosts();
+  const bySlug = new Map<string, { name: string; posts: BlogPost[] }>();
+
+  for (const post of posts) {
+    const slug = toUrlSlug(post.data.category);
+    const existing = bySlug.get(slug);
+    if (existing) {
+      existing.posts.push(post);
+    } else {
+      bySlug.set(slug, { name: post.data.category, posts: [post] });
+    }
+  }
+
+  return Array.from(bySlug.entries()).map(([slug, data]) => ({
+    params: { category: slug },
+    props: { categoryName: data.name, posts: data.posts },
+  }));
+}
+
+interface Props {
+  categoryName: string;
+  posts: BlogPost[];
+}
+
+const { categoryName, posts } = Astro.props;
+---
+
+<BaseLayout
+  title={`${categoryName} 글 모음`}
+  description={`${categoryName} 카테고리의 큐레이션 콘텐츠 ${posts.length}건을 확인해 보세요.`}
+>
+  <div class="container">
+    <div style="margin-bottom: 1.5rem;">
+      <a href={withBase('/')} class="pill">← 전체 글 보기</a>
+    </div>
+    <h1 style="margin: 0 0 1.4rem;">{categoryName} ({posts.length})</h1>
+    <section class="post-grid">
+      {posts.map((post) => (
+        <PostCard post={post} />
+      ))}
+    </section>
+  </div>
+</BaseLayout>

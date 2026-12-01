@@ -1,0 +1,32 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE_TITLE } from '../lib/site';
+---
+
+<BaseLayout title="블로그 소개" description={`${SITE_TITLE}의 운영 목적과 편집 원칙을 소개합니다.`}>
+  <div class="article-container">
+    <article class="page-card prose">
+      <h1>{SITE_TITLE} 소개</h1>
+      <p>
+        <strong>{SITE_TITLE}</strong>은 전 세계에서 화제가 되는 흥미로운 이야기, 문화적 차이,
+        역사적 에피소드, 과학·기술 트렌드, 생활 상식을 배경지식과 함께 읽기 쉽게 정리하는
+        정보 큐레이션 매거진입니다.
+      </p>
+      <h2>편집 원칙</h2>
+      <ul>
+        <li>
+          <strong>배경과 맥락 중심</strong>: 단편적인 화제를 넘어, 왜 이런 일이 벌어졌는지
+          역사적·문화적·과학적 맥락을 덧붙여 깊이 있는 읽을거리를 제공합니다.
+        </li>
+        <li>
+          <strong>저작권 및 권리 존중</strong>: 외부 원문이나 타인의 저작물을 무단 복제하지 않고,
+          공개된 사실과 주제를 토대로 자체적인 문장과 구성으로 새롭게 집필합니다.
+        </li>
+        <li>
+          <strong>건전한 콘텐츠 기준</strong>: 혐오 표현, 비방, 자극적인 선정성 콘텐츠를 배제하고
+          누구나 편하게 읽을 수 있는 주제만 다룹니다.
+        </li>
+      </ul>
+    </article>
+  </div>
+</BaseLayout>

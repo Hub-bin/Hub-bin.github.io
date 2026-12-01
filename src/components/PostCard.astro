@@ -1,0 +1,41 @@
+---
+import type { BlogPost } from '../lib/posts';
+import { formatKoreanDate, toUrlSlug, withBase } from '../lib/url';
+
+interface Props {
+  post: BlogPost;
+}
+
+const { post } = Astro.props;
+const { title, description, pubDate, category, tags, heroImage, heroAlt } = post.data;
+const href = withBase(`/posts/${post.id}/`);
+---
+
+<article class="post-card">
+  <a href={href} class="card-thumb" aria-label={title}>
+    {heroImage ? (
+      <img src={withBase(heroImage)} alt={heroAlt || title} loading="lazy" decoding="async" />
+    ) : (
+      <div class="card-thumb-fallback">{category}</div>
+    )}
+  </a>
+  <div class="card-body">
+    <div class="card-meta">
+      <a href={withBase(`/category/${toUrlSlug(category)}/`)} class="category-badge">
+        {category}
+      </a>
+      <time datetime={pubDate.toISOString()}>{formatKoreanDate(pubDate)}</time>
+    </div>
+    <h2 class="card-title">
+      <a href={href}>{title}</a>
+    </h2>
+    <p class="card-desc">{description}</p>
+    {tags.length > 0 && (
+      <div class="card-tags">
+        {tags.slice(0, 3).map((tag) => (
+          <span>#{tag}</span>
+        ))}
+      </div>
+    )}
+  </div>
+</article>
