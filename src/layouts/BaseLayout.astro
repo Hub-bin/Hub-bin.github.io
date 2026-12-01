@@ -5,6 +5,7 @@ import {
   ADSENSE_CLIENT_ID,
   GA_MEASUREMENT_ID,
   GOOGLE_SITE_VERIFICATION,
+  GTM_ID,
   SITE_DESCRIPTION,
   SITE_LANG,
   SITE_TITLE,
@@ -105,6 +106,20 @@ const structuredData = jsonLd ?? defaultJsonLd;
       />
     )}
 
+    {GTM_ID && (
+      <>
+        <script async src={`https://www.googletagmanager.com/gtm.js?id=${GTM_ID}`} />
+        <script is:inline>
+          window.dataLayer = window.dataLayer || [];
+          window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+          function gtag() {
+            window.dataLayer.push(arguments);
+          }
+          gtag('js', new Date());
+        </script>
+      </>
+    )}
+
     {GA_MEASUREMENT_ID && (
       <>
         <script async src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`} />
@@ -123,6 +138,16 @@ const structuredData = jsonLd ?? defaultJsonLd;
     )}
   </head>
   <body>
+    {GTM_ID && (
+      <noscript>
+        <iframe
+          src={`https://www.googletagmanager.com/ns.html?id=${GTM_ID}`}
+          height="0"
+          width="0"
+          style="display:none;visibility:hidden"
+        />
+      </noscript>
+    )}
     <Header />
     <main>
       <slot />
