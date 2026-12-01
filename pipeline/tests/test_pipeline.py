@@ -133,9 +133,14 @@ class PipelineTests(unittest.TestCase):
             cfg = {
                 "paths": {"db_path": str(db_path), "posts_dir": str(posts_dir)},
                 "schedule": {"slots_kst": ["09:00", "18:00"]},
+                "publishing": {"min_body_chars": 800, "min_images": 5},
             }
 
-            long_body = ("## 핵심 배경\n\n북유럽의 커피 소비 문화는 역사적·기후적 요인이 맞물려 발전했습니다. " * 25)
+            long_body = (
+                "## 핵심 배경\n\n"
+                + ("북유럽의 커피 소비 문화는 역사적·기후적 요인이 맞물려 발전했습니다. " * 25)
+                + "\n\n![img1](/images/1.jpg)\n![img2](/images/2.jpg)\n![img3](/images/3.jpg)\n![img4](/images/4.jpg)\n"
+            )
             out_md = publish_from_payload(
                 {
                     "article_id": art_id,
@@ -144,6 +149,7 @@ class PipelineTests(unittest.TestCase):
                     "description": "핀란드와 스웨덴 등 북유럽 국가에서 커피가 일상 문화로 자리 잡은 기후적·역사적 배경을 정리했습니다.",
                     "category": "세계·문화",
                     "tags": ["북유럽", "커피문화", "피카"],
+                    "heroImage": "/images/hero.jpg",
                     "sourceNote": "해외 문화 화제를 바탕으로 배경지식을 보강해 재구성했습니다.",
                     "body": long_body,
                     "pubDate": (friday_now + timedelta(hours=4)).isoformat(),

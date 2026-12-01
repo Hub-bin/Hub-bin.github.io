@@ -17,7 +17,7 @@ import requests
 from db import REPO_ROOT, load_config, resolve_repo_path
 
 COMMONS_API = "https://commons.wikimedia.org/w/api.php"
-USER_AGENT = "EarthArchiveBlogBot/1.0 (https://github.com/Hub-bin/autoBlogging)"
+USER_AGENT = "EarthArchiveBlogBot/1.0 (https://github.com/Hub-bin/earth-archive)"
 
 # 상업적 블로그(애드센스 포함)에서도 출처 표기 시 안전하게 사용할 수 있는 라이선스 패턴
 SAFE_LICENSE_PREFIXES = (
@@ -139,7 +139,8 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Wikimedia Commons 저작권 안전 이미지 검색/다운로드")
     parser.add_argument("query", help="영문 검색어 권장 (예: Atari 2600 console)")
     parser.add_argument("--limit", type=int, default=8, help="검색 개수")
-    parser.add_argument("--download-first", metavar="SLUG", help="가장 적합한 1번 이미지를 public/images/<SLUG>로 저장")
+    parser.add_argument("--download-first", metavar="SLUG", help="지정한 번호(기본 1번)의 이미지를 public/images/<SLUG>로 저장")
+    parser.add_argument("--index", type=int, default=1, help="다운로드할 검색 결과 번호 (1부터 시작)")
     args = parser.parse_args()
 
     items = search_commons_images(args.query, limit=args.limit)
@@ -152,7 +153,8 @@ def main() -> None:
         print(f"    URL: {item['download_url']}")
 
     if args.download_first:
-        saved, md = download_image(items[0], args.download_first)
+        pick_idx = max(0, min(args.index - 1, len(items) - 1))
+        saved, md = download_image(items[pick_idx], args.download_first)
         print(f"\n저장 완료: {saved.relative_to(REPO_ROOT)}")
         print(f"마크다운 삽입 코드:\n{md}")
 

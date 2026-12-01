@@ -60,6 +60,10 @@ schedule:
   # 금요일에는 주말 + 월요일 저녁까지 버틸 수 있도록 5일치 권장
   friday_buffer_days: 5
 
+publishing:
+  min_body_chars: 800
+  min_images: 5
+
 paths:
   db_path: "pipeline/data/pipeline.db"
   work_dir: "pipeline/work"

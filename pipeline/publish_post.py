@@ -78,7 +78,23 @@ def sanitize_slug(raw_slug: str) -> str:
     return slug
 
 
-def validate_post_payload(payload: dict[str, Any], *, min_body_chars: int = 800, force: bool = False) -> None:
+MARKDOWN_IMAGE_RE = re.compile(r"!\[[^\]]*\]\(([^)]+)\)")
+
+
+def count_post_images(payload: dict[str, Any]) -> int:
+    count = 1 if str(payload.get("heroImage", "")).strip() else 0
+    body = str(payload.get("body", ""))
+    count += len(MARKDOWN_IMAGE_RE.findall(body))
+    return count
+
+
+def validate_post_payload(
+    payload: dict[str, Any],
+    *,
+    min_body_chars: int = 800,
+    min_images: int = 5,
+    force: bool = False,
+) -> None:
     for field in ("slug", "title", "description", "body"):
         if not str(payload.get(field, "")).strip():
             raise ValueError(f"필수 필드가 비어 있습니다: {field}")
@@ -92,6 +108,13 @@ def validate_post_payload(payload: dict[str, Any], *, min_body_chars: int = 800,
         raise ValueError(
             f"본문 길이가 너무 짧습니다 ({len(plain_body)}자 < {min_body_chars}자). "
             "애드센스/SEO 품질을 위해 배경 설명을 보강하거나 --force 를 사용하세요."
+        )
+
+    img_count = count_post_images(payload)
+    if not force and min_images > 0 and img_count < min_images:
+        raise ValueError(
+            f"이미지 수가 부족합니다 ({img_count}장 < 최소 {min_images}장). "
+            "대표 삽화 + 본문 참고 사진(media_finder.py)을 최소 5장 이상 포함하거나 --force 를 사용하세요."
         )
 
 
@@ -113,7 +136,13 @@ def publish_from_payload(
     force: bool = False,
 ) -> Path:
     cfg = config or load_config()
-    validate_post_payload(payload, force=force)
+    pub_cfg = cfg.get("publishing", {})
+    validate_post_payload(
+        payload,
+        min_body_chars=int(pub_cfg.get("min_body_chars", 800)),
+        min_images=int(pub_cfg.get("min_images", 5)),
+        force=force,
+    )
 
     slug = sanitize_slug(str(payload["slug"]))
     posts_dir = resolve_repo_path(cfg["paths"]["posts_dir"])
