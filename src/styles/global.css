@@ -893,3 +893,114 @@ main {
   padding: 3rem 1rem;
   color: var(--text-subtle);
 }
+
+/* Language Switcher */
+.lang-switch {
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--accent-hover) !important;
+  transition: all 0.15s ease;
+}
+
+.lang-switch:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff !important;
+}
+
+.lang-banner-link {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--accent);
+  padding: 0.22rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+}
+
+.lang-banner-link:hover {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+/* Affiliate / Recommended Resources */
+.affiliate-box {
+  margin-top: 2.2rem;
+  padding: 1.35rem 1.45rem;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #f7f4ee 0%, #f0f7f5 100%);
+  border: 1px solid var(--border);
+}
+
+.affiliate-heading {
+  font-family: var(--font-serif);
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 0.9rem;
+}
+
+.affiliate-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 0.85rem;
+}
+
+.affiliate-item {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.7rem;
+  padding: 1rem 1.1rem;
+  border-radius: 12px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+
+.affiliate-item:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+}
+
+.affiliate-badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--warm-accent);
+  background: var(--warm-soft);
+  padding: 0.15rem 0.5rem;
+  border-radius: 6px;
+  margin-bottom: 0.4rem;
+}
+
+.affiliate-title {
+  font-weight: 700;
+  font-size: 0.94rem;
+  line-height: 1.4;
+  color: var(--text);
+}
+
+.affiliate-sub {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin-top: 0.3rem;
+  line-height: 1.5;
+}
+
+.affiliate-cta {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.affiliate-disclosure {
+  margin: 0.9rem 0 0;
+  font-size: 0.75rem;
+  color: var(--text-subtle);
+  line-height: 1.5;
+}

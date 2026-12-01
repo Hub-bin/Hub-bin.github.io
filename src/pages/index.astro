@@ -10,7 +10,7 @@ const activeCategories = Array.from(new Set(posts.map((p) => p.data.category)));
 const [leadPost, ...restPosts] = posts;
 ---
 
-<BaseLayout description={SITE_DESCRIPTION}>
+<BaseLayout description={SITE_DESCRIPTION} alternatePath="/en/">
   <div class="container">
     <section class="masthead">
       <span class="masthead-eyebrow">{SITE_ENG_TITLE}</span>

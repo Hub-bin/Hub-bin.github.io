@@ -301,6 +301,37 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual(items[0].url, "https://example.com/battery-news")
         self.assertIn("cold-resistant electrolyte", items[0].body_text)
 
+    def test_english_post_and_social_snippet(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_path = Path(tmp)
+            posts_dir = tmp_path / "posts"
+            posts_dir.mkdir()
+            cfg = {
+                "paths": {"db_path": str(tmp_path / "p.db"), "posts_dir": str(posts_dir)},
+                "schedule": {"slots_kst": ["09:00", "18:00"]},
+                "publishing": {"min_body_chars": 200, "min_images": 1},
+            }
+            body = "## Overview\n\n" + ("Composite metal foam absorbs impact energy efficiently. " * 10)
+            out_md = publish_from_payload(
+                {
+                    "lang": "en",
+                    "slug": "metal-foam-safety",
+                    "translationSlug": "metal-foam-safety",
+                    "title": "How Composite Metal Foam Cuts Crash Severity",
+                    "description": "Engineering breakthrough in lightweight automotive safety.",
+                    "category": "Science & Tech",
+                    "tags": ["AutoSafety", "Materials"],
+                    "heroImage": "/images/hero.jpg",
+                    "pubDate": "2026-12-01T17:00:00+09:00",
+                    "body": body,
+                },
+                config=cfg,
+            )
+            self.assertEqual(out_md.name, "en-metal-foam-safety.md")
+            snippet = tmp_path / "social" / "en-metal-foam-safety.txt"
+            self.assertTrue(snippet.exists())
+            self.assertIn("/en/posts/metal-foam-safety/", snippet.read_text(encoding="utf-8"))
+
 
 if __name__ == "__main__":
     unittest.main()

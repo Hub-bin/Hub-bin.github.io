@@ -1,0 +1,100 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getPostPath, getPublishedPosts } from '../../lib/posts';
+import { EN_SITE_TITLE } from '../../lib/site';
+import { formatDateByLang, withBase } from '../../lib/url';
+
+const posts = await getPublishedPosts('en');
+const categories = Array.from(new Set(posts.map((p) => p.data.category)));
+---
+
+<BaseLayout
+  lang="en"
+  alternatePath="/archive/"
+  title="Archive & Search"
+  description={`Search all English-edition stories published on ${EN_SITE_TITLE}.`}
+>
+  <div class="container">
+    <section class="archive-header">
+      <h1>Archive &amp; Search</h1>
+      <p>Browse and search all {posts.length} stories in the Global Edition.</p>
+      <div class="search-box">
+        <input
+          id="en-archive-search"
+          type="search"
+          placeholder="Search by keyword, topic, or tag..."
+          aria-label="Search articles"
+          autocomplete="off"
+        />
+      </div>
+      <div class="pill-row" style="margin-bottom: 0;">
+        <button type="button" class="pill active" data-cat-filter="all">All ({posts.length})</button>
+        {categories.map((cat) => (
+          <button type="button" class="pill" data-cat-filter={cat}>
+            {cat}
+          </button>
+        ))}
+      </div>
+    </section>
+
+    <div class="archive-list">
+      {posts.map((post) => (
+        <article
+          class="archive-row"
+          data-title={post.data.title.toLowerCase()}
+          data-desc={post.data.description.toLowerCase()}
+          data-category={post.data.category}
+          data-tags={post.data.tags.join(' ').toLowerCase()}
+        >
+          <div class="archive-row-meta">
+            <span class="category-badge">{post.data.category}</span>
+            <time datetime={post.data.pubDate.toISOString()}>
+              {formatDateByLang(post.data.pubDate, 'en')}
+            </time>
+          </div>
+          <h2>
+            <a href={withBase(getPostPath(post))}>{post.data.title}</a>
+          </h2>
+          <p>{post.data.description}</p>
+          <div class="card-tags">
+            {post.data.tags.map((tag) => (
+              <span>#{tag}</span>
+            ))}
+          </div>
+        </article>
+      ))}
+    </div>
+    <p id="en-archive-empty" class="archive-empty" hidden>No matching articles found.</p>
+  </div>
+
+  <script is:inline>
+    const input = document.getElementById('en-archive-search');
+    const rows = Array.from(document.querySelectorAll('.archive-row'));
+    const emptyEl = document.getElementById('en-archive-empty');
+    const buttons = Array.from(document.querySelectorAll('[data-cat-filter]'));
+    let activeCategory = 'all';
+
+    function applyFilter() {
+      const q = (input?.value || '').trim().toLowerCase();
+      let visible = 0;
+      for (const row of rows) {
+        const cat = row.dataset.category || '';
+        const matchCat = activeCategory === 'all' || cat === activeCategory;
+        const haystack = `${row.dataset.title} ${row.dataset.desc} ${row.dataset.tags} ${cat.toLowerCase()}`;
+        const show = matchCat && (!q || haystack.includes(q));
+        row.hidden = !show;
+        if (show) visible += 1;
+      }
+      if (emptyEl) emptyEl.hidden = visible > 0;
+    }
+
+    input?.addEventListener('input', applyFilter);
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeCategory = btn.dataset.catFilter || 'all';
+        buttons.forEach((b) => b.classList.toggle('active', b === btn));
+        applyFilter();
+      });
+    });
+  </script>
+</BaseLayout>

@@ -21,14 +21,23 @@ from db import (
     update_article_status,
 )
 from scheduler import find_next_available_slots, parse_pub_date
+from social_snippet import save_social_snippet
 
-ALLOWED_CATEGORIES = {
+ALLOWED_KO_CATEGORIES = {
     "세계·문화",
     "이슈·트렌드",
     "과학·테크",
     "사람·사연",
     "지식·상식",
 }
+ALLOWED_EN_CATEGORIES = {
+    "Science & Tech",
+    "World & Culture",
+    "Trends & Economy",
+    "Human Stories",
+    "Knowledge",
+}
+ALLOWED_CATEGORIES = ALLOWED_KO_CATEGORIES | ALLOWED_EN_CATEGORIES
 
 # CommonMark에서 **'...'**라는 / **...)**은 처럼 따옴표·괄호와 한글 조사가 맞닿을 때
 # 볼드 처리가 풀려 ** 기호가 그대로 노출되는 문제를 방지합니다.
@@ -99,9 +108,15 @@ def validate_post_payload(
         if not str(payload.get(field, "")).strip():
             raise ValueError(f"필수 필드가 비어 있습니다: {field}")
 
-    category = str(payload.get("category", "이슈·트렌드")).strip()
-    if category not in ALLOWED_CATEGORIES:
-        raise ValueError(f"허용되지 않은 카테고리입니다: {category} (허용: {sorted(ALLOWED_CATEGORIES)})")
+    lang = str(payload.get("lang", "ko")).strip().lower()
+    if lang not in {"ko", "en"}:
+        raise ValueError(f"허용되지 않은 언어 코드입니다: {lang} (허용: ko, en)")
+
+    default_cat = "Science & Tech" if lang == "en" else "이슈·트렌드"
+    category = str(payload.get("category", default_cat)).strip()
+    allowed_cats = ALLOWED_EN_CATEGORIES if lang == "en" else ALLOWED_KO_CATEGORIES
+    if category not in allowed_cats:
+        raise ValueError(f"허용되지 않은 카테고리입니다({lang}): {category} (허용: {sorted(allowed_cats)})")
 
     plain_body = re.sub(r"\s+", "", str(payload["body"]))
     if not force and len(plain_body) < min_body_chars:
@@ -144,7 +159,10 @@ def publish_from_payload(
         force=force,
     )
 
+    lang = str(payload.get("lang", "ko")).strip().lower()
     slug = sanitize_slug(str(payload["slug"]))
+    if lang == "en" and not slug.startswith("en-"):
+        slug = f"en-{slug}"
     posts_dir = resolve_repo_path(cfg["paths"]["posts_dir"])
     posts_dir.mkdir(parents=True, exist_ok=True)
     out_path = posts_dir / f"{slug}.md"
@@ -168,23 +186,35 @@ def publish_from_payload(
     if isinstance(tags, str):
         tags = [t.strip() for t in tags.split(",") if t.strip()]
 
+    default_cat = "Science & Tech" if lang == "en" else "이슈·트렌드"
     frontmatter: dict[str, Any] = {
+        "lang": lang,
         "title": str(payload["title"]).strip(),
         "description": str(payload["description"]).strip(),
         "pubDate": pub_date_iso,
-        "category": str(payload.get("category", "이슈·트렌드")).strip(),
+        "category": str(payload.get("category", default_cat)).strip(),
         "tags": [str(t).strip().lstrip("#") for t in tags if str(t).strip()],
     }
 
+    if payload.get("translationSlug"):
+        frontmatter["translationSlug"] = sanitize_slug(str(payload["translationSlug"]))
     if payload.get("heroImage"):
         frontmatter["heroImage"] = str(payload["heroImage"]).strip()
     if payload.get("heroAlt"):
         frontmatter["heroAlt"] = str(payload["heroAlt"]).strip()
     if payload.get("sourceNote"):
         frontmatter["sourceNote"] = str(payload["sourceNote"]).strip()
+    if payload.get("affiliateItems"):
+        frontmatter["affiliateItems"] = payload["affiliateItems"]
+    if payload.get("affiliateDisclosure"):
+        frontmatter["affiliateDisclosure"] = str(payload["affiliateDisclosure"]).strip()
     frontmatter["draft"] = bool(payload.get("draft", False))
 
     out_path.write_text(render_markdown(frontmatter, str(payload["body"])), encoding="utf-8")
+
+    # OSMU 홍보 문구 자동 생성 (실제 레포 내 발행 시 pipeline/work/social/에 저장)
+    social_dir = posts_dir.parent / "social" if posts_dir.parent != REPO_ROOT / "src" / "content" else None
+    snippet_path = save_social_snippet(frontmatter, str(payload["body"]), slug, out_dir=social_dir)
 
     article_id = payload.get("article_id")
     if article_id is not None:
@@ -207,6 +237,7 @@ def publish_from_payload(
     print(f"[예약 발행 완료] {display_path}")
     print(f"  제목: {frontmatter['title']}")
     print(f"  공개 예정 시각(KST): {pub_date_iso}")
+    print(f"  SNS 홍보 문구: {snippet_path}")
     return out_path
 
 

@@ -34,6 +34,7 @@ export default defineConfig({
         defaultLocale: 'ko',
         locales: {
           ko: 'ko-KR',
+          en: 'en-US',
         },
       },
     }),

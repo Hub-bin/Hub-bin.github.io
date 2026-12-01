@@ -2,11 +2,12 @@
 import type { MarkdownHeading } from 'astro';
 import BaseLayout from './BaseLayout.astro';
 import AdSlot from '../components/AdSlot.astro';
+import AffiliateCard from '../components/AffiliateCard.astro';
 import PostCard from '../components/PostCard.astro';
 import type { BlogPost } from '../lib/posts';
-import { estimateReadingMinutes } from '../lib/posts';
-import { SITE_LANG, SITE_TITLE } from '../lib/site';
-import { formatKoreanDate, toUrlSlug, withBase } from '../lib/url';
+import { estimateReadingMinutes, getPostPath, getTranslationPath } from '../lib/posts';
+import { EN_SITE_TITLE, SITE_LANG, SITE_TITLE } from '../lib/site';
+import { formatDateByLang, toUrlSlug, withBase } from '../lib/url';
 
 interface Props {
   post: BlogPost;
@@ -18,6 +19,7 @@ interface Props {
 
 const { post, headings = [], newerPost = null, olderPost = null, relatedPosts } = Astro.props;
 const {
+  lang = 'ko',
   title,
   description,
   pubDate,
@@ -28,14 +30,18 @@ const {
   heroAlt,
   readingMinutes,
   sourceNote,
+  affiliateItems = [],
+  affiliateDisclosure,
 } = post.data;
 
+const isEn = lang === 'en';
+const activeSiteTitle = isEn ? EN_SITE_TITLE : SITE_TITLE;
+const alternatePath = getTranslationPath(post);
 const tocItems = headings.filter((h) => h.depth === 2 || h.depth === 3);
-const minutes = estimateReadingMinutes(post.body, readingMinutes);
-const canonicalUrl = new URL(Astro.url.pathname, Astro.site ?? Astro.url.origin).toString();
-const imageUrl = heroImage
-  ? new URL(withBase(heroImage), Astro.site ?? Astro.url.origin).toString()
-  : undefined;
+const minutes = estimateReadingMinutes(post.body, readingMinutes, lang);
+const siteOrigin = Astro.site ?? Astro.url.origin;
+const canonicalUrl = new URL(Astro.url.pathname, siteOrigin).toString();
+const imageUrl = heroImage ? new URL(withBase(heroImage), siteOrigin).toString() : undefined;
 
 const articleJsonLd = {
   '@context': 'https://schema.org',
@@ -44,16 +50,16 @@ const articleJsonLd = {
   description,
   datePublished: pubDate.toISOString(),
   dateModified: (updatedDate ?? pubDate).toISOString(),
-  inLanguage: SITE_LANG,
+  inLanguage: isEn ? 'en-US' : SITE_LANG,
   mainEntityOfPage: canonicalUrl,
   ...(imageUrl ? { image: [imageUrl] } : {}),
   author: {
     '@type': 'Organization',
-    name: SITE_TITLE,
+    name: activeSiteTitle,
   },
   publisher: {
     '@type': 'Organization',
-    name: SITE_TITLE,
+    name: activeSiteTitle,
   },
   articleSection: category,
   keywords: tags.join(', '),
@@ -63,6 +69,8 @@ const articleJsonLd = {
 <BaseLayout
   title={title}
   description={description}
+  lang={lang}
+  alternatePath={alternatePath}
   ogImage={heroImage}
   ogType="article"
   publishedTime={pubDate.toISOString()}
@@ -72,19 +80,33 @@ const articleJsonLd = {
   <div class="article-container">
     <article class="article-surface">
       <header class="article-header">
-        <a href={withBase(`/category/${toUrlSlug(category)}/`)} class="category-badge">
-          {category}
-        </a>
+        <div style="display:flex; align-items:center; justify-content:space-between; gap:0.75rem; flex-wrap:wrap;">
+          <a
+            href={isEn ? withBase('/en/archive/') : withBase(`/category/${toUrlSlug(category)}/`)}
+            class="category-badge"
+          >
+            {category}
+          </a>
+          {alternatePath && (
+            <a href={withBase(alternatePath)} class="lang-banner-link">
+              {isEn ? '한국어 원문으로 읽기 →' : 'Read in English →'}
+            </a>
+          )}
+        </div>
         <h1>{title}</h1>
         <p class="article-lead">{description}</p>
         <div class="article-meta">
-          <time datetime={pubDate.toISOString()}>발행일: {formatKoreanDate(pubDate)}</time>
+          <time datetime={pubDate.toISOString()}>
+            {isEn ? 'Published: ' : '발행일: '}
+            {formatDateByLang(pubDate, lang)}
+          </time>
           {updatedDate && (
             <time datetime={updatedDate.toISOString()}>
-              수정일: {formatKoreanDate(updatedDate)}
+              {isEn ? 'Updated: ' : '수정일: '}
+              {formatDateByLang(updatedDate, lang)}
             </time>
           )}
-          <span>읽는 시간 약 {minutes}분</span>
+          <span>{isEn ? `${minutes} min read` : `읽는 시간 약 ${minutes}분`}</span>
         </div>
       </header>
 
@@ -96,8 +118,8 @@ const articleJsonLd = {
       )}
 
       {tocItems.length >= 2 && (
-        <nav class="toc-box" aria-label="목차">
-          <div class="toc-title">이 글의 목차</div>
+        <nav class="toc-box" aria-label={isEn ? 'Table of Contents' : '목차'}>
+          <div class="toc-title">{isEn ? 'Table of Contents' : '이 글의 목차'}</div>
           <ol>
             {tocItems.map((item) => (
               <li class={item.depth === 3 ? 'toc-sub' : ''}>
@@ -114,46 +136,54 @@ const articleJsonLd = {
         <slot />
       </div>
 
+      <AffiliateCard items={affiliateItems} lang={lang} disclosure={affiliateDisclosure} />
+
       {sourceNote && (
         <aside class="source-box">
-          <strong>편집 및 참고 안내:</strong> {sourceNote} 본 게시물은 공개된 화제와 배경 자료를 바탕으로 자체 재구성·해설한 콘텐츠입니다. 사실 정정이나 권리 보호 요청은{' '}
+          <strong>{isEn ? 'Editorial Note:' : '편집 및 참고 안내:'}</strong> {sourceNote}{' '}
+          {isEn
+            ? 'This article is independently researched and written for informational purposes. For corrections or inquiries, visit our '
+            : '본 게시물은 공개된 화제와 배경 자료를 바탕으로 자체 재구성·해설한 콘텐츠입니다. 사실 정정이나 권리 보호 요청은 '}
           <a href={withBase('/contact/')} style="text-decoration: underline;">
-            문의 페이지
+            {isEn ? 'contact page' : '문의 페이지'}
           </a>
-          로 알려주세요.
+          {isEn ? '.' : '로 알려주세요.'}
         </aside>
       )}
 
       <div class="article-actions">
         {tags.length > 0 && (
-          <div class="tag-list" style="margin-top: 0;" aria-label="태그">
+          <div class="tag-list" style="margin-top: 0;" aria-label="Tags">
             {tags.map((tag) => (
-              <a href={withBase(`/tags/${toUrlSlug(tag)}/`)} class="tag-chip">
+              <a
+                href={isEn ? withBase('/en/archive/') : withBase(`/tags/${toUrlSlug(tag)}/`)}
+                class="tag-chip"
+              >
                 #{tag}
               </a>
             ))}
           </div>
         )}
-        <button type="button" id="copy-link-btn" class="share-btn">
-          링크 복사
+        <button type="button" id="copy-link-btn" class="share-btn" data-done={isEn ? 'Copied!' : '복사 완료!'}>
+          {isEn ? 'Copy Link' : '링크 복사'}
         </button>
       </div>
 
       <AdSlot slot={import.meta.env.PUBLIC_ADSENSE_SLOT_BOTTOM || ''} />
 
       {(newerPost || olderPost) && (
-        <nav class="prev-next-nav" aria-label="이전 및 다음 게시물">
+        <nav class="prev-next-nav" aria-label={isEn ? 'Adjacent posts' : '이전 및 다음 게시물'}>
           {olderPost ? (
-            <a href={withBase(`/posts/${olderPost.id}/`)} class="prev-next-card">
-              <span class="prev-next-label">← 이전 이야기</span>
+            <a href={withBase(getPostPath(olderPost))} class="prev-next-card">
+              <span class="prev-next-label">{isEn ? '← Previous Story' : '← 이전 이야기'}</span>
               <strong>{olderPost.data.title}</strong>
             </a>
           ) : (
             <div />
           )}
           {newerPost ? (
-            <a href={withBase(`/posts/${newerPost.id}/`)} class="prev-next-card prev-next-right">
-              <span class="prev-next-label">다음 이야기 →</span>
+            <a href={withBase(getPostPath(newerPost))} class="prev-next-card prev-next-right">
+              <span class="prev-next-label">{isEn ? 'Next Story →' : '다음 이야기 →'}</span>
               <strong>{newerPost.data.title}</strong>
             </a>
           ) : (
@@ -164,8 +194,8 @@ const articleJsonLd = {
     </article>
 
     {relatedPosts.length > 0 && (
-      <section class="related-section" aria-label="관련 글">
-        <h2>함께 읽으면 좋은 이야기</h2>
+      <section class="related-section" aria-label={isEn ? 'Related posts' : '관련 글'}>
+        <h2>{isEn ? 'More Stories to Explore' : '함께 읽으면 좋은 이야기'}</h2>
         <div class="post-grid">
           {relatedPosts.map((related) => (
             <PostCard post={related} />
@@ -178,14 +208,15 @@ const articleJsonLd = {
   <script is:inline>
     const copyBtn = document.getElementById('copy-link-btn');
     copyBtn?.addEventListener('click', async () => {
+      const original = copyBtn.textContent;
       try {
         await navigator.clipboard.writeText(window.location.href);
-        copyBtn.textContent = '복사 완료!';
+        copyBtn.textContent = copyBtn.dataset.done || 'Copied!';
         setTimeout(() => {
-          copyBtn.textContent = '링크 복사';
+          copyBtn.textContent = original;
         }, 1800);
       } catch {
-        copyBtn.textContent = '복사 실패';
+        copyBtn.textContent = 'Error';
       }
     });
   </script>

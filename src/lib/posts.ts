@@ -1,19 +1,38 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 
 export type BlogPost = CollectionEntry<'posts'>;
+export type PostLang = 'ko' | 'en';
+
+export function getCleanSlug(post: BlogPost): string {
+  return post.data.lang === 'en' ? post.id.replace(/^en-/, '') : post.id;
+}
+
+export function getPostPath(post: BlogPost): string {
+  const slug = getCleanSlug(post);
+  return post.data.lang === 'en' ? `/en/posts/${slug}/` : `/posts/${slug}/`;
+}
+
+export function getTranslationPath(post: BlogPost): string | undefined {
+  const target = post.data.translationSlug?.trim();
+  if (!target) return undefined;
+  const clean = target.replace(/^en-/, '');
+  return post.data.lang === 'en' ? `/posts/${clean}/` : `/en/posts/${clean}/`;
+}
 
 /**
- * 예약 발행 핵심 로직:
+ * 예약 발행 + 언어별 필터:
  * - draft === true 인 글 제외
  * - pubDate가 현재 빌드 시각(now)보다 미래인 글 제외
- *
- * GitHub Actions가 매일 정해진 시각에 사이트를 재빌드하면,
- * 예약 시각이 도래한 글들이 자동으로 사이트, RSS, 사이트맵에 공개됩니다.
+ * - lang 지정 시 해당 언어 글만 반환 (기본 'ko')
  */
-export async function getPublishedPosts(now: Date = new Date()): Promise<BlogPost[]> {
+export async function getPublishedPosts(
+  lang: PostLang = 'ko',
+  now: Date = new Date()
+): Promise<BlogPost[]> {
   const includeFuture = import.meta.env.INCLUDE_FUTURE_POSTS === 'true';
   const posts = await getCollection('posts', ({ data }) => {
     if (data.draft) return false;
+    if ((data.lang ?? 'ko') !== lang) return false;
     if (includeFuture) return true;
     return data.pubDate.getTime() <= now.getTime();
   });
@@ -38,10 +57,18 @@ export function getRelatedPosts(current: BlogPost, allPosts: BlogPost[], limit =
     .map((item) => item.post);
 }
 
-export function estimateReadingMinutes(body: string | undefined, explicit?: number): number {
+export function estimateReadingMinutes(
+  body: string | undefined,
+  explicit?: number,
+  lang: PostLang = 'ko'
+): number {
   if (explicit && explicit > 0) return explicit;
   if (!body) return 3;
   const plain = body.replace(/[#*`>\-\[\]()!_]/g, ' ').trim();
+  if (lang === 'en') {
+    const words = plain.split(/\s+/).filter(Boolean).length;
+    return Math.max(2, Math.round(words / 220));
+  }
   const charCount = plain.replace(/\s+/g, '').length;
   return Math.max(2, Math.round(charCount / 550));
 }

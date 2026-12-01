@@ -1,23 +1,38 @@
 ---
-import { SITE_ENG_TITLE, SITE_TITLE } from '../lib/site';
+import { EN_SITE_TITLE, SITE_ENG_TITLE, SITE_TITLE } from '../lib/site';
 import { withBase } from '../lib/url';
+
+interface Props {
+  lang?: 'ko' | 'en';
+  alternatePath?: string;
+}
+
+const { lang = 'ko', alternatePath } = Astro.props;
+const isEn = lang === 'en';
+const homeHref = withBase(isEn ? '/en/' : '/');
+const switchHref = withBase(alternatePath ?? (isEn ? '/' : '/en/'));
 ---
 
 <header class="site-header">
   <div class="container header-inner">
-    <a class="brand" href={withBase('/')}>
-      <span class="brand-mark" aria-hidden="true">지</span>
+    <a class="brand" href={homeHref}>
+      <span class="brand-mark" aria-hidden="true">{isEn ? 'E' : '지'}</span>
       <span class="brand-text">
-        <span class="brand-title">{SITE_TITLE}</span>
-        <span class="brand-eng">{SITE_ENG_TITLE}</span>
+        <span class="brand-title">{isEn ? EN_SITE_TITLE : SITE_TITLE}</span>
+        <span class="brand-eng">{isEn ? 'GLOBAL EDITION' : SITE_ENG_TITLE}</span>
       </span>
     </a>
-    <nav class="site-nav" aria-label="주 메뉴">
-      <a href={withBase('/')}>홈</a>
-      <a href={withBase('/archive/')}>아카이브·검색</a>
-      <a href={withBase('/about/')}>소개</a>
-      <a href={withBase('/contact/')}>문의</a>
-      <a href={withBase('/rss.xml')}>RSS</a>
+    <nav class="site-nav" aria-label={isEn ? 'Main Navigation' : '주 메뉴'}>
+      <a href={homeHref}>{isEn ? 'Home' : '홈'}</a>
+      <a href={withBase(isEn ? '/en/archive/' : '/archive/')}>
+        {isEn ? 'Archive' : '아카이브·검색'}
+      </a>
+      <a href={withBase('/about/')}>{isEn ? 'About' : '소개'}</a>
+      <a href={withBase('/contact/')}>{isEn ? 'Contact' : '문의'}</a>
+      <a href={withBase(isEn ? '/en/rss.xml' : '/rss.xml')}>RSS</a>
+      <a href={switchHref} class="lang-switch" title={isEn ? '한국어판으로 보기' : 'Switch to English Edition'}>
+        {isEn ? '한국어' : 'EN'}
+      </a>
     </nav>
   </div>
 </header>

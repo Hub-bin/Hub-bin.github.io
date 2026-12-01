@@ -1,16 +1,20 @@
 ---
 import type { BlogPost } from '../lib/posts';
-import { estimateReadingMinutes } from '../lib/posts';
-import { formatKoreanDate, toUrlSlug, withBase } from '../lib/url';
+import { estimateReadingMinutes, getPostPath } from '../lib/posts';
+import { formatDateByLang, toUrlSlug, withBase } from '../lib/url';
 
 interface Props {
   post: BlogPost;
 }
 
 const { post } = Astro.props;
-const { title, description, pubDate, category, tags, heroImage, heroAlt, readingMinutes } = post.data;
-const href = withBase(`/posts/${post.id}/`);
-const minutes = estimateReadingMinutes(post.body, readingMinutes);
+const { title, description, pubDate, category, tags, heroImage, heroAlt, readingMinutes, lang } =
+  post.data;
+const postLang = lang ?? 'ko';
+const href = withBase(getPostPath(post));
+const minutes = estimateReadingMinutes(post.body, readingMinutes, postLang);
+const categoryHref =
+  postLang === 'en' ? withBase('/en/archive/') : withBase(`/category/${toUrlSlug(category)}/`);
 ---
 
 <article class="post-card">
@@ -25,10 +29,10 @@ const minutes = estimateReadingMinutes(post.body, readingMinutes);
   </a>
   <div class="card-body">
     <div class="card-meta">
-      <a href={withBase(`/category/${toUrlSlug(category)}/`)} class="category-badge">
+      <a href={categoryHref} class="category-badge">
         {category}
       </a>
-      <time datetime={pubDate.toISOString()}>{formatKoreanDate(pubDate)}</time>
+      <time datetime={pubDate.toISOString()}>{formatDateByLang(pubDate, postLang)}</time>
     </div>
     <h2 class="card-title">
       <a href={href}>{title}</a>
@@ -40,7 +44,7 @@ const minutes = estimateReadingMinutes(post.body, readingMinutes);
           <span>#{tag}</span>
         ))}
       </div>
-      <span>약 {minutes}분</span>
+      <span>{postLang === 'en' ? `${minutes} min read` : `약 ${minutes}분`}</span>
     </div>
   </div>
 </article>

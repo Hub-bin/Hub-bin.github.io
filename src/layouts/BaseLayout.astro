@@ -3,9 +3,12 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import {
   ADSENSE_CLIENT_ID,
+  EN_SITE_DESCRIPTION,
+  EN_SITE_TITLE,
   GA_MEASUREMENT_ID,
   GOOGLE_SITE_VERIFICATION,
   GTM_ID,
+  NAVER_SITE_VERIFICATION,
   SITE_DESCRIPTION,
   SITE_LANG,
   SITE_TITLE,
@@ -16,6 +19,8 @@ import '../styles/global.css';
 interface Props {
   title?: string;
   description?: string;
+  lang?: 'ko' | 'en';
+  alternatePath?: string;
   ogImage?: string;
   ogType?: 'website' | 'article';
   publishedTime?: string;
@@ -25,7 +30,9 @@ interface Props {
 
 const {
   title,
-  description = SITE_DESCRIPTION,
+  lang = 'ko',
+  alternatePath,
+  description = lang === 'en' ? EN_SITE_DESCRIPTION : SITE_DESCRIPTION,
   ogImage,
   ogType = 'website',
   publishedTime,
@@ -33,32 +40,45 @@ const {
   jsonLd,
 } = Astro.props;
 
-const pageTitle = title ? `${title} | ${SITE_TITLE}` : SITE_TITLE;
-const canonicalUrl = new URL(Astro.url.pathname, Astro.site ?? Astro.url.origin).toString();
-const resolvedOgImage = ogImage
-  ? new URL(withBase(ogImage), Astro.site ?? Astro.url.origin).toString()
+const isEn = lang === 'en';
+const activeSiteTitle = isEn ? EN_SITE_TITLE : SITE_TITLE;
+const pageTitle = title ? `${title} | ${activeSiteTitle}` : activeSiteTitle;
+const siteOrigin = Astro.site ?? Astro.url.origin;
+const canonicalUrl = new URL(Astro.url.pathname, siteOrigin).toString();
+const resolvedOgImage = ogImage ? new URL(withBase(ogImage), siteOrigin).toString() : undefined;
+const alternateFullUrl = alternatePath
+  ? new URL(withBase(alternatePath), siteOrigin).toString()
   : undefined;
 
 const defaultJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
-  name: SITE_TITLE,
-  description: SITE_DESCRIPTION,
-  url: new URL(withBase('/'), Astro.site ?? Astro.url.origin).toString(),
-  inLanguage: SITE_LANG,
+  name: activeSiteTitle,
+  description,
+  url: new URL(withBase(isEn ? '/en/' : '/'), siteOrigin).toString(),
+  inLanguage: isEn ? 'en-US' : SITE_LANG,
 };
 
 const structuredData = jsonLd ?? defaultJsonLd;
 ---
 
 <!doctype html>
-<html lang="ko">
+<html lang={isEn ? 'en' : 'ko'}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{pageTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonicalUrl} />
+
+    {alternateFullUrl && (
+      <>
+        <link rel="alternate" hreflang={isEn ? 'en' : 'ko'} href={canonicalUrl} />
+        <link rel="alternate" hreflang={isEn ? 'ko' : 'en'} href={alternateFullUrl} />
+        <link rel="alternate" hreflang="x-default" href={isEn ? canonicalUrl : alternateFullUrl} />
+      </>
+    )}
+
     <link rel="icon" type="image/svg+xml" href={withBase('/favicon.svg')} />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -73,17 +93,20 @@ const structuredData = jsonLd ?? defaultJsonLd;
     <link
       rel="alternate"
       type="application/rss+xml"
-      title={`${SITE_TITLE} RSS`}
-      href={withBase('/rss.xml')}
+      title={`${activeSiteTitle} RSS`}
+      href={withBase(isEn ? '/en/rss.xml' : '/rss.xml')}
     />
 
     {GOOGLE_SITE_VERIFICATION && (
       <meta name="google-site-verification" content={GOOGLE_SITE_VERIFICATION} />
     )}
+    {NAVER_SITE_VERIFICATION && (
+      <meta name="naver-site-verification" content={NAVER_SITE_VERIFICATION} />
+    )}
 
     <meta property="og:type" content={ogType} />
-    <meta property="og:locale" content="ko_KR" />
-    <meta property="og:site_name" content={SITE_TITLE} />
+    <meta property="og:locale" content={isEn ? 'en_US' : 'ko_KR'} />
+    <meta property="og:site_name" content={activeSiteTitle} />
     <meta property="og:title" content={pageTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonicalUrl} />
@@ -119,10 +142,7 @@ const structuredData = jsonLd ?? defaultJsonLd;
     {GA_MEASUREMENT_ID && (
       <>
         <script async src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`} />
-        <script
-          is:inline
-          define:vars={{ gaId: GA_MEASUREMENT_ID }}
-        >
+        <script is:inline define:vars={{ gaId: GA_MEASUREMENT_ID }}>
           window.dataLayer = window.dataLayer || [];
           function gtag() {
             window.dataLayer.push(arguments);
@@ -144,10 +164,10 @@ const structuredData = jsonLd ?? defaultJsonLd;
         />
       </noscript>
     )}
-    <Header />
+    <Header lang={lang} alternatePath={alternatePath} />
     <main>
       <slot />
     </main>
-    <Footer />
+    <Footer lang={lang} />
   </body>
 </html>

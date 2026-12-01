@@ -11,7 +11,15 @@ export function withBase(path: string): string {
   return `${cleanBase}${cleanPath}`;
 }
 
-export function formatKoreanDate(date: Date): string {
+export function formatDateByLang(date: Date, lang: 'ko' | 'en' = 'ko'): string {
+  if (lang === 'en') {
+    return new Intl.DateTimeFormat('en-US', {
+      year: 'numeric',
+      month: 'short',
+      day: 'numeric',
+      timeZone: 'UTC',
+    }).format(date);
+  }
   return new Intl.DateTimeFormat('ko-KR', {
     year: 'numeric',
     month: 'long',
@@ -20,13 +28,18 @@ export function formatKoreanDate(date: Date): string {
   }).format(date);
 }
 
-export function toUrlSlug(value: string): string {
-  return value
-    .trim()
-    .toLowerCase()
-    .replace(/\s+/g, '-')
-    .replace(/[^\p{L}\p{N}-]+/gu, '')
-    .replace(/-+/g, '-')
-    .replace(/^-|-$/g, '') || 'etc';
+export function formatKoreanDate(date: Date): string {
+  return formatDateByLang(date, 'ko');
 }
 
+export function toUrlSlug(value: string): string {
+  return (
+    value
+      .trim()
+      .toLowerCase()
+      .replace(/\s+/g, '-')
+      .replace(/[^\p{L}\p{N}-]+/gu, '')
+      .replace(/-+/g, '-')
+      .replace(/^-|-$/g, '') || 'etc'
+  );
+}

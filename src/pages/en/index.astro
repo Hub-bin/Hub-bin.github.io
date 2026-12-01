@@ -1,0 +1,81 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PostCard from '../../components/PostCard.astro';
+import { estimateReadingMinutes, getPostPath, getPublishedPosts } from '../../lib/posts';
+import { EN_SITE_DESCRIPTION, EN_SITE_SUBTITLE, EN_SITE_TITLE } from '../../lib/site';
+import { formatDateByLang, withBase } from '../../lib/url';
+
+const posts = await getPublishedPosts('en');
+const [leadPost, ...restPosts] = posts;
+---
+
+<BaseLayout
+  lang="en"
+  alternatePath="/"
+  description={EN_SITE_DESCRIPTION}
+>
+  <div class="container">
+    <section class="masthead">
+      <span class="masthead-eyebrow">EARTH ARCHIVE · GLOBAL EDITION</span>
+      <h1>{EN_SITE_TITLE}</h1>
+      <p>{EN_SITE_SUBTITLE}</p>
+    </section>
+
+    {!leadPost ? (
+      <div class="page-card">
+        <h2>Global stories coming soon</h2>
+        <p>Our first English-edition deep dives are scheduled to publish shortly.</p>
+      </div>
+    ) : (
+      <>
+        <article class="featured-card">
+          <a href={withBase(getPostPath(leadPost))} class="featured-thumb" aria-label={leadPost.data.title}>
+            {leadPost.data.heroImage ? (
+              <img
+                src={withBase(leadPost.data.heroImage)}
+                alt={leadPost.data.heroAlt || leadPost.data.title}
+                loading="eager"
+                decoding="async"
+              />
+            ) : (
+              <div class="card-thumb-fallback">
+                <span>{leadPost.data.category}</span>
+              </div>
+            )}
+          </a>
+          <div class="featured-body">
+            <span class="featured-label">FEATURED STORY</span>
+            <div class="card-meta" style="margin-bottom: 0.25rem;">
+              <span class="category-badge">{leadPost.data.category}</span>
+              <time datetime={leadPost.data.pubDate.toISOString()}>
+                {formatDateByLang(leadPost.data.pubDate, 'en')} ·{' '}
+                {estimateReadingMinutes(leadPost.body, leadPost.data.readingMinutes, 'en')} min read
+              </time>
+            </div>
+            <h2>
+              <a href={withBase(getPostPath(leadPost))}>{leadPost.data.title}</a>
+            </h2>
+            <p>{leadPost.data.description}</p>
+            <a href={withBase(getPostPath(leadPost))} class="featured-cta">
+              Read full article →
+            </a>
+          </div>
+        </article>
+
+        {restPosts.length > 0 && (
+          <>
+            <div class="section-heading">
+              <h2>Latest Global Stories</h2>
+              <span>{restPosts.length} articles</span>
+            </div>
+            <section class="post-grid" aria-label="Latest English Articles">
+              {restPosts.map((post) => (
+                <PostCard post={post} />
+              ))}
+            </section>
+          </>
+        )}
+      </>
+    )}
+  </div>
+</BaseLayout>

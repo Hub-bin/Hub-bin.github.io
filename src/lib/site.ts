@@ -5,11 +5,19 @@ export const SITE_SUBTITLE =
 export const SITE_DESCRIPTION =
   '전 세계에서 화제가 되는 문화, 역사, 과학, 트렌드와 사람들의 이야기를 배경지식과 함께 깊이 있게 정리해 드리는 큐레이션 매거진 지구의 서재입니다.';
 export const SITE_LANG = 'ko-KR';
+
+export const EN_SITE_TITLE = 'Earth Archive';
+export const EN_SITE_SUBTITLE =
+  'Curated deep dives into global science, technology, culture, and everyday economics.';
+export const EN_SITE_DESCRIPTION =
+  'Earth Archive brings fact-checked, deeply researched stories on science, technology, culture, and global trends.';
+
 export const CONTACT_EMAIL = import.meta.env.PUBLIC_CONTACT_EMAIL || 'contact@example.com';
 
-// Google AdSense 승인 후 GitHub Repository Variables에 PUBLIC_ADSENSE_CLIENT (예: ca-pub-1234567890123456) 등록
+// Google AdSense / Search Console / Naver / Analytics
 export const ADSENSE_CLIENT_ID = import.meta.env.PUBLIC_ADSENSE_CLIENT || '';
 export const GOOGLE_SITE_VERIFICATION = import.meta.env.PUBLIC_GOOGLE_VERIFICATION || '';
+export const NAVER_SITE_VERIFICATION = import.meta.env.PUBLIC_NAVER_VERIFICATION || '';
 export const GA_MEASUREMENT_ID = import.meta.env.PUBLIC_GA_ID || 'G-QMDVFSBY3G';
 export const GTM_ID = import.meta.env.PUBLIC_GTM_ID || 'GTM-PJQGJ94F';
 
@@ -19,6 +27,14 @@ export const CATEGORIES = [
   '과학·테크',
   '사람·사연',
   '지식·상식',
+] as const;
+
+export const EN_CATEGORIES = [
+  'Science & Tech',
+  'World & Culture',
+  'Trends & Economy',
+  'Human Stories',
+  'Knowledge',
 ] as const;
 
 export const CATEGORY_DESCRIPTIONS: Record<string, string> = {

@@ -1,24 +1,30 @@
 ---
-import { SITE_SUBTITLE, SITE_TITLE } from '../lib/site';
+import { EN_SITE_SUBTITLE, EN_SITE_TITLE, SITE_SUBTITLE, SITE_TITLE } from '../lib/site';
 import { withBase } from '../lib/url';
 
+interface Props {
+  lang?: 'ko' | 'en';
+}
+
+const { lang = 'ko' } = Astro.props;
+const isEn = lang === 'en';
 const year = new Date().getFullYear();
 ---
 
 <footer class="site-footer">
   <div class="container footer-inner">
     <div>
-      <div class="footer-brand">{SITE_TITLE}</div>
-      <p style="margin: 0 0 0.35rem; font-size: 0.82rem;">{SITE_SUBTITLE}</p>
-      <p style="margin: 0; font-size: 0.78rem;">&copy; {year} {SITE_TITLE}. All rights reserved.</p>
+      <div class="footer-brand">{isEn ? EN_SITE_TITLE : SITE_TITLE}</div>
+      <p style="margin: 0 0 0.35rem; font-size: 0.82rem;">{isEn ? EN_SITE_SUBTITLE : SITE_SUBTITLE}</p>
+      <p style="margin: 0; font-size: 0.78rem;">&copy; {year} {isEn ? EN_SITE_TITLE : SITE_TITLE}. All rights reserved.</p>
     </div>
     <div class="footer-links">
-      <a href={withBase('/about/')}>블로그 소개</a>
-      <a href={withBase('/archive/')}>아카이브</a>
-      <a href={withBase('/privacy/')}>개인정보처리방침</a>
-      <a href={withBase('/terms/')}>이용약관</a>
-      <a href={withBase('/contact/')}>문의 및 게시중단 요청</a>
-      <a href={withBase('/rss.xml')}>RSS</a>
+      <a href={withBase(isEn ? '/en/' : '/')}>{isEn ? 'Home' : '홈'}</a>
+      <a href={withBase(isEn ? '/' : '/en/')}>{isEn ? 'Korean Edition' : 'English Edition'}</a>
+      <a href={withBase('/about/')}>{isEn ? 'About' : '블로그 소개'}</a>
+      <a href={withBase('/privacy/')}>{isEn ? 'Privacy' : '개인정보처리방침'}</a>
+      <a href={withBase('/terms/')}>{isEn ? 'Terms' : '이용약관'}</a>
+      <a href={withBase('/contact/')}>{isEn ? 'Contact' : '문의 및 게시중단 요청'}</a>
     </div>
   </div>
 </footer>
