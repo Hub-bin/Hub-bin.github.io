@@ -36,6 +36,11 @@ from db import (  # noqa: E402
 from media_finder import is_commercial_safe_license  # noqa: E402
 from publish_post import fix_korean_markdown_bold, publish_from_payload, sanitize_slug  # noqa: E402
 from scheduler import KST, build_buffer_report, find_next_available_slots  # noqa: E402
+from x_poster import (  # noqa: E402
+    build_oauth1_header,
+    compose_tweet_text,
+    find_unposted_live_posts,
+)
 
 SAMPLE_LIST_HTML = """
 <table>
@@ -375,6 +380,64 @@ posts:
             result = md_path.read_text(encoding="utf-8")
             self.assertIn("https://link.coupang.com/a/test123", result)
             self.assertIn(COUPANG_REQUIRED_DISCLOSURE, result)
+
+    def test_x_poster_oauth_and_tweet_composer(self) -> None:
+        header = build_oauth1_header(
+            "POST",
+            "https://api.x.com/2/tweets",
+            api_key="ck",
+            api_secret="cs",
+            access_token="at",
+            access_token_secret="ats",
+            nonce="fixednonce",
+            timestamp="1796100000",
+        )
+        self.assertTrue(header.startswith("OAuth "))
+        self.assertIn('oauth_consumer_key="ck"', header)
+        self.assertIn('oauth_token="at"', header)
+        self.assertIn('oauth_signature_method="HMAC-SHA1"', header)
+        self.assertIn("oauth_signature=", header)
+
+        ko_tweet = compose_tweet_text(
+            {
+                "lang": "ko",
+                "title": "철갑탄도 막아내는 복합 금속 폼, 자동차 충돌 심각도를 94% 낮출까?",
+                "description": "노스캐롤라이나 주립대 연구진이 개발한 신소재 시뮬레이션 결과를 정리했습니다.",
+                "tags": ["복합금속폼", "자동차안전", "신소재"],
+            },
+            "composite-metal-foam-car-safety",
+        )
+        self.assertIn("https://hub-bin.github.io/posts/composite-metal-foam-car-safety/", ko_tweet)
+        self.assertIn("#복합금속폼", ko_tweet)
+
+        en_tweet = compose_tweet_text(
+            {
+                "lang": "en",
+                "title": "How Bullet-Stopping Composite Metal Foam Could Cut Car Crash Severity by 94%",
+                "description": "Engineering simulations from NC State show major safety gains.",
+                "tags": ["AutoSafety", "Materials"],
+            },
+            "en-composite-metal-foam-car-safety",
+        )
+        self.assertIn("https://hub-bin.github.io/en/posts/composite-metal-foam-car-safety/", en_tweet)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            posts_dir = Path(tmp)
+            (posts_dir / "live-post.md").write_text(
+                "---\nlang: ko\ntitle: 공개글\ndescription: 설명\npubDate: '2026-12-01T10:00:00+09:00'\n---\n본문\n",
+                encoding="utf-8",
+            )
+            (posts_dir / "future-post.md").write_text(
+                "---\nlang: ko\ntitle: 미래글\ndescription: 설명\npubDate: '2026-12-05T10:00:00+09:00'\n---\n본문\n",
+                encoding="utf-8",
+            )
+            now = datetime(2026, 12, 1, 15, 0, tzinfo=KST)
+            found = find_unposted_live_posts(posts_dir, {}, lang_filter="ko", now=now)
+            self.assertEqual([f["slug"] for f in found], ["live-post"])
+            found_after = find_unposted_live_posts(
+                posts_dir, {"live-post": {"tweet_id": "123"}}, lang_filter="ko", now=now
+            )
+            self.assertEqual(found_after, [])
 
 
 if __name__ == "__main__":
