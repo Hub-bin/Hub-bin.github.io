@@ -12,7 +12,7 @@ from typing import Any
 
 from db import REPO_ROOT
 
-DEFAULT_SITE_BASE = "https://hub-bin.github.io/earth-archive"
+DEFAULT_SITE_BASE = "https://hub-bin.github.io"
 
 
 def _extract_headings(body: str) -> list[str]:

@@ -17,7 +17,8 @@ export const CONTACT_EMAIL = import.meta.env.PUBLIC_CONTACT_EMAIL || 'dudqls103@
 // Google AdSense / Search Console / Naver / Analytics
 export const ADSENSE_CLIENT_ID = import.meta.env.PUBLIC_ADSENSE_CLIENT || '';
 export const GOOGLE_SITE_VERIFICATION = import.meta.env.PUBLIC_GOOGLE_VERIFICATION || '';
-export const NAVER_SITE_VERIFICATION = import.meta.env.PUBLIC_NAVER_VERIFICATION || '';
+export const NAVER_SITE_VERIFICATION =
+  import.meta.env.PUBLIC_NAVER_VERIFICATION || '7e6849151f4b4ff81c683563a172bbc4d3611591';
 export const GA_MEASUREMENT_ID = import.meta.env.PUBLIC_GA_ID || 'G-QMDVFSBY3G';
 export const GTM_ID = import.meta.env.PUBLIC_GTM_ID || 'GTM-PJQGJ94F';
 

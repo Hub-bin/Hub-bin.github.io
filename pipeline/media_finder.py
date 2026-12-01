@@ -17,7 +17,7 @@ import requests
 from db import REPO_ROOT, load_config, resolve_repo_path
 
 COMMONS_API = "https://commons.wikimedia.org/w/api.php"
-USER_AGENT = "EarthArchiveBlogBot/1.0 (https://github.com/Hub-bin/earth-archive)"
+USER_AGENT = "EarthArchiveBlogBot/1.0 (https://hub-bin.github.io)"
 
 # 상업적 블로그(애드센스 포함)에서도 출처 표기 시 안전하게 사용할 수 있는 라이선스 패턴
 SAFE_LICENSE_PREFIXES = (
