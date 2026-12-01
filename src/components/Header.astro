@@ -27,8 +27,8 @@ const switchHref = withBase(alternatePath ?? (isEn ? '/' : '/en/'));
       <a href={withBase(isEn ? '/en/archive/' : '/archive/')}>
         {isEn ? 'Archive' : '아카이브·검색'}
       </a>
-      <a href={withBase('/about/')}>{isEn ? 'About' : '소개'}</a>
-      <a href={withBase('/contact/')}>{isEn ? 'Contact' : '문의'}</a>
+      <a href={withBase(isEn ? '/en/about/' : '/about/')}>{isEn ? 'About' : '소개'}</a>
+      <a href={withBase(isEn ? '/en/contact/' : '/contact/')}>{isEn ? 'Contact' : '문의'}</a>
       <a href={withBase(isEn ? '/en/rss.xml' : '/rss.xml')}>RSS</a>
       <a href={switchHref} class="lang-switch" title={isEn ? '한국어판으로 보기' : 'Switch to English Edition'}>
         {isEn ? '한국어' : 'EN'}

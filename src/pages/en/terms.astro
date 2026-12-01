@@ -1,0 +1,53 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { CONTACT_EMAIL, EN_SITE_TITLE } from '../../lib/site';
+---
+
+<BaseLayout
+  lang="en"
+  alternatePath="/terms/"
+  title="Terms of Use"
+  description={`Terms of Use, copyright notice, and informational disclaimers for ${EN_SITE_TITLE}.`}
+>
+  <div class="article-container">
+    <article class="page-card prose">
+      <h1>Terms of Use</h1>
+      <p>
+        These terms outline general conditions for reading and referencing content published on{' '}
+        {EN_SITE_TITLE} ("this site").
+      </p>
+
+      <h2>1. Informational Purpose &amp; Disclaimer</h2>
+      <ul>
+        <li>
+          All articles on this site are written for general educational and informational purposes.
+        </li>
+        <li>
+          Topics touching on law, medicine, finance, or business provide general background only and
+          do not replace advice from qualified professionals.
+        </li>
+        <li>
+          While we verify facts carefully at publication, statistics, policies, and regulations may
+          evolve over time.
+        </li>
+      </ul>
+
+      <h2>2. Copyright &amp; Attribution</h2>
+      <p>
+        Original text, editorial structure, and bespoke illustrations on this site belong to{' '}
+        {EN_SITE_TITLE}. Brief quotations require clear attribution and a link back to the source
+        article. Third-party photographs included in articles are used under Public Domain or
+        Creative Commons licenses with original creator attribution.
+      </p>
+
+      <h2>3. Corrections &amp; Rights Inquiries</h2>
+      <p>
+        To report an inaccuracy or request content removal, please contact{' '}
+        <a href={`mailto:${CONTACT_EMAIL}`} style="text-decoration: underline;">
+          <strong>{CONTACT_EMAIL}</strong>
+        </a>
+        .
+      </p>
+    </article>
+  </div>
+</BaseLayout>

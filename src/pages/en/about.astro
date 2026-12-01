@@ -1,0 +1,39 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { EN_SITE_TITLE } from '../../lib/site';
+---
+
+<BaseLayout
+  lang="en"
+  alternatePath="/about/"
+  title="About"
+  description={`Learn about ${EN_SITE_TITLE}'s editorial mission, fact-checking standards, and content principles.`}
+>
+  <div class="article-container">
+    <article class="page-card prose">
+      <h1>About {EN_SITE_TITLE}</h1>
+      <p>
+        <strong>{EN_SITE_TITLE}</strong> is an independent online curation magazine exploring
+        fascinating developments in global science, technology, food and cultural history,
+        platform economics, and everyday knowledge—written with clear context and verified facts.
+      </p>
+      <h2>Editorial Principles</h2>
+      <ul>
+        <li>
+          <strong>Context Over Clickbait</strong>: Rather than repeating brief headlines, we dig
+          into the historical, scientific, and economic background behind why a story matters.
+        </li>
+        <li>
+          <strong>Original Writing &amp; Copyright Respect</strong>: Every article is researched,
+          fact-checked against reputable sources, and written originally. Photographs used in our
+          features come strictly from Public Domain or Creative Commons licensed collections with
+          clear attribution.
+        </li>
+        <li>
+          <strong>Safe, Reader-First Standards</strong>: We exclude sensationalism, harassment, and
+          unverified rumors in favor of thoughtful, accessible reporting for a global audience.
+        </li>
+      </ul>
+    </article>
+  </div>
+</BaseLayout>

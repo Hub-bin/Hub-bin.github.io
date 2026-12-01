@@ -1,0 +1,34 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { CONTACT_EMAIL, EN_SITE_TITLE } from '../../lib/site';
+---
+
+<BaseLayout
+  lang="en"
+  alternatePath="/contact/"
+  title="Contact & Corrections"
+  description={`Contact ${EN_SITE_TITLE} for factual corrections, copyright inquiries, or collaborations.`}
+>
+  <div class="article-container">
+    <article class="page-card prose">
+      <h1>Contact &amp; Takedown Requests</h1>
+      <p>
+        If you spot a factual error, wish to request a copyright or rights-related takedown, or
+        would like to reach out regarding editorial collaborations at {EN_SITE_TITLE}, please email
+        us directly:
+      </p>
+      <ul>
+        <li>
+          <strong>Email</strong>:{' '}
+          <a href={`mailto:${CONTACT_EMAIL}`} style="text-decoration: underline;">
+            {CONTACT_EMAIL}
+          </a>
+        </li>
+        <li>
+          <strong>What to Include</strong>: Please provide the relevant article URL and details of
+          your request so we can review and respond promptly.
+        </li>
+      </ul>
+    </article>
+  </div>
+</BaseLayout>

@@ -12,7 +12,7 @@ export const EN_SITE_SUBTITLE =
 export const EN_SITE_DESCRIPTION =
   'Earth Archive brings fact-checked, deeply researched stories on science, technology, culture, and global trends.';
 
-export const CONTACT_EMAIL = import.meta.env.PUBLIC_CONTACT_EMAIL || 'contact@example.com';
+export const CONTACT_EMAIL = import.meta.env.PUBLIC_CONTACT_EMAIL || 'dudqls103@nate.com';
 
 // Google AdSense / Search Console / Naver / Analytics
 export const ADSENSE_CLIENT_ID = import.meta.env.PUBLIC_ADSENSE_CLIENT || '';
