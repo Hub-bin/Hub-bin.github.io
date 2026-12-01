@@ -47,8 +47,9 @@
         - 마무리 인사이트 (독자가 얻어갈 상식/생각거리)
      5. 깔끔하고 정중한 해요체 또는 합니다체 유지
    - **카테고리(5종 중 택1)**: `세계·문화`, `이슈·트렌드`, `과학·테크`, `사람·사연`, `지식·상식`
-   - **썸네일/삽화 (선택 권장)**:
-     - 원문 이미지 대신 `image-generator`로 주제에 맞는 깔끔한 에디토리얼 일러스트를 생성해 `public/images/<slug>.png`에 저장하고, `heroImage: "/images/<slug>.png"`로 연결합니다.
+   - **썸네일/삽화 & 저작권 안전 본문 사진 (권장)**:
+     - 대표 썸네일(`heroImage`): `image-generator`로 주제에 맞는 깔끔한 에디토리얼 일러스트를 생성해 `public/images/<slug>.jpg`에 저장합니다.
+     - 본문 실물/참고 사진: `python3 pipeline/media_finder.py "<영문 키워드>" --download-first <파일명>`으로 **Wikimedia Commons의 Public Domain / CC0 / CC BY / CC BY-SA 검증 이미지**만 내려받아 출처·라이선스 캡션과 함께 본문에 삽입합니다. (원문 커뮤니티 이미지 무단 복사 금지)
 6. **예약 발행 파일 저장**
    - 임시 JSON 파일(예: `pipeline/work/post_ready.json`)을 작성한 뒤:
      ```bash

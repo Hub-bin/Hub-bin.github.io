@@ -536,6 +536,23 @@ main {
   margin: 0 0 1.3rem;
 }
 
+.prose img {
+  margin: 1.6rem auto 0.5rem;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+
+.prose p > img + em,
+.prose p > img + br + em {
+  display: block;
+  text-align: center;
+  font-style: normal;
+  font-size: 0.82rem;
+  color: var(--text-subtle);
+  margin-bottom: 1.4rem;
+}
+
 .prose strong {
   color: var(--text);
   font-weight: 700;

@@ -13,7 +13,8 @@ sys.path.insert(0, str(PIPELINE_DIR))
 
 from collector import evaluate_prefilter, parse_article_html, parse_list_html  # noqa: E402
 from db import article_exists, fetch_by_status, get_connection, init_db, insert_article  # noqa: E402
-from publish_post import publish_from_payload, sanitize_slug  # noqa: E402
+from media_finder import is_commercial_safe_license  # noqa: E402
+from publish_post import fix_korean_markdown_bold, publish_from_payload, sanitize_slug  # noqa: E402
 from scheduler import KST, build_buffer_report, find_next_available_slots  # noqa: E402
 
 SAMPLE_LIST_HTML = """
@@ -174,6 +175,18 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual(sanitize_slug("  Hello World!! 2026 "), "hello-world-2026")
         with self.assertRaises(ValueError):
             sanitize_slug("한글만있는슬러그")
+
+    def test_korean_bold_fixer_and_license_check(self) -> None:
+        raw = "최근 **'제2의 아타리 쇼크(Atari Shock)'**라는 말이 돕니다. 일반 **강조** 는 유지."
+        fixed = fix_korean_markdown_bold(raw)
+        self.assertIn("<strong>'제2의 아타리 쇼크(Atari Shock)'</strong>라는", fixed)
+        self.assertIn("**강조**", fixed)
+
+        self.assertTrue(is_commercial_safe_license("Public domain"))
+        self.assertTrue(is_commercial_safe_license("CC BY-SA 4.0"))
+        self.assertTrue(is_commercial_safe_license("CC0"))
+        self.assertFalse(is_commercial_safe_license("CC BY-NC 4.0"))
+        self.assertFalse(is_commercial_safe_license("Copyrighted"))
 
 
 if __name__ == "__main__":

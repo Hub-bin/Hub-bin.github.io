@@ -30,6 +30,44 @@ ALLOWED_CATEGORIES = {
     "지식·상식",
 }
 
+# CommonMark에서 **'...'**라는 / **...)**은 처럼 따옴표·괄호와 한글 조사가 맞닿을 때
+# 볼드 처리가 풀려 ** 기호가 그대로 노출되는 문제를 방지합니다.
+BOLD_SPAN_RE = re.compile(r"\*\*(.+?)\*\*")
+EDGE_PUNCT_CHARS = set("'\"()[]{}<>‘’“”.,!?;:·~")
+
+
+def fix_korean_markdown_bold(markdown_text: str) -> str:
+    """문장부호+한글 조사 충돌로 깨지는 **강조** 문법을 안전한 <strong> 태그로 정규화합니다."""
+    lines = markdown_text.splitlines()
+    in_code_block = False
+    fixed_lines: list[str] = []
+
+    def _replace(match: re.Match[str]) -> str:
+        inner = match.group(1)
+        if not inner.strip():
+            return match.group(0)
+        # 시작/끝이 문장부호이거나 바로 뒤에 공백이 아닌 문자(한글 조사 등)가 붙는 경우 안전하게 <strong> 변환
+        end_idx = match.end()
+        next_char = line[end_idx] if end_idx < len(line) else ""
+        starts_or_ends_punct = (inner[0] in EDGE_PUNCT_CHARS) or (inner[-1] in EDGE_PUNCT_CHARS)
+        tight_korean_suffix = bool(next_char) and not next_char.isspace()
+        if starts_or_ends_punct or tight_korean_suffix:
+            return f"<strong>{inner}</strong>"
+        return match.group(0)
+
+    for line in lines:
+        stripped = line.lstrip()
+        if stripped.startswith("```"):
+            in_code_block = not in_code_block
+            fixed_lines.append(line)
+            continue
+        if in_code_block:
+            fixed_lines.append(line)
+            continue
+        fixed_lines.append(BOLD_SPAN_RE.sub(_replace, line))
+
+    return "\n".join(fixed_lines)
+
 
 def sanitize_slug(raw_slug: str) -> str:
     slug = raw_slug.strip().lower()
@@ -64,7 +102,8 @@ def render_markdown(frontmatter: dict[str, Any], body: str) -> str:
         sort_keys=False,
         default_flow_style=False,
     ).strip()
-    return f"---\n{fm_yaml}\n---\n\n{body.strip()}\n"
+    normalized_body = fix_korean_markdown_bold(body.strip())
+    return f"---\n{fm_yaml}\n---\n\n{normalized_body}\n"
 
 
 def publish_from_payload(
