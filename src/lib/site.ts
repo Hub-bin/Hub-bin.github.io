@@ -1,7 +1,9 @@
-export const SITE_TITLE = '지구촌 인사이트 노트';
-export const SITE_SUBTITLE = '세계의 흥미로운 이야기, 문화, 과학, 트렌드를 깊이 있게 풀어내는 큐레이션 매거진';
+export const SITE_TITLE = '지구의 서재';
+export const SITE_ENG_TITLE = 'EARTH ARCHIVE';
+export const SITE_SUBTITLE =
+  '세상의 흥미로운 이야기, 문화, 과학, 트렌드를 배경지식과 함께 차분히 풀어내는 온라인 매거진';
 export const SITE_DESCRIPTION =
-  '전 세계의 화제가 되는 이슈와 흥미로운 역사·문화·과학·생활 이야기를 배경지식과 함께 알기 쉽게 정리해 드립니다.';
+  '전 세계에서 화제가 되는 문화, 역사, 과학, 트렌드와 사람들의 이야기를 배경지식과 함께 깊이 있게 정리해 드리는 큐레이션 매거진 지구의 서재입니다.';
 export const SITE_LANG = 'ko-KR';
 export const CONTACT_EMAIL = import.meta.env.PUBLIC_CONTACT_EMAIL || 'contact@example.com';
 
@@ -10,9 +12,17 @@ export const ADSENSE_CLIENT_ID = import.meta.env.PUBLIC_ADSENSE_CLIENT || '';
 export const GOOGLE_SITE_VERIFICATION = import.meta.env.PUBLIC_GOOGLE_VERIFICATION || '';
 
 export const CATEGORIES = [
-  '글로벌 이슈',
-  '역사·문화',
-  '과학·기술',
-  '흥미로운 사연',
-  '생활·상식',
+  '세계·문화',
+  '이슈·트렌드',
+  '과학·테크',
+  '사람·사연',
+  '지식·상식',
 ] as const;
+
+export const CATEGORY_DESCRIPTIONS: Record<string, string> = {
+  '세계·문화': '나라마다 다른 생활 방식, 음식 문화, 의외의 역사적 비화',
+  '이슈·트렌드': '해외에서 주목받는 사회 현상과 흥미로운 최신 흐름',
+  '과학·테크': '일상 속 과학 원리, 자연의 신비, 기술 발전 이야기',
+  '사람·사연': '전 세계 사람들의 유쾌하거나 따뜻한 경험담과 에피소드',
+  '지식·상식': '알아두면 대화가 즐거워지는 실용적인 잡학과 배경지식',
+};

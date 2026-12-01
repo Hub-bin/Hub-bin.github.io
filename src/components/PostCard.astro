@@ -1,5 +1,6 @@
 ---
 import type { BlogPost } from '../lib/posts';
+import { estimateReadingMinutes } from '../lib/posts';
 import { formatKoreanDate, toUrlSlug, withBase } from '../lib/url';
 
 interface Props {
@@ -7,8 +8,9 @@ interface Props {
 }
 
 const { post } = Astro.props;
-const { title, description, pubDate, category, tags, heroImage, heroAlt } = post.data;
+const { title, description, pubDate, category, tags, heroImage, heroAlt, readingMinutes } = post.data;
 const href = withBase(`/posts/${post.id}/`);
+const minutes = estimateReadingMinutes(post.body, readingMinutes);
 ---
 
 <article class="post-card">
@@ -16,7 +18,9 @@ const href = withBase(`/posts/${post.id}/`);
     {heroImage ? (
       <img src={withBase(heroImage)} alt={heroAlt || title} loading="lazy" decoding="async" />
     ) : (
-      <div class="card-thumb-fallback">{category}</div>
+      <div class="card-thumb-fallback">
+        <span>{category}</span>
+      </div>
     )}
   </a>
   <div class="card-body">
@@ -30,12 +34,13 @@ const href = withBase(`/posts/${post.id}/`);
       <a href={href}>{title}</a>
     </h2>
     <p class="card-desc">{description}</p>
-    {tags.length > 0 && (
+    <div class="card-footer-meta">
       <div class="card-tags">
         {tags.slice(0, 3).map((tag) => (
           <span>#{tag}</span>
         ))}
       </div>
-    )}
+      <span>약 {minutes}분</span>
+    </div>
   </div>
 </article>

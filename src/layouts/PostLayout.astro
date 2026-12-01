@@ -86,6 +86,7 @@ const articleJsonLd = {
       {heroImage && (
         <figure class="article-hero">
           <img src={withBase(heroImage)} alt={heroAlt || title} loading="eager" decoding="async" />
+          {heroAlt && <figcaption>{heroAlt}</figcaption>}
         </figure>
       )}
 

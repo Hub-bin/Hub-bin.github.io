@@ -1,5 +1,5 @@
 ---
-import { SITE_TITLE } from '../lib/site';
+import { SITE_SUBTITLE, SITE_TITLE } from '../lib/site';
 import { withBase } from '../lib/url';
 
 const year = new Date().getFullYear();
@@ -7,7 +7,11 @@ const year = new Date().getFullYear();
 
 <footer class="site-footer">
   <div class="container footer-inner">
-    <p style="margin: 0;">&copy; {year} {SITE_TITLE}. All rights reserved.</p>
+    <div>
+      <div class="footer-brand">{SITE_TITLE}</div>
+      <p style="margin: 0 0 0.35rem; font-size: 0.82rem;">{SITE_SUBTITLE}</p>
+      <p style="margin: 0; font-size: 0.78rem;">&copy; {year} {SITE_TITLE}. All rights reserved.</p>
+    </div>
     <div class="footer-links">
       <a href={withBase('/about/')}>블로그 소개</a>
       <a href={withBase('/privacy/')}>개인정보처리방침</a>

@@ -141,7 +141,7 @@ class PipelineTests(unittest.TestCase):
                     "slug": "nordic-coffee-culture",
                     "title": "북유럽이 세계 최고 커피 소비국이 된 의외의 이유",
                     "description": "핀란드와 스웨덴 등 북유럽 국가에서 커피가 일상 문화로 자리 잡은 기후적·역사적 배경을 정리했습니다.",
-                    "category": "역사·문화",
+                    "category": "세계·문화",
                     "tags": ["북유럽", "커피문화", "피카"],
                     "sourceNote": "해외 문화 화제를 바탕으로 배경지식을 보강해 재구성했습니다.",
                     "body": long_body,

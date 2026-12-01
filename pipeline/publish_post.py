@@ -23,11 +23,11 @@ from db import (
 from scheduler import find_next_available_slots, parse_pub_date
 
 ALLOWED_CATEGORIES = {
-    "글로벌 이슈",
-    "역사·문화",
-    "과학·기술",
-    "흥미로운 사연",
-    "생활·상식",
+    "세계·문화",
+    "이슈·트렌드",
+    "과학·테크",
+    "사람·사연",
+    "지식·상식",
 }
 
 
@@ -45,7 +45,7 @@ def validate_post_payload(payload: dict[str, Any], *, min_body_chars: int = 800,
         if not str(payload.get(field, "")).strip():
             raise ValueError(f"필수 필드가 비어 있습니다: {field}")
 
-    category = str(payload.get("category", "글로벌 이슈")).strip()
+    category = str(payload.get("category", "이슈·트렌드")).strip()
     if category not in ALLOWED_CATEGORIES:
         raise ValueError(f"허용되지 않은 카테고리입니다: {category} (허용: {sorted(ALLOWED_CATEGORIES)})")
 
@@ -104,7 +104,7 @@ def publish_from_payload(
         "title": str(payload["title"]).strip(),
         "description": str(payload["description"]).strip(),
         "pubDate": pub_date_iso,
-        "category": str(payload.get("category", "글로벌 이슈")).strip(),
+        "category": str(payload.get("category", "이슈·트렌드")).strip(),
         "tags": [str(t).strip().lstrip("#") for t in tags if str(t).strip()],
     }
 
