@@ -58,6 +58,7 @@ jobs:
           PUBLIC_GTM_ID: ${{ vars.PUBLIC_GTM_ID }}
           PUBLIC_AMAZON_TAG: ${{ vars.PUBLIC_AMAZON_TAG }}
           PUBLIC_COUPANG_ID: ${{ vars.PUBLIC_COUPANG_ID }}
+          PUBLIC_COUPANG_BANNER_ID: ${{ vars.PUBLIC_COUPANG_BANNER_ID }}
           PUBLIC_CONTACT_EMAIL: ${{ vars.PUBLIC_CONTACT_EMAIL }}
         run: npm run build
 

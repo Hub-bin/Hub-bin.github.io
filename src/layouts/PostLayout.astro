@@ -3,6 +3,7 @@ import type { MarkdownHeading } from 'astro';
 import BaseLayout from './BaseLayout.astro';
 import AdSlot from '../components/AdSlot.astro';
 import AffiliateCard from '../components/AffiliateCard.astro';
+import CoupangBanner from '../components/CoupangBanner.astro';
 import PostCard from '../components/PostCard.astro';
 import type { BlogPost } from '../lib/posts';
 import { estimateReadingMinutes, getPostPath, getTranslationPath } from '../lib/posts';
@@ -137,6 +138,8 @@ const articleJsonLd = {
       </div>
 
       <AffiliateCard items={affiliateItems} lang={lang} disclosure={affiliateDisclosure} />
+
+      <CoupangBanner lang={lang} />
 
       {sourceNote && (
         <aside class="source-box">

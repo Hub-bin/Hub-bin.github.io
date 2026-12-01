@@ -1004,3 +1004,17 @@ main {
   color: var(--text-subtle);
   line-height: 1.5;
 }
+
+.coupang-banner-box {
+  margin-top: 1.8rem;
+  padding: 1rem;
+  border-radius: 14px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+}
+
+.coupang-banner-inner {
+  display: flex;
+  justify-content: center;
+  overflow-x: auto;
+}
