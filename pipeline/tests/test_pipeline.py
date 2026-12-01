@@ -17,6 +17,7 @@ from collector import (  # noqa: E402
     parse_fmkorea_article_html,
     parse_fmkorea_list_html,
     parse_list_html,
+    parse_rss_xml,
 )
 from db import (  # noqa: E402
     article_exists,
@@ -280,6 +281,25 @@ class PipelineTests(unittest.TestCase):
         self.assertIn("피트니스 클럽", body)
         self.assertEqual(imgs, 1)
         self.assertEqual(views, 492654)
+
+    def test_rss_xml_parsing(self) -> None:
+        sample_rss = """<?xml version="1.0" encoding="UTF-8"?>
+        <rss version="2.0"><channel><title>ScienceDaily</title>
+          <item>
+            <title>New battery chemistry doubles winter EV range</title>
+            <link>https://example.com/battery-news</link>
+            <guid>battery-2026-01</guid>
+            <pubDate>Tue, 01 Dec 2026 06:00:00 GMT</pubDate>
+            <description>&lt;p&gt;Researchers discovered a cold-resistant electrolyte.&lt;/p&gt;</description>
+          </item>
+        </channel></rss>
+        """
+        gallery = {"id": "sciencedaily_top", "name": "ScienceDaily 과학 뉴스", "site": "rss", "type": "rss"}
+        items = parse_rss_xml(sample_rss, gallery)
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0].title, "New battery chemistry doubles winter EV range")
+        self.assertEqual(items[0].url, "https://example.com/battery-news")
+        self.assertIn("cold-resistant electrolyte", items[0].body_text)
 
 
 if __name__ == "__main__":

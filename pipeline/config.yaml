@@ -4,6 +4,7 @@ galleries:
     name: 싱글벙글지구촌
     site: dcinside
     type: mgallery
+    enabled: true
     recommend_only: true
     min_recommends: 25
     min_views: 1000
@@ -12,6 +13,7 @@ galleries:
     name: 실시간베스트
     site: dcinside
     type: board
+    enabled: true
     recommend_only: false
     min_recommends: 40
     min_views: 3000
@@ -20,9 +22,38 @@ galleries:
     name: 에펨코리아 포텐 최신순
     site: fmkorea
     type: best_latest
+    enabled: false  # 자동 HTTP 요청 시 403 제한으로 기본 비활성화
     min_recommends: 80
     min_views: 0
     max_pages: 1
+  - id: hackernews_top
+    name: Hacker News 인기글
+    site: hackernews
+    type: topstories
+    enabled: true
+    min_recommends: 150
+    max_items: 15
+  - id: sciencedaily_top
+    name: ScienceDaily 과학 뉴스
+    site: rss
+    type: rss
+    enabled: true
+    feed_url: "https://www.sciencedaily.com/rss/top/science.xml"
+    max_items: 10
+  - id: bbc_world
+    name: BBC World 뉴스
+    site: rss
+    type: rss
+    enabled: true
+    feed_url: "https://feeds.bbci.co.uk/news/world/rss.xml"
+    max_items: 10
+  - id: arstechnica
+    name: Ars Technica 테크
+    site: rss
+    type: rss
+    enabled: true
+    feed_url: "https://feeds.arstechnica.com/arstechnica/index"
+    max_items: 10
 
 request:
   timeout_seconds: 12
