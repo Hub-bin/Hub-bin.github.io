@@ -12,6 +12,7 @@ import {
   SITE_DESCRIPTION,
   SITE_LANG,
   SITE_TITLE,
+  TWITTER_HANDLE,
 } from '../lib/site';
 import { withBase } from '../lib/url';
 import '../styles/global.css';
@@ -115,6 +116,8 @@ const structuredData = jsonLd ?? defaultJsonLd;
     {modifiedTime && <meta property="article:modified_time" content={modifiedTime} />}
 
     <meta name="twitter:card" content={resolvedOgImage ? 'summary_large_image' : 'summary'} />
+    <meta name="twitter:site" content={TWITTER_HANDLE} />
+    <meta name="twitter:creator" content={TWITTER_HANDLE} />
     <meta name="twitter:title" content={pageTitle} />
     <meta name="twitter:description" content={description} />
     {resolvedOgImage && <meta name="twitter:image" content={resolvedOgImage} />}

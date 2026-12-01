@@ -1,5 +1,5 @@
 ---
-import { EN_SITE_SUBTITLE, EN_SITE_TITLE, SITE_SUBTITLE, SITE_TITLE } from '../lib/site';
+import { EN_SITE_SUBTITLE, EN_SITE_TITLE, SITE_SUBTITLE, SITE_TITLE, TWITTER_URL } from '../lib/site';
 import { withBase } from '../lib/url';
 
 interface Props {
@@ -25,6 +25,7 @@ const year = new Date().getFullYear();
       <a href={withBase(isEn ? '/en/privacy/' : '/privacy/')}>{isEn ? 'Privacy' : '개인정보처리방침'}</a>
       <a href={withBase(isEn ? '/en/terms/' : '/terms/')}>{isEn ? 'Terms' : '이용약관'}</a>
       <a href={withBase(isEn ? '/en/contact/' : '/contact/')}>{isEn ? 'Contact' : '문의 및 게시중단 요청'}</a>
+      <a href={TWITTER_URL} target="_blank" rel="noopener noreferrer">X (@dudqls103)</a>
       <a href={withBase(isEn ? '/en/rss.xml' : '/rss.xml')}>RSS</a>
     </div>
   </div>

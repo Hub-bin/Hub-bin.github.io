@@ -13,6 +13,8 @@ export const EN_SITE_DESCRIPTION =
   'Earth Archive brings fact-checked, deeply researched stories on science, technology, culture, and global trends.';
 
 export const CONTACT_EMAIL = import.meta.env.PUBLIC_CONTACT_EMAIL || 'dudqls103@nate.com';
+export const TWITTER_HANDLE = '@dudqls103';
+export const TWITTER_URL = 'https://x.com/dudqls103';
 
 // Google AdSense / Search Console / Naver / Analytics
 export const ADSENSE_CLIENT_ID = import.meta.env.PUBLIC_ADSENSE_CLIENT || '';

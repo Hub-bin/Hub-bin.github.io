@@ -9,7 +9,7 @@ export async function GET(context: APIContext) {
   return rss({
     title: `${EN_SITE_TITLE} (English Edition)`,
     description: EN_SITE_DESCRIPTION,
-    site: context.site ?? 'https://example.github.io',
+    site: context.site ?? 'https://hub-bin.github.io',
     items: posts.map((post) => ({
       title: post.data.title,
       pubDate: post.data.pubDate,
