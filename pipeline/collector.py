@@ -367,6 +367,7 @@ def evaluate_prefilter(
     prefilter_cfg: dict[str, Any],
     *,
     site: str = "dcinside",
+    min_body_chars_override: int | None = None,
 ) -> tuple[bool, str]:
     """1차 안전/저작권/품질 필터링."""
     combined = f"{title}\n{body_text}".lower()
@@ -378,7 +379,11 @@ def evaluate_prefilter(
     if site in {"rss", "hackernews"}:
         return True, ""
 
-    min_chars = int(prefilter_cfg.get("min_body_chars", 70))
+    min_chars = int(
+        min_body_chars_override
+        if min_body_chars_override is not None
+        else prefilter_cfg.get("min_body_chars", 70)
+    )
     plain_len = len(re.sub(r"\s+", "", body_text))
     if plain_len < min_chars:
         return False, f"본문 텍스트 부족({plain_len}자 < {min_chars}자, 단순 짤방 가능성)"
@@ -674,7 +679,12 @@ def collect(
                         views = item.views
 
                     passed, reason = evaluate_prefilter(
-                        item.title, body_text, image_count, prefilter_cfg, site=site
+                        item.title,
+                        body_text,
+                        image_count,
+                        prefilter_cfg,
+                        site=site,
+                        min_body_chars_override=gallery.get("min_body_chars"),
                     )
                     status = "collected" if passed else "prefilter_rejected"
                     fetched_count += 1

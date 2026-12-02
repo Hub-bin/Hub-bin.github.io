@@ -18,6 +18,26 @@ galleries:
     min_recommends: 40
     min_views: 3000
     max_pages: 1
+  - id: stockus
+    name: 미국주식 마이너갤러리
+    site: dcinside
+    type: mgallery
+    enabled: true
+    recommend_only: true
+    min_recommends: 20
+    min_views: 1000
+    min_body_chars: 35  # 주식 갤러리는 차트·속보 요약 특성상 짧은 본문도 허용
+    max_pages: 1
+  - id: krstock
+    name: 한국주식 마이너갤러리
+    site: dcinside
+    type: mgallery
+    enabled: true
+    recommend_only: true
+    min_recommends: 15
+    min_views: 800
+    min_body_chars: 35  # 주식 갤러리는 차트·속보 요약 특성상 짧은 본문도 허용
+    max_pages: 1
   - id: fmkorea_best
     name: 에펨코리아 포텐 최신순
     site: fmkorea
