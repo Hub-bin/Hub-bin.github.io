@@ -1,0 +1,666 @@
+---
+import type { BlogPost, PostLang } from '../lib/posts';
+import { getPostPath } from '../lib/posts';
+import { getCompanionPostsForTool, TOOLS_REGISTRY } from '../lib/toolsRegistry';
+import { withBase } from '../lib/url';
+
+interface Props {
+  posts: BlogPost[];
+  lang?: PostLang;
+}
+
+const { posts, lang = 'ko' } = Astro.props;
+const isEn = lang === 'en';
+
+const companionsByTool = new Map(
+  TOOLS_REGISTRY.map((tool) => [tool.id, getCompanionPostsForTool(tool, posts)])
+);
+---
+
+<section class="tools-shell">
+  {/* 도구 전환 탭 바 */}
+  <div class="tools-tab-bar" role="tablist" aria-label={isEn ? 'Select interactive tool' : '도구 선택'}>
+    {TOOLS_REGISTRY.map((tool, idx) => (
+      <button
+        type="button"
+        role="tab"
+        class={`tool-tab-btn${idx === 0 ? ' active' : ''}`}
+        data-tool-tab={tool.id}
+        aria-selected={idx === 0 ? 'true' : 'false'}
+      >
+        <span class="tool-tab-icon" aria-hidden="true">{tool.icon}</span>
+        <span>{isEn ? tool.shortTitleEn : tool.shortTitleKo}</span>
+      </button>
+    ))}
+  </div>
+
+  {/* ================= TOOL 1: 레버리지 ETF 음의 복리 시뮬레이터 ================= */}
+  <article id="leverage-etf" class="tool-panel" data-tool-panel="leverage-etf">
+    <div class="tool-panel-head">
+      <span class="tool-badge">{isEn ? TOOLS_REGISTRY[0].badgeEn : TOOLS_REGISTRY[0].badgeKo}</span>
+      <h2>{isEn ? TOOLS_REGISTRY[0].titleEn : TOOLS_REGISTRY[0].titleKo}</h2>
+      <p>{isEn ? TOOLS_REGISTRY[0].descriptionEn : TOOLS_REGISTRY[0].descriptionKo}</p>
+    </div>
+
+    <div class="tool-preset-row">
+      <span class="tool-preset-label">{isEn ? 'Presets:' : '시나리오 프리셋:'}</span>
+      <button type="button" class="tool-preset-btn active" data-etf-preset="choppy">
+        {isEn ? 'Choppy ±5% (20d)' : '횡보 급등락 (±5% · 20거래일)'}
+      </button>
+      <button type="button" class="tool-preset-btn" data-etf-preset="heavy">
+        {isEn ? 'High Volatility ±10% (10d)' : '고변동성 급등락 (±10% · 10거래일)'}
+      </button>
+      <button type="button" class="tool-preset-btn" data-etf-preset="vshape">
+        {isEn ? 'Crash -20% & Rebound +25%' : '급락(-20%) 후 원점 복귀(+25%)'}
+      </button>
+      <button type="button" class="tool-preset-btn" data-etf-preset="bull">
+        {isEn ? 'Steady Uptrend +2% (15d)' : '추세 상승장 (+2% · 15거래일)'}
+      </button>
+    </div>
+
+    <div class="tool-grid-2">
+      <div class="tool-controls">
+        <label class="tool-field">
+          <span>{isEn ? 'Initial Capital ($)' : '초기 투자 원금 (만 원)'}</span>
+          <input id="etf-principal" type="number" min="1" step="100" value={isEn ? '10000' : '1000'} />
+        </label>
+        <label class="tool-field">
+          <span>{isEn ? 'Daily Swing Magnitude (%)' : '하루 등락폭 (%)'}</span>
+          <div class="range-row">
+            <input id="etf-swing" type="range" min="1" max="15" step="0.5" value="5" />
+            <strong id="etf-swing-val">5%</strong>
+          </div>
+        </label>
+        <label class="tool-field">
+          <span>{isEn ? 'Trading Days (Pairs of Up/Down)' : '시뮬레이션 기간 (거래일)'}</span>
+          <div class="range-row">
+            <input id="etf-days" type="range" min="2" max="40" step="2" value="20" />
+            <strong id="etf-days-val">{isEn ? '20 days' : '20거래일'}</strong>
+          </div>
+        </label>
+        <p class="tool-micro-note">
+          {isEn
+            ? 'Note: Educational simulation illustrating daily compounding math (excluding fees/taxes). Not investment advice.'
+            : '※ 운용보수·세금을 제외한 순수 일일 배수 복리 수학 시뮬레이션이며 투자 권유가 아닙니다.'}
+        </p>
+      </div>
+
+      <div class="tool-results" id="etf-results">
+        <div class="etf-bar-group">
+          <div class="etf-bar-row">
+            <div class="etf-bar-meta">
+              <strong>{isEn ? '1x Spot (Baseline)' : '1배 현물 (기초자산)'}</strong>
+              <span id="etf-res-1x">-</span>
+            </div>
+            <div class="etf-track"><div id="etf-bar-1x" class="etf-fill fill-1x"></div></div>
+          </div>
+          <div class="etf-bar-row">
+            <div class="etf-bar-meta">
+              <strong>{isEn ? '2x Daily Leveraged' : '2배 일일 레버리지'}</strong>
+              <span id="etf-res-2x">-</span>
+            </div>
+            <div class="etf-track"><div id="etf-bar-2x" class="etf-fill fill-2x"></div></div>
+          </div>
+          <div class="etf-bar-row">
+            <div class="etf-bar-meta">
+              <strong>{isEn ? '3x Daily Leveraged' : '3배 일일 레버리지'}</strong>
+              <span id="etf-res-3x">-</span>
+            </div>
+            <div class="etf-track"><div id="etf-bar-3x" class="etf-fill fill-3x"></div></div>
+          </div>
+        </div>
+        <div id="etf-insight" class="tool-insight-box"></div>
+      </div>
+    </div>
+
+    {(companionsByTool.get('leverage-etf') || []).length > 0 && (
+      <div class="tool-companions">
+        <span class="tool-comp-label">{isEn ? 'Related Deep-Dive Articles' : '이 도구와 함께 읽으면 좋은 글'}</span>
+        <div class="tool-comp-list">
+          {(companionsByTool.get('leverage-etf') || []).map((p) => (
+            <a href={withBase(getPostPath(p))} class="tool-comp-link">
+              <span>{p.data.category}</span>
+              <strong>{p.data.title} →</strong>
+            </a>
+          ))}
+        </div>
+      </div>
+    )}
+  </article>
+
+  {/* ================= TOOL 2: 워런 버핏식 스노우볼 복리 계산기 ================= */}
+  <article id="compound-snowball" class="tool-panel" data-tool-panel="compound-snowball" hidden>
+    <div class="tool-panel-head">
+      <span class="tool-badge">{isEn ? TOOLS_REGISTRY[1].badgeEn : TOOLS_REGISTRY[1].badgeKo}</span>
+      <h2>{isEn ? TOOLS_REGISTRY[1].titleEn : TOOLS_REGISTRY[1].titleKo}</h2>
+      <p>{isEn ? TOOLS_REGISTRY[1].descriptionEn : TOOLS_REGISTRY[1].descriptionKo}</p>
+    </div>
+
+    <div class="tool-grid-2">
+      <div class="tool-controls">
+        <label class="tool-field">
+          <span>{isEn ? 'Starting Principal ($)' : '초기 투자금 (만 원)'}</span>
+          <input id="cmp-init" type="number" min="0" step="100" value={isEn ? '10000' : '1000'} />
+        </label>
+        <label class="tool-field">
+          <span>{isEn ? 'Monthly Contribution ($)' : '매월 적립 금액 (만 원)'}</span>
+          <input id="cmp-monthly" type="number" min="0" step="10" value={isEn ? '500' : '50'} />
+        </label>
+        <label class="tool-field">
+          <span>{isEn ? 'Expected Annual Return (%)' : '연평균 기대 수익률 (%)'}</span>
+          <div class="range-row">
+            <input id="cmp-rate" type="range" min="1" max="20" step="0.5" value="8" />
+            <strong id="cmp-rate-val">8%</strong>
+          </div>
+        </label>
+        <label class="tool-field">
+          <span>{isEn ? 'Investment Horizon (Years)' : '투자 기간 (년)'}</span>
+          <div class="range-row">
+            <input id="cmp-years" type="range" min="3" max="40" step="1" value="20" />
+            <strong id="cmp-years-val">{isEn ? '20 yrs' : '20년'}</strong>
+          </div>
+        </label>
+        <label class="tool-field">
+          <span>{isEn ? 'Assumed Annual Inflation (%)' : '연평균 물가상승률 가정 (%)'}</span>
+          <div class="range-row">
+            <input id="cmp-infl" type="range" min="0" max="6" step="0.5" value="2.5" />
+            <strong id="cmp-infl-val">2.5%</strong>
+          </div>
+        </label>
+      </div>
+
+      <div class="tool-results">
+        <div class="kpi-grid-3">
+          <div class="kpi-card">
+            <span>{isEn ? 'Total Contributed' : '총 납입 원금'}</span>
+            <strong id="cmp-kpi-principal">-</strong>
+          </div>
+          <div class="kpi-card kpi-accent">
+            <span>{isEn ? 'Nominal Future Value' : '최종 명목 자산'}</span>
+            <strong id="cmp-kpi-nominal">-</strong>
+          </div>
+          <div class="kpi-card">
+            <span>{isEn ? 'Inflation-Adjusted Real Value' : '물가 반영 실질 가치'}</span>
+            <strong id="cmp-kpi-real">-</strong>
+          </div>
+        </div>
+
+        <div class="split-bar-wrap">
+          <div class="split-bar-legend">
+            <span id="cmp-leg-p">{isEn ? 'Principal' : '원금'}</span>
+            <span id="cmp-leg-g">{isEn ? 'Compound Growth' : '복리 수익'}</span>
+          </div>
+          <div class="split-bar-track">
+            <div id="cmp-split-p" class="split-bar-p"></div>
+            <div id="cmp-split-g" class="split-bar-g"></div>
+          </div>
+        </div>
+
+        <div id="cmp-insight" class="tool-insight-box"></div>
+      </div>
+    </div>
+
+    {(companionsByTool.get('compound-snowball') || []).length > 0 && (
+      <div class="tool-companions">
+        <span class="tool-comp-label">{isEn ? 'Related Deep-Dive Articles' : '이 도구와 함께 읽으면 좋은 글'}</span>
+        <div class="tool-comp-list">
+          {(companionsByTool.get('compound-snowball') || []).map((p) => (
+            <a href={withBase(getPostPath(p))} class="tool-comp-link">
+              <span>{p.data.category}</span>
+              <strong>{p.data.title} →</strong>
+            </a>
+          ))}
+        </div>
+      </div>
+    )}
+  </article>
+
+  {/* ================= TOOL 3: 마이크로모트 일상 위험도 계산기 ================= */}
+  <article id="micromort" class="tool-panel" data-tool-panel="micromort" hidden>
+    <div class="tool-panel-head">
+      <span class="tool-badge">{isEn ? TOOLS_REGISTRY[2].badgeEn : TOOLS_REGISTRY[2].badgeKo}</span>
+      <h2>{isEn ? TOOLS_REGISTRY[2].titleEn : TOOLS_REGISTRY[2].titleKo}</h2>
+      <p>{isEn ? TOOLS_REGISTRY[2].descriptionEn : TOOLS_REGISTRY[2].descriptionKo}</p>
+    </div>
+
+    <div class="tool-grid-2">
+      <div class="tool-controls">
+        <label class="tool-field">
+          <span>{isEn ? 'Monthly Car Driving Distance (miles)' : '이번 달 승용차 주행거리 (km)'}</span>
+          <div class="range-row">
+            <input id="mm-drive" type="range" min="0" max={isEn ? '3000' : '5000'} step={isEn ? '50' : '100'} value={isEn ? '600' : '1000'} />
+            <strong id="mm-drive-val">{isEn ? '600 mi' : '1,000 km'}</strong>
+          </div>
+        </label>
+        <label class="tool-field">
+          <span>{isEn ? 'Commercial Flight Distance (miles)' : '비행기 탑승 거리 (km)'}</span>
+          <div class="range-row">
+            <input id="mm-fly" type="range" min="0" max={isEn ? '12000' : '20000'} step={isEn ? '500' : '500'} value="0" />
+            <strong id="mm-fly-val">{isEn ? '0 mi' : '0 km'}</strong>
+          </div>
+        </label>
+        <div class="tool-stepper-grid">
+          <label class="tool-field">
+            <span>{isEn ? 'Full Marathons' : '마라톤 풀코스 (회)'}</span>
+            <input id="mm-marathon" type="number" min="0" max="10" value="0" />
+          </label>
+          <label class="tool-field">
+            <span>{isEn ? 'Scuba Dives' : '스쿠버다이빙 (회)'}</span>
+            <input id="mm-scuba" type="number" min="0" max="20" value="0" />
+          </label>
+          <label class="tool-field">
+            <span>{isEn ? 'Skydiving Jumps' : '스카이다이빙 (회)'}</span>
+            <input id="mm-skydive" type="number" min="0" max="20" value="0" />
+          </label>
+        </div>
+        <label class="tool-check-row">
+          <input id="mm-everest" type="checkbox" />
+          <span>{isEn ? 'Include 1 Mount Everest summit attempt (~37,000 micromorts!)' : '에베레스트 정상 등반 1회 추가해 보기 (약 37,000 마이크로모트!)'}</span>
+        </label>
+      </div>
+
+      <div class="tool-results">
+        <div class="mm-score-card">
+          <span class="mm-score-label">{isEn ? 'Your Activity Risk Score' : '나의 활동 위험도 점수'}</span>
+          <div class="mm-score-num"><span id="mm-total">0</span> <small>Micromorts</small></div>
+          <p id="mm-prob" class="mm-prob-sub"></p>
+        </div>
+        <div id="mm-insight" class="tool-insight-box"></div>
+        <button type="button" id="mm-copy-btn" class="surprise-secondary-btn" style="margin-top: 0.75rem;">
+          {isEn ? 'Copy Result to Share' : '내 위험도 결과 문구 복사하기'}
+        </button>
+      </div>
+    </div>
+
+    {(companionsByTool.get('micromort') || []).length > 0 && (
+      <div class="tool-companions">
+        <span class="tool-comp-label">{isEn ? 'Related Deep-Dive Articles' : '이 도구와 함께 읽으면 좋은 글'}</span>
+        <div class="tool-comp-list">
+          {(companionsByTool.get('micromort') || []).map((p) => (
+            <a href={withBase(getPostPath(p))} class="tool-comp-link">
+              <span>{p.data.category}</span>
+              <strong>{p.data.title} →</strong>
+            </a>
+          ))}
+        </div>
+      </div>
+    )}
+  </article>
+
+  {/* ================= TOOL 4: 예일대 CALERIE 12% 완만한 소식 계산기 ================= */}
+  <article id="calerie-diet" class="tool-panel" data-tool-panel="calerie-diet" hidden>
+    <div class="tool-panel-head">
+      <span class="tool-badge">{isEn ? TOOLS_REGISTRY[3].badgeEn : TOOLS_REGISTRY[3].badgeKo}</span>
+      <h2>{isEn ? TOOLS_REGISTRY[3].titleEn : TOOLS_REGISTRY[3].titleKo}</h2>
+      <p>{isEn ? TOOLS_REGISTRY[3].descriptionEn : TOOLS_REGISTRY[3].descriptionKo}</p>
+    </div>
+
+    <div class="tool-grid-2">
+      <div class="tool-controls">
+        <div class="tool-stepper-grid">
+          <label class="tool-field">
+            <span>{isEn ? 'Sex' : '성별'}</span>
+            <select id="cal-sex">
+              <option value="m">{isEn ? 'Male' : '남성'}</option>
+              <option value="f">{isEn ? 'Female' : '여성'}</option>
+            </select>
+          </label>
+          <label class="tool-field">
+            <span>{isEn ? 'Age' : '나이 (세)'}</span>
+            <input id="cal-age" type="number" min="18" max="95" value="34" />
+          </label>
+        </div>
+        <div class="tool-stepper-grid">
+          <label class="tool-field">
+            <span>{isEn ? 'Height (cm)' : '키 (cm)'}</span>
+            <input id="cal-height" type="number" min="130" max="220" value="173" />
+          </label>
+          <label class="tool-field">
+            <span>{isEn ? 'Weight (kg)' : '체중 (kg)'}</span>
+            <input id="cal-weight" type="number" min="35" max="180" value="70" />
+          </label>
+        </div>
+        <label class="tool-field">
+          <span>{isEn ? 'Activity Level' : '평소 활동량'}</span>
+          <select id="cal-activity">
+            <option value="1.2">{isEn ? 'Sedentary (Desk job, little exercise)' : '주로 좌식 생활 (운동 거의 안 함)'}</option>
+            <option value="1.375" selected>{isEn ? 'Lightly active (1–3 days/week)' : '가벼운 활동 (주 1~3회 걷기·운동)'}</option>
+            <option value="1.55">{isEn ? 'Moderately active (3–5 days/week)' : '보통 활동 (주 3~5회 규칙적 운동)'}</option>
+            <option value="1.725">{isEn ? 'Very active (6–7 days/week)' : '높은 활동 (매일 강도 높은 운동)'}</option>
+          </select>
+        </label>
+        <p class="tool-micro-note">
+          {isEn
+            ? 'Note: Uses the Mifflin-St Jeor formula for general educational estimates; consult a clinician before dietary changes.'
+            : '※ Mifflin-St Jeor 공식 기반의 참고용 계산기이며 의학적 진단·처방을 대체하지 않습니다.'}
+        </p>
+      </div>
+
+      <div class="tool-results">
+        <div class="kpi-grid-3">
+          <div class="kpi-card">
+            <span>{isEn ? 'Est. BMR' : '기초대사량 (BMR)'}</span>
+            <strong id="cal-bmr">-</strong>
+          </div>
+          <div class="kpi-card">
+            <span>{isEn ? 'Maintenance (TDEE)' : '하루 유지 열량'}</span>
+            <strong id="cal-tdee">-</strong>
+          </div>
+          <div class="kpi-card kpi-accent">
+            <span>{isEn ? 'CALERIE -12% Target' : '12% 완만한 소식 목표'}</span>
+            <strong id="cal-target">-</strong>
+          </div>
+        </div>
+        <div id="cal-insight" class="tool-insight-box"></div>
+      </div>
+    </div>
+
+    {(companionsByTool.get('calerie-diet') || []).length > 0 && (
+      <div class="tool-companions">
+        <span class="tool-comp-label">{isEn ? 'Related Deep-Dive Articles' : '이 도구와 함께 읽으면 좋은 글'}</span>
+        <div class="tool-comp-list">
+          {(companionsByTool.get('calerie-diet') || []).map((p) => (
+            <a href={withBase(getPostPath(p))} class="tool-comp-link">
+              <span>{p.data.category}</span>
+              <strong>{p.data.title} →</strong>
+            </a>
+          ))}
+        </div>
+      </div>
+    )}
+  </article>
+</section>
+
+<script is:inline define:vars={{ isEn }}>
+  (() => {
+    const tabBtns = Array.from(document.querySelectorAll('[data-tool-tab]'));
+    const panels = Array.from(document.querySelectorAll('[data-tool-panel]'));
+
+    function activateTool(id, updateHash = true) {
+      const valid = panels.some((p) => p.dataset.toolPanel === id) ? id : 'leverage-etf';
+      tabBtns.forEach((b) => {
+        const active = b.dataset.toolTab === valid;
+        b.classList.toggle('active', active);
+        b.setAttribute('aria-selected', active ? 'true' : 'false');
+      });
+      panels.forEach((p) => {
+        p.hidden = p.dataset.toolPanel !== valid;
+      });
+      if (updateHash && window.location.hash !== `#${valid}`) {
+        history.replaceState(null, '', `#${valid}`);
+      }
+    }
+
+    tabBtns.forEach((btn) => {
+      btn.addEventListener('click', () => activateTool(btn.dataset.toolTab || 'leverage-etf', true));
+    });
+
+    const initialHash = (window.location.hash || '').replace(/^#/, '');
+    if (initialHash) activateTool(initialHash, false);
+    window.addEventListener('hashchange', () => {
+      const h = (window.location.hash || '').replace(/^#/, '');
+      if (h) activateTool(h, false);
+    });
+
+    const fmtMoney = (val) => {
+      const rounded = Math.round(val);
+      return isEn ? `$${rounded.toLocaleString('en-US')}` : `${rounded.toLocaleString('ko-KR')}만 원`;
+    };
+
+    // ===== 1. Leveraged ETF Volatility Drag Simulator =====
+    let etfMode = 'choppy';
+    const etfPrincipal = document.getElementById('etf-principal');
+    const etfSwing = document.getElementById('etf-swing');
+    const etfSwingVal = document.getElementById('etf-swing-val');
+    const etfDays = document.getElementById('etf-days');
+    const etfDaysVal = document.getElementById('etf-days-val');
+    const etfPresetBtns = Array.from(document.querySelectorAll('[data-etf-preset]'));
+
+    function simulateEtf(principal, dailyReturns, mult) {
+      let val = principal;
+      for (const r of dailyReturns) {
+        val *= Math.max(0, 1 + r * mult);
+      }
+      return val;
+    }
+
+    function runEtf() {
+      const principal = Math.max(1, Number(etfPrincipal?.value || (isEn ? 10000 : 1000)));
+      const swing = Number(etfSwing?.value || 5) / 100;
+      const days = Math.max(2, Number(etfDays?.value || 20));
+      if (etfSwingVal) etfSwingVal.textContent = `${(swing * 100).toFixed(1).replace(/\.0$/, '')}%`;
+      if (etfDaysVal) etfDaysVal.textContent = isEn ? `${days} days` : `${days}거래일`;
+
+      const returns = [];
+      if (etfMode === 'vshape') {
+        returns.push(-0.2, 0.25);
+      } else if (etfMode === 'bull') {
+        for (let i = 0; i < days; i++) returns.push(swing);
+      } else {
+        for (let i = 0; i < days; i++) returns.push(i % 2 === 0 ? swing : -swing);
+      }
+
+      const v1 = simulateEtf(principal, returns, 1);
+      const v2 = simulateEtf(principal, returns, 2);
+      const v3 = simulateEtf(principal, returns, 3);
+      const maxVal = Math.max(principal, v1, v2, v3, 1);
+
+      const renderRow = (idPrefix, v) => {
+        const pct = ((v / principal) - 1) * 100;
+        const sign = pct >= 0 ? '+' : '';
+        const textEl = document.getElementById(`etf-res-${idPrefix}`);
+        const barEl = document.getElementById(`etf-bar-${idPrefix}`);
+        if (textEl) textEl.textContent = `${fmtMoney(v)} (${sign}${pct.toFixed(1)}%)`;
+        if (barEl) barEl.style.width = `${Math.max(4, (v / maxVal) * 100).toFixed(1)}%`;
+      };
+      renderRow('1x', v1);
+      renderRow('2x', v2);
+      renderRow('3x', v3);
+
+      const drag2 = ((v2 / principal) - (v1 / principal)) * 100;
+      const drag3 = ((v3 / principal) - (v1 / principal)) * 100;
+      const insightEl = document.getElementById('etf-insight');
+      if (insightEl) {
+        if (etfMode === 'bull') {
+          insightEl.innerHTML = isEn
+            ? `<strong>Steady uptrend compounding:</strong> In a smooth one-way rally, daily leverage compounds positively—2x beats 1x by <strong>+${drag2.toFixed(1)} pts</strong>, and 3x by <strong>+${drag3.toFixed(1)} pts</strong>.`
+            : `<strong>연속 상승장 양(+)의 복리:</strong> 한 방향으로 꾸준히 오르는 장세에서는 일일 배수 재투자가 유리하게 작용해 2배 상품이 1배 대비 <strong>+${drag2.toFixed(1)}%p</strong>, 3배 상품이 <strong>+${drag3.toFixed(1)}%p</strong> 앞섭니다.`;
+        } else {
+          insightEl.innerHTML = isEn
+            ? `<strong>Volatility drag impact:</strong> Even if the underlying barely moves (or recovers to flat), daily rebalancing erodes leveraged holdings—2x trails 1x by <strong>${drag2.toFixed(1)} pts</strong>, while 3x trails by <strong>${drag3.toFixed(1)} pts</strong>.`
+            : `<strong>음(-)의 복리(변동성 끌림) 체감:</strong> 기초 주가가 횡보하거나 원점에 돌아와도 매일 배수를 맞추는 구조 때문에 2배 상품은 1배 대비 <strong>${drag2.toFixed(1)}%p</strong>, 3배 상품은 <strong>${drag3.toFixed(1)}%p</strong> 더 손실이 누적됩니다.`;
+        }
+      }
+    }
+
+    etfPresetBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        etfMode = btn.dataset.etfPreset || 'choppy';
+        etfPresetBtns.forEach((b) => b.classList.toggle('active', b === btn));
+        if (etfMode === 'choppy' && etfSwing && etfDays) {
+          etfSwing.value = '5';
+          etfDays.value = '20';
+        } else if (etfMode === 'heavy' && etfSwing && etfDays) {
+          etfSwing.value = '10';
+          etfDays.value = '10';
+        } else if (etfMode === 'bull' && etfSwing && etfDays) {
+          etfSwing.value = '2';
+          etfDays.value = '16';
+        }
+        runEtf();
+      });
+    });
+
+    [etfPrincipal, etfSwing, etfDays].forEach((el) => el?.addEventListener('input', runEtf));
+    runEtf();
+
+    // ===== 2. Snowball Compound & Real-Return Calculator =====
+    const cmpInit = document.getElementById('cmp-init');
+    const cmpMonthly = document.getElementById('cmp-monthly');
+    const cmpRate = document.getElementById('cmp-rate');
+    const cmpYears = document.getElementById('cmp-years');
+    const cmpInfl = document.getElementById('cmp-infl');
+
+    function runCompound() {
+      const init = Math.max(0, Number(cmpInit?.value || 0));
+      const monthly = Math.max(0, Number(cmpMonthly?.value || 0));
+      const annualRate = Number(cmpRate?.value || 8) / 100;
+      const years = Math.max(1, Number(cmpYears?.value || 20));
+      const infl = Number(cmpInfl?.value || 2.5) / 100;
+
+      const rVal = document.getElementById('cmp-rate-val');
+      const yVal = document.getElementById('cmp-years-val');
+      const iVal = document.getElementById('cmp-infl-val');
+      if (rVal) rVal.textContent = `${(annualRate * 100).toFixed(1).replace(/\.0$/, '')}%`;
+      if (yVal) yVal.textContent = isEn ? `${years} yrs` : `${years}년`;
+      if (iVal) iVal.textContent = `${(infl * 100).toFixed(1).replace(/\.0$/, '')}%`;
+
+      const months = years * 12;
+      const mRate = annualRate / 12;
+      const principalTotal = init + monthly * months;
+      const fvInit = init * Math.pow(1 + mRate, months);
+      const fvMonthly = mRate > 0 ? monthly * ((Math.pow(1 + mRate, months) - 1) / mRate) : monthly * months;
+      const nominal = fvInit + fvMonthly;
+      const realValue = nominal / Math.pow(1 + infl, years);
+      const growth = Math.max(0, nominal - principalTotal);
+      const pPct = nominal > 0 ? (principalTotal / nominal) * 100 : 100;
+      const gPct = Math.max(0, 100 - pPct);
+
+      const elP = document.getElementById('cmp-kpi-principal');
+      const elN = document.getElementById('cmp-kpi-nominal');
+      const elR = document.getElementById('cmp-kpi-real');
+      if (elP) elP.textContent = fmtMoney(principalTotal);
+      if (elN) elN.textContent = fmtMoney(nominal);
+      if (elR) elR.textContent = fmtMoney(realValue);
+
+      const splitP = document.getElementById('cmp-split-p');
+      const splitG = document.getElementById('cmp-split-g');
+      if (splitP) splitP.style.width = `${pPct.toFixed(1)}%`;
+      if (splitG) splitG.style.width = `${gPct.toFixed(1)}%`;
+      const legP = document.getElementById('cmp-leg-p');
+      const legG = document.getElementById('cmp-leg-g');
+      if (legP) legP.textContent = isEn ? `Principal (${pPct.toFixed(0)}%)` : `납입 원금 (${pPct.toFixed(0)}%)`;
+      if (legG) legG.textContent = isEn ? `Compound Interest (${gPct.toFixed(0)}%)` : `복리 수익 (${gPct.toFixed(0)}%)`;
+
+      const multiple = principalTotal > 0 ? (nominal / principalTotal).toFixed(2) : '0';
+      const ins = document.getElementById('cmp-insight');
+      if (ins) {
+        ins.innerHTML = isEn
+          ? `After <strong>${years} years</strong>, compounding adds <strong>${fmtMoney(growth)}</strong>—multiplying your total contributions by <strong>${multiple}x</strong>. Adjusted for ${(infl * 100).toFixed(1)}% inflation, that equals <strong>${fmtMoney(realValue)}</strong> in today's purchasing power.`
+          : `<strong>${years}년</strong> 뒤 복리 이자만 <strong>${fmtMoney(growth)}</strong>가 불어나 총 납입 원금 대비 <strong>${multiple}배</strong>가 됩니다. 연 ${(infl * 100).toFixed(1)}% 물가상승을 감안한 오늘 기준 실질 구매력은 <strong>${fmtMoney(realValue)}</strong>입니다.`;
+      }
+    }
+
+    [cmpInit, cmpMonthly, cmpRate, cmpYears, cmpInfl].forEach((el) => el?.addEventListener('input', runCompound));
+    runCompound();
+
+    // ===== 3. Micromort Everyday Risk Calculator =====
+    const mmDrive = document.getElementById('mm-drive');
+    const mmFly = document.getElementById('mm-fly');
+    const mmMarathon = document.getElementById('mm-marathon');
+    const mmScuba = document.getElementById('mm-scuba');
+    const mmSkydive = document.getElementById('mm-skydive');
+    const mmEverest = document.getElementById('mm-everest');
+    let lastMmShareText = '';
+
+    function runMicromort() {
+      const driveDist = Number(mmDrive?.value || 0);
+      const flyDist = Number(mmFly?.value || 0);
+      const marathons = Math.max(0, Number(mmMarathon?.value || 0));
+      const scubas = Math.max(0, Number(mmScuba?.value || 0));
+      const skydives = Math.max(0, Number(mmSkydive?.value || 0));
+      const everest = Boolean(mmEverest?.checked);
+
+      const dVal = document.getElementById('mm-drive-val');
+      const fVal = document.getElementById('mm-fly-val');
+      if (dVal) dVal.textContent = isEn ? `${driveDist.toLocaleString()} mi` : `${driveDist.toLocaleString()} km`;
+      if (fVal) fVal.textContent = isEn ? `${flyDist.toLocaleString()} mi` : `${flyDist.toLocaleString()} km`;
+
+      const driveMm = isEn ? driveDist / 310 : driveDist / 500;
+      const flyMm = isEn ? flyDist / 1000 : flyDist / 1600;
+      const total = driveMm + flyMm + marathons * 7.2 + scubas * 8 + skydives * 8 + (everest ? 37000 : 0);
+
+      const totalEl = document.getElementById('mm-total');
+      const probEl = document.getElementById('mm-prob');
+      const insEl = document.getElementById('mm-insight');
+
+      if (totalEl) totalEl.textContent = total >= 100 ? Math.round(total).toLocaleString() : total.toFixed(1);
+      const pct = (total / 10000).toFixed(total >= 100 ? 2 : 4);
+      const oneIn = total > 0 ? Math.round(1000000 / total).toLocaleString() : '∞';
+      if (probEl) {
+        probEl.textContent = isEn
+          ? `Estimated odds: ${pct}% (approx. 1 in ${oneIn})`
+          : `환산 확률: 약 ${pct}% (약 ${oneIn}분의 1 수준)`;
+      }
+
+      const eqMarathon = (total / 7.2).toFixed(2);
+      const eqSeoulBusan = ((total * 500) / 800).toFixed(1);
+      if (insEl) {
+        insEl.innerHTML = isEn
+          ? `Your selected activities equal roughly <strong>${eqMarathon} full marathons</strong> or driving <strong>${Math.round(total * 310).toLocaleString()} miles</strong> by car.`
+          : `선택한 활동의 누적 위험도는 <strong>마라톤 풀코스 약 ${eqMarathon}회</strong>, 또는 <strong>서울~부산 왕복 운전 약 ${eqSeoulBusan}회</strong>에 해당하는 통계치입니다.`;
+      }
+      lastMmShareText = isEn
+        ? `My monthly activity risk score is ${total.toFixed(1)} Micromorts (~${eqMarathon} marathons) — calculated on Earth Archive Tools!`
+        : `내 일상 활동 위험도는 ${total.toFixed(1)} 마이크로모트 (마라톤 약 ${eqMarathon}회 수준)! — 지구의 서재 도구함`;
+    }
+
+    [mmDrive, mmFly, mmMarathon, mmScuba, mmSkydive, mmEverest].forEach((el) =>
+      el?.addEventListener('input', runMicromort)
+    );
+    mmEverest?.addEventListener('change', runMicromort);
+    runMicromort();
+
+    const mmCopyBtn = document.getElementById('mm-copy-btn');
+    mmCopyBtn?.addEventListener('click', async () => {
+      const orig = mmCopyBtn.textContent;
+      try {
+        await navigator.clipboard.writeText(`${lastMmShareText} ${window.location.href}`);
+        mmCopyBtn.textContent = isEn ? 'Copied!' : '복사 완료!';
+        setTimeout(() => (mmCopyBtn.textContent = orig), 1800);
+      } catch {
+        mmCopyBtn.textContent = 'Error';
+      }
+    });
+
+    // ===== 4. Yale CALERIE 12% Moderate Calorie Calculator =====
+    const calSex = document.getElementById('cal-sex');
+    const calAge = document.getElementById('cal-age');
+    const calHeight = document.getElementById('cal-height');
+    const calWeight = document.getElementById('cal-weight');
+    const calActivity = document.getElementById('cal-activity');
+
+    function runCalerie() {
+      const sex = calSex?.value || 'm';
+      const age = Math.max(18, Number(calAge?.value || 34));
+      const h = Math.max(120, Number(calHeight?.value || 173));
+      const w = Math.max(35, Number(calWeight?.value || 70));
+      const act = Number(calActivity?.value || 1.375);
+
+      const bmr = 10 * w + 6.25 * h - 5 * age + (sex === 'm' ? 5 : -161);
+      const tdee = bmr * act;
+      const target12 = Math.max(sex === 'm' ? 1500 : 1200, Math.round(tdee * 0.88));
+      const saved = Math.max(0, Math.round(tdee - target12));
+
+      const bmrEl = document.getElementById('cal-bmr');
+      const tdeeEl = document.getElementById('cal-tdee');
+      const targetEl = document.getElementById('cal-target');
+      if (bmrEl) bmrEl.textContent = `${Math.round(bmr).toLocaleString()} kcal`;
+      if (tdeeEl) tdeeEl.textContent = `${Math.round(tdee).toLocaleString()} kcal`;
+      if (targetEl) targetEl.textContent = `${target12.toLocaleString()} kcal`;
+
+      const insEl = document.getElementById('cal-insight');
+      if (insEl) {
+        insEl.innerHTML = isEn
+          ? `Trimming roughly <strong>${saved.toLocaleString()} kcal/day (~12%)</strong> matches the moderate human CALERIE trial range linked to lower C3 inflammation—roughly skipping <strong>one sweetened latte or an afternoon pastry</strong> without extreme dieting.`
+          : `하루 약 <strong>${saved.toLocaleString()} kcal(약 12%)</strong>만 가볍게 덜어내면 예일대 CALERIE 임상에서 노화 염증 단백질 C3가 낮아진 완만한 소식 구간에 해당합니다. 무리한 굶기 대신 <strong>달콤한 카페라떼 1잔이나 야식·과자 반 봉지</strong>만 줄여도 충분히 달성 가능한 수치입니다.`;
+      }
+    }
+
+    [calSex, calAge, calHeight, calWeight, calActivity].forEach((el) => {
+      el?.addEventListener('input', runCalerie);
+      el?.addEventListener('change', runCalerie);
+    });
+    runCalerie();
+  })();
+</script>

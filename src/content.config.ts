@@ -26,6 +26,7 @@ const posts = defineCollection({
     sourceNote: z.string().optional(),
     affiliateItems: z.array(affiliateItemSchema).default([]),
     affiliateDisclosure: z.string().optional(),
+    recommendedTool: z.string().optional(),
     xShare: z.boolean().default(false),
     draft: z.boolean().default(false),
   }),

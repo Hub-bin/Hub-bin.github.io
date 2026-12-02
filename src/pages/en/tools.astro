@@ -1,0 +1,28 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ToolsHub from '../../components/ToolsHub.astro';
+import { getPublishedPosts } from '../../lib/posts';
+import { EN_SITE_TITLE } from '../../lib/site';
+
+const posts = await getPublishedPosts('en');
+---
+
+<BaseLayout
+  lang="en"
+  title="Interactive Tools · Finance, Risk & Longevity Calculators"
+  alternatePath="/tools/"
+  description={`Explore interactive calculators built to accompany ${EN_SITE_TITLE} deep dives: Leveraged ETF Volatility Drag Simulator, Compound Snowball Calculator, Micromort Risk Calculator, and CALERIE 12% Calorie Tool.`}
+>
+  <div class="container">
+    <section class="masthead" style="margin-bottom: 1.5rem;">
+      <span class="masthead-eyebrow">EARTH ARCHIVE · INTERACTIVE LAB</span>
+      <h1>Interactive Tools</h1>
+      <p>
+        Test the math behind our finance, risk-science, and longevity articles directly in your browser.
+        100% client-side, instant, and private.
+      </p>
+    </section>
+
+    <ToolsHub posts={posts} lang="en" />
+  </div>
+</BaseLayout>

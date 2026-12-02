@@ -1,0 +1,36 @@
+---
+import type { BlogPost } from '../lib/posts';
+import { getMatchingToolsForPost, getToolPath } from '../lib/toolsRegistry';
+import { withBase } from '../lib/url';
+
+interface Props {
+  post: BlogPost;
+}
+
+const { post } = Astro.props;
+const lang = post.data.lang ?? 'ko';
+const isEn = lang === 'en';
+const matchedTools = getMatchingToolsForPost(post, 1);
+---
+
+{matchedTools.length > 0 && (
+  <aside class="tool-callout-box" aria-label={isEn ? 'Related Interactive Tool' : '관련 인터랙티브 도구'}>
+    {matchedTools.map((tool) => (
+      <div class="tool-callout-inner">
+        <div class="tool-callout-copy">
+          <div class="tool-callout-top">
+            <span class="tool-callout-icon" aria-hidden="true">{tool.icon}</span>
+            <span class="tool-badge">{isEn ? tool.badgeEn : tool.badgeKo}</span>
+          </div>
+          <h3>{isEn ? tool.titleEn : tool.titleKo}</h3>
+          <p>{isEn ? tool.descriptionEn : tool.descriptionKo}</p>
+        </div>
+        <div class="tool-callout-action">
+          <a href={withBase(getToolPath(tool.id, lang))} class="tool-callout-btn">
+            {isEn ? tool.ctaEn : tool.ctaKo}
+          </a>
+        </div>
+      </div>
+    ))}
+  </aside>
+)}

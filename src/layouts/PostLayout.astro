@@ -5,6 +5,7 @@ import AdSlot from '../components/AdSlot.astro';
 import AffiliateCard from '../components/AffiliateCard.astro';
 import CoupangBanner from '../components/CoupangBanner.astro';
 import PostCard from '../components/PostCard.astro';
+import ToolCallout from '../components/ToolCallout.astro';
 import type { BlogPost } from '../lib/posts';
 import { estimateReadingMinutes, getPostPath, getTranslationPath } from '../lib/posts';
 import { EN_SITE_TITLE, SITE_LANG, SITE_TITLE } from '../lib/site';
@@ -137,6 +138,8 @@ const articleJsonLd = {
       <div class="prose">
         <slot />
       </div>
+
+      <ToolCallout post={post} />
 
       <AffiliateCard items={affiliateItems} lang={lang} disclosure={affiliateDisclosure} />
 
