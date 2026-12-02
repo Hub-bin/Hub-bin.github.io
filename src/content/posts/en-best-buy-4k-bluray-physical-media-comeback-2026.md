@@ -6,7 +6,7 @@ description: Two years after pulling movie discs from its shelves in 2024, Best 
   confirmed that 4K Ultra HD Blu-rays are returning to most stores. Here is why streaming
   fatigue, ownership anxiety, and uncompressed quality are fueling a vinyl-style physical
   media revival.
-pubDate: '2026-12-02T18:00:00+09:00'
+pubDate: '2026-12-02T07:50:00+09:00'
 category: World & Culture
 tags:
 - 4KBluray

@@ -5,7 +5,7 @@ title: What Is a Micromort? How Risk Scientists Measure the Odds of Everyday Act
 description: Did you know a single skydive and running a full marathon carry roughly
   similar immediate mortality odds? Meet the 'micromort'—a one-in-a-million risk unit
   coined at Stanford that reveals how wildly our intuition misjudges everyday danger.
-pubDate: '2026-12-04T09:00:00+09:00'
+pubDate: '2026-12-02T08:45:00+09:00'
 category: Knowledge
 tags:
 - Micromort

@@ -5,7 +5,7 @@ title: Living Brain Cells as Computer Chips? Inside Princeton's Biocomputing Bre
 description: Princeton scientists have woven microscopic 3D electronics directly inside
   tens of thousands of living neurons—creating a biological computing device that
   learns signal patterns and points toward vastly more energy-efficient AI.
-pubDate: '2026-12-03T18:00:00+09:00'
+pubDate: '2026-12-02T08:30:00+09:00'
 category: Science & Tech
 tags:
 - Biocomputing

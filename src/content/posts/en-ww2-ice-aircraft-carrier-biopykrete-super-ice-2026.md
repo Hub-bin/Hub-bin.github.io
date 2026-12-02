@@ -5,7 +5,7 @@ title: How a Forgotten WWII 'Ice Aircraft Carrier' Project Inspired Concrete-Str
 description: Inspired by Pykrete—a bizarre 1940s ice-and-sawdust composite meant for
   an unsinkable WWII aircraft carrier—researchers have engineered 'BioPykrete,' a
   super ice 10 times stronger than ordinary ice that rivals concrete.
-pubDate: '2026-12-03T09:00:00+09:00'
+pubDate: '2026-12-02T08:10:00+09:00'
 category: Knowledge
 tags:
 - SuperIce
