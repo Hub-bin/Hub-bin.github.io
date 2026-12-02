@@ -2,6 +2,7 @@
 import PostCard from './PostCard.astro';
 import type { BlogPost, PostLang } from '../lib/posts';
 import { estimateReadingMinutes, getPostPath } from '../lib/posts';
+import { SEMANTIC_GROUPS } from '../lib/searchSynonyms';
 import { formatDateByLang, toUrlSlug, withBase } from '../lib/url';
 
 interface Props {
@@ -221,13 +222,14 @@ const randomPool = posts.map((p) => ({
               type="search"
               placeholder={
                 isEn
-                  ? 'Search topics (e.g. Buffett, FOMC, AI, Blu-ray, Aging)...'
-                  : '관심 키워드 검색 (예: 버핏, 금리, AI, 블루레이, 항노화)...'
+                  ? 'Search any topic or synonym (e.g. stocks, diet, movie, AI, history)...'
+                  : '관심 키워드·유사어 검색 (예: 주식, 다이어트, 영화, 공부, 인공지능)...'
               }
               aria-label={isEn ? 'Filter articles by keyword' : '키워드로 글 찾기'}
               autocomplete="off"
             />
           </div>
+          <div id="home-search-assist" class="search-assist-bar" hidden></div>
           <div class="discovery-theme-chips" role="group" aria-label={isEn ? 'Popular themes' : '인기 관심 테마'}>
             {topicChips.map((chip) => (
               <button
@@ -275,11 +277,12 @@ const randomPool = posts.map((p) => ({
       </div>
     </section>
 
-    <script is:inline define:vars={{ randomPool, isEn }}>
+    <script is:inline define:vars={{ randomPool, isEn, semanticGroups: SEMANTIC_GROUPS }}>
       (() => {
         const PAGE_SIZE = 9;
         let visibleLimit = PAGE_SIZE;
         let activeCat = 'all';
+        let userLockedCat = false;
         let activeThemeRegex = null;
 
         const grid = document.getElementById('home-post-grid');
@@ -287,25 +290,139 @@ const randomPool = posts.map((p) => ({
         const catBtns = Array.from(document.querySelectorAll('[data-home-cat]'));
         const themeBtns = Array.from(document.querySelectorAll('[data-theme-keywords]'));
         const searchInput = document.getElementById('home-search-input');
+        const assistEl = document.getElementById('home-search-assist');
         const countEl = document.getElementById('discovery-count');
         const emptyEl = document.getElementById('home-empty');
         const loadMoreBtn = document.getElementById('home-loadmore-btn');
 
-        function renderCards() {
-          const query = (searchInput?.value || '').trim().toLowerCase();
-          const isFiltered = activeCat !== 'all' || Boolean(activeThemeRegex) || Boolean(query);
-          const matched = [];
+        const norm = (s) => (s || '').toLowerCase().replace(/[\s·\-_,.'"/!?#()]+/g, '');
 
-          for (const card of cards) {
-            const cat = card.dataset.category || '';
-            const hay = `${card.dataset.title || ''} ${card.dataset.desc || ''} ${card.dataset.tags || ''} ${cat.toLowerCase()}`;
-            const catOk = activeCat === 'all' || cat === activeCat;
-            const themeOk = !activeThemeRegex || activeThemeRegex.test(hay);
-            const queryOk = !query || hay.includes(query);
-            if (catOk && themeOk && queryOk) {
-              matched.push(card);
+        // 각 카드의 원문 + 정규화 텍스트 미리 캐싱
+        const cardMeta = cards.map((card) => {
+          const cat = card.dataset.category || '';
+          const rawHay = `${card.dataset.title || ''} ${card.dataset.desc || ''} ${card.dataset.tags || ''} ${cat.toLowerCase()}`;
+          return { card, cat, rawHay, normHay: norm(rawHay) };
+        });
+
+        function analyzeQuery(rawQuery) {
+          const trimmed = (rawQuery || '').trim().toLowerCase();
+          if (!trimmed) {
+            return { tokens: [], groups: [], expandedTerms: [], suggestedCats: [] };
+          }
+          const tokens = trimmed.split(/\s+/).filter(Boolean);
+          const matchedGroups = [];
+          const expandedSet = new Set();
+          const suggestedCats = new Set();
+
+          for (const tok of tokens) {
+            const nTok = norm(tok);
+            expandedSet.add(tok);
+            if (nTok) expandedSet.add(nTok);
+
+            for (const g of semanticGroups) {
+              const groupCats = isEn ? g.categoriesEn : g.categoriesKo;
+              const groupLabel = isEn ? g.labelEn : g.labelKo;
+              const hitLabel = norm(groupLabel).includes(nTok) && nTok.length >= 2;
+              const hitCat = groupCats.some((c) => norm(c).includes(nTok) && nTok.length >= 2);
+              const hitTerm = g.terms.some((t) => {
+                const nt = norm(t);
+                if (!nt || !nTok) return false;
+                if (nTok === nt) return true;
+                if (nTok.length >= 2 && nt.includes(nTok)) return true;
+                if (nt.length >= 2 && nTok.includes(nt)) return true;
+                return false;
+              });
+
+              if (hitTerm || hitLabel || hitCat) {
+                if (!matchedGroups.includes(g)) matchedGroups.push(g);
+                g.terms.forEach((t) => expandedSet.add(norm(t)));
+                groupCats.forEach((c) => suggestedCats.add(c));
+              }
+            }
+          }
+
+          return {
+            tokens,
+            groups: matchedGroups,
+            expandedTerms: Array.from(expandedSet).filter((t) => t.length >= 2),
+            suggestedCats: Array.from(suggestedCats),
+          };
+        }
+
+        function cardMatchesQuery(meta, analysis) {
+          if (analysis.tokens.length === 0) return true;
+          // 1) 직접 일치 (모든 토큰이 원문에 포함)
+          const directHit = analysis.tokens.every(
+            (tok) => meta.rawHay.includes(tok) || meta.normHay.includes(norm(tok))
+          );
+          if (directHit) return true;
+
+          // 2) 유사어/의도 기반 확장 일치
+          if (analysis.expandedTerms.length > 0) {
+            return analysis.expandedTerms.some((term) => meta.normHay.includes(term));
+          }
+          return false;
+        }
+
+        function setActiveCatUI(catName) {
+          activeCat = catName;
+          catBtns.forEach((b) => b.classList.toggle('active', (b.dataset.homeCat || 'all') === catName));
+        }
+
+        function renderCards() {
+          const rawQuery = (searchInput?.value || '').trim();
+          const analysis = analyzeQuery(rawQuery);
+          const hasQuery = analysis.tokens.length > 0;
+
+          // 1) 카테고리 무시 상태에서 쿼리 + 테마에 맞는 전체 후보와 카테고리별 분포 계산
+          const queryMatched = [];
+          const catMatchCounts = new Map();
+          for (const meta of cardMeta) {
+            const themeOk = !activeThemeRegex || activeThemeRegex.test(meta.rawHay);
+            const queryOk = cardMatchesQuery(meta, analysis);
+            if (themeOk && queryOk) {
+              queryMatched.push(meta);
+              catMatchCounts.set(meta.cat, (catMatchCounts.get(meta.cat) || 0) + 1);
+            }
+          }
+
+          // 2) 검색어 입력 시 카테고리 자동 반영
+          const matchedCatsSorted = Array.from(catMatchCounts.entries()).sort((a, b) => b[1] - a[1]);
+          if (hasQuery) {
+            // 현재 선택된 카테고리에 결과가 0건이면 자동 전환하여 빈 화면 방지
+            const currentCatHasResults = activeCat === 'all' || (catMatchCounts.get(activeCat) || 0) > 0;
+            if (!userLockedCat) {
+              if (matchedCatsSorted.length === 1) {
+                // 단일 카테고리에 집중된 유사어면 해당 카테고리 탭에 자동 반영!
+                setActiveCatUI(matchedCatsSorted[0][0]);
+              } else {
+                setActiveCatUI('all');
+              }
+            } else if (!currentCatHasResults && matchedCatsSorted.length > 0) {
+              userLockedCat = false;
+              setActiveCatUI(matchedCatsSorted.length === 1 ? matchedCatsSorted[0][0] : 'all');
+            }
+          } else if (!userLockedCat && activeCat !== 'all') {
+            setActiveCatUI('all');
+          }
+
+          // 연관 카테고리 탭 강조(.cat-matched) 표시
+          catBtns.forEach((btn) => {
+            const c = btn.dataset.homeCat || 'all';
+            const isSuggested = hasQuery && c !== 'all' && ((catMatchCounts.get(c) || 0) > 0 || analysis.suggestedCats.includes(c));
+            btn.classList.toggle('cat-matched', isSuggested);
+          });
+
+          // 3) 최종 카테고리 필터 적용
+          const isFiltered = activeCat !== 'all' || Boolean(activeThemeRegex) || hasQuery;
+          const matched = [];
+          for (const meta of cardMeta) {
+            const catOk = activeCat === 'all' || meta.cat === activeCat;
+            const inQuery = queryMatched.includes(meta);
+            if (catOk && inQuery) {
+              matched.push(meta.card);
             } else {
-              card.hidden = true;
+              meta.card.hidden = true;
             }
           }
 
@@ -313,6 +430,59 @@ const randomPool = posts.map((p) => ({
           matched.forEach((card, idx) => {
             card.hidden = idx >= cap;
           });
+
+          // 4) 연관 주제 & 카테고리 자동 인식 안내 바 렌더링
+          if (assistEl) {
+            if (hasQuery && (analysis.groups.length > 0 || matchedCatsSorted.length > 0)) {
+              const groupNames = analysis.groups
+                .slice(0, 2)
+                .map((g) => (isEn ? g.labelEn : g.labelKo))
+                .join(' · ');
+              const prefix = isEn
+                ? groupNames
+                  ? `Smart match (${groupNames}) → Categories:`
+                  : 'Matched categories:'
+                : groupNames
+                  ? `연관 주제 인식 (${groupNames}) → 카테고리 반영:`
+                  : '연관 카테고리:';
+
+              assistEl.innerHTML = '';
+              const labelSpan = document.createElement('span');
+              labelSpan.className = 'search-assist-label';
+              labelSpan.textContent = prefix;
+              assistEl.appendChild(labelSpan);
+
+              matchedCatsSorted.forEach(([catName, cnt]) => {
+                const chip = document.createElement('button');
+                chip.type = 'button';
+                chip.className = `search-assist-chip${activeCat === catName ? ' active' : ''}`;
+                chip.textContent = `${catName} (${cnt})`;
+                chip.addEventListener('click', () => {
+                  userLockedCat = true;
+                  setActiveCatUI(activeCat === catName ? 'all' : catName);
+                  renderCards();
+                });
+                assistEl.appendChild(chip);
+              });
+
+              if (activeCat !== 'all' && matchedCatsSorted.length > 1) {
+                const resetBtn = document.createElement('button');
+                resetBtn.type = 'button';
+                resetBtn.className = 'search-assist-reset';
+                resetBtn.textContent = isEn ? 'Show all matches' : '전체 결과 보기';
+                resetBtn.addEventListener('click', () => {
+                  userLockedCat = false;
+                  setActiveCatUI('all');
+                  renderCards();
+                });
+                assistEl.appendChild(resetBtn);
+              }
+
+              assistEl.hidden = matchedCatsSorted.length === 0;
+            } else {
+              assistEl.hidden = true;
+            }
+          }
 
           if (countEl) {
             countEl.textContent = isEn
@@ -335,8 +505,9 @@ const randomPool = posts.map((p) => ({
 
         catBtns.forEach((btn) => {
           btn.addEventListener('click', () => {
-            activeCat = btn.dataset.homeCat || 'all';
-            catBtns.forEach((b) => b.classList.toggle('active', b === btn));
+            const target = btn.dataset.homeCat || 'all';
+            userLockedCat = target !== 'all';
+            setActiveCatUI(target);
             renderCards();
           });
         });
@@ -355,7 +526,12 @@ const randomPool = posts.map((p) => ({
           });
         });
 
-        searchInput?.addEventListener('input', renderCards);
+        searchInput?.addEventListener('input', () => {
+          // 검색어를 새로 치면 수동 잠금 해제해 유사어 카테고리가 자연스럽게 반영되도록 함
+          userLockedCat = false;
+          renderCards();
+        });
+
         loadMoreBtn?.addEventListener('click', () => {
           visibleLimit += PAGE_SIZE;
           renderCards();

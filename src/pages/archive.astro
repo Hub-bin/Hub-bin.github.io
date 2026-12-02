@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { getPublishedPosts } from '../lib/posts';
+import { SEMANTIC_GROUPS } from '../lib/searchSynonyms';
 import { CATEGORIES, SITE_TITLE } from '../lib/site';
 import { formatKoreanDate, toUrlSlug, withBase } from '../lib/url';
 
@@ -20,11 +21,12 @@ const posts = await getPublishedPosts();
         <input
           id="archive-search"
           type="search"
-          placeholder="검색어를 입력하세요 (예: 크리스마스, 아타리, 치킨, 합의금)..."
+          placeholder="관심 키워드·유사어 검색 (예: 주식, 다이어트, 영화, 공부, 인공지능)..."
           aria-label="게시물 검색"
           autocomplete="off"
         />
       </div>
+      <div id="archive-search-assist" class="search-assist-bar" style="margin-bottom: 0.9rem;" hidden></div>
       <div class="pill-row" style="margin-bottom: 0;">
         <button type="button" class="pill active" data-cat-filter="all">전체 ({posts.length})</button>
         {CATEGORIES.map((cat) => {
@@ -68,35 +70,133 @@ const posts = await getPublishedPosts();
     <p id="archive-empty" class="archive-empty" hidden>검색 조건에 맞는 이야기가 없습니다.</p>
   </div>
 
-  <script is:inline>
-    const input = document.getElementById('archive-search');
-    const rows = Array.from(document.querySelectorAll('.archive-row'));
-    const emptyEl = document.getElementById('archive-empty');
-    const buttons = Array.from(document.querySelectorAll('[data-cat-filter]'));
-    let activeCategory = 'all';
+  <script is:inline define:vars={{ semanticGroups: SEMANTIC_GROUPS }}>
+    (() => {
+      const input = document.getElementById('archive-search');
+      const assistEl = document.getElementById('archive-search-assist');
+      const rows = Array.from(document.querySelectorAll('.archive-row'));
+      const emptyEl = document.getElementById('archive-empty');
+      const buttons = Array.from(document.querySelectorAll('[data-cat-filter]'));
+      let activeCategory = 'all';
+      let userLockedCat = false;
 
-    function applyFilter() {
-      const q = (input?.value || '').trim().toLowerCase();
-      let visible = 0;
-      for (const row of rows) {
+      const norm = (s) => (s || '').toLowerCase().replace(/[\s·\-_,.'"/!?#()]+/g, '');
+      const rowMeta = rows.map((row) => {
         const cat = row.dataset.category || '';
-        const matchCat = activeCategory === 'all' || cat === activeCategory;
-        const haystack = `${row.dataset.title} ${row.dataset.desc} ${row.dataset.tags} ${cat.toLowerCase()}`;
-        const matchQuery = !q || haystack.includes(q);
-        const show = matchCat && matchQuery;
-        row.hidden = !show;
-        if (show) visible += 1;
-      }
-      if (emptyEl) emptyEl.hidden = visible > 0;
-    }
+        const rawHay = `${row.dataset.title || ''} ${row.dataset.desc || ''} ${row.dataset.tags || ''} ${cat.toLowerCase()}`;
+        return { row, cat, rawHay, normHay: norm(rawHay) };
+      });
 
-    input?.addEventListener('input', applyFilter);
-    buttons.forEach((btn) => {
-      btn.addEventListener('click', () => {
-        activeCategory = btn.dataset.catFilter || 'all';
-        buttons.forEach((b) => b.classList.toggle('active', b === btn));
+      function setCatUI(catName) {
+        activeCategory = catName;
+        buttons.forEach((b) => b.classList.toggle('active', (b.dataset.catFilter || 'all') === catName));
+      }
+
+      function applyFilter() {
+        const raw = (input?.value || '').trim().toLowerCase();
+        const tokens = raw ? raw.split(/\s+/).filter(Boolean) : [];
+        const groups = [];
+        const expanded = new Set();
+        const suggestedCats = new Set();
+
+        for (const tok of tokens) {
+          const nTok = norm(tok);
+          expanded.add(tok);
+          if (nTok) expanded.add(nTok);
+          for (const g of semanticGroups) {
+            const hit =
+              (norm(g.labelKo).includes(nTok) && nTok.length >= 2) ||
+              g.categoriesKo.some((c) => norm(c).includes(nTok) && nTok.length >= 2) ||
+              g.terms.some((t) => {
+                const nt = norm(t);
+                return nt && nTok && (nTok === nt || (nTok.length >= 2 && nt.includes(nTok)) || (nt.length >= 2 && nTok.includes(nt)));
+              });
+            if (hit) {
+              if (!groups.includes(g)) groups.push(g);
+              g.terms.forEach((t) => expanded.add(norm(t)));
+              g.categoriesKo.forEach((c) => suggestedCats.add(c));
+            }
+          }
+        }
+        const expandedArr = Array.from(expanded).filter((t) => t.length >= 2);
+
+        const queryMatched = [];
+        const catCounts = new Map();
+        for (const m of rowMeta) {
+          const ok =
+            tokens.length === 0 ||
+            tokens.every((tok) => m.rawHay.includes(tok) || m.normHay.includes(norm(tok))) ||
+            expandedArr.some((t) => m.normHay.includes(t));
+          if (ok) {
+            queryMatched.push(m);
+            catCounts.set(m.cat, (catCounts.get(m.cat) || 0) + 1);
+          }
+        }
+
+        const sortedCats = Array.from(catCounts.entries()).sort((a, b) => b[1] - a[1]);
+        if (tokens.length > 0) {
+          if (!userLockedCat) {
+            setCatUI(sortedCats.length === 1 ? sortedCats[0][0] : 'all');
+          } else if (activeCategory !== 'all' && !(catCounts.get(activeCategory) > 0) && sortedCats.length > 0) {
+            userLockedCat = false;
+            setCatUI(sortedCats.length === 1 ? sortedCats[0][0] : 'all');
+          }
+        } else if (!userLockedCat && activeCategory !== 'all') {
+          setCatUI('all');
+        }
+
+        buttons.forEach((b) => {
+          const c = b.dataset.catFilter || 'all';
+          b.classList.toggle('cat-matched', tokens.length > 0 && c !== 'all' && ((catCounts.get(c) || 0) > 0 || suggestedCats.has(c)));
+        });
+
+        let visible = 0;
+        for (const m of rowMeta) {
+          const show = (activeCategory === 'all' || m.cat === activeCategory) && queryMatched.includes(m);
+          m.row.hidden = !show;
+          if (show) visible += 1;
+        }
+        if (emptyEl) emptyEl.hidden = visible > 0;
+
+        if (assistEl) {
+          if (tokens.length > 0 && sortedCats.length > 0) {
+            const gLabel = groups.slice(0, 2).map((g) => g.labelKo).join(' · ');
+            assistEl.innerHTML = '';
+            const sp = document.createElement('span');
+            sp.className = 'search-assist-label';
+            sp.textContent = gLabel ? `연관 주제 인식 (${gLabel}) → 카테고리 반영:` : '연관 카테고리:';
+            assistEl.appendChild(sp);
+            sortedCats.forEach(([c, cnt]) => {
+              const chip = document.createElement('button');
+              chip.type = 'button';
+              chip.className = `search-assist-chip${activeCategory === c ? ' active' : ''}`;
+              chip.textContent = `${c} (${cnt})`;
+              chip.addEventListener('click', () => {
+                userLockedCat = true;
+                setCatUI(activeCategory === c ? 'all' : c);
+                applyFilter();
+              });
+              assistEl.appendChild(chip);
+            });
+            assistEl.hidden = false;
+          } else {
+            assistEl.hidden = true;
+          }
+        }
+      }
+
+      input?.addEventListener('input', () => {
+        userLockedCat = false;
         applyFilter();
       });
-    });
+      buttons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const target = btn.dataset.catFilter || 'all';
+          userLockedCat = target !== 'all';
+          setCatUI(target);
+          applyFilter();
+        });
+      });
+    })();
   </script>
 </BaseLayout>
