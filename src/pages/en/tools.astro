@@ -3,15 +3,17 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import ToolsHub from '../../components/ToolsHub.astro';
 import { getPublishedPosts } from '../../lib/posts';
 import { EN_SITE_TITLE } from '../../lib/site';
+import { TOOLS_REGISTRY } from '../../lib/toolsRegistry';
 
 const posts = await getPublishedPosts('en');
+const toolNames = TOOLS_REGISTRY.map((t) => t.shortTitleEn).join(', ');
 ---
 
 <BaseLayout
   lang="en"
   title="Interactive Tools · Finance, Risk & Longevity Calculators"
   alternatePath="/tools/"
-  description={`Explore 5 interactive calculators built to accompany ${EN_SITE_TITLE} deep dives: Leveraged ETF Volatility Drag Simulator, Compound Snowball Calculator, Loan Rate-Hike Stress Test, Micromort Risk Calculator, and CALERIE 12% Calorie Tool.`}
+  description={`Explore ${TOOLS_REGISTRY.length} interactive calculators built to accompany ${EN_SITE_TITLE} deep dives: ${toolNames}.`}
 >
   <div class="container">
     <section class="masthead" style="margin-bottom: 1.5rem;">

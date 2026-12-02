@@ -8,8 +8,18 @@ export type ToolId =
   | 'micromort'
   | 'calerie-diet';
 
+export type ToolCategory = 'finance' | 'science' | 'health' | 'tech';
+
+export const TOOL_CATEGORY_LABELS: Record<ToolCategory, { ko: string; en: string }> = {
+  finance: { ko: '금융·투자', en: 'Finance' },
+  science: { ko: '과학·위험', en: 'Science & Risk' },
+  health: { ko: '건강·라이프', en: 'Health' },
+  tech: { ko: '기술·유틸', en: 'Tech & Utility' },
+};
+
 export interface ToolDefinition {
   id: ToolId;
+  category: ToolCategory;
   icon: string;
   badgeKo: string;
   badgeEn: string;
@@ -29,6 +39,7 @@ export interface ToolDefinition {
 export const TOOLS_REGISTRY: ToolDefinition[] = [
   {
     id: 'leverage-etf',
+    category: 'finance',
     icon: '📉',
     badgeKo: '금융 시뮬레이터 · ETF',
     badgeEn: 'Finance Simulator · ETF',
@@ -52,6 +63,7 @@ export const TOOLS_REGISTRY: ToolDefinition[] = [
   },
   {
     id: 'compound-snowball',
+    category: 'finance',
     icon: '❄️',
     badgeKo: '투자 계산기 · 복리',
     badgeEn: 'Investing Calculator · Compound',
@@ -77,6 +89,7 @@ export const TOOLS_REGISTRY: ToolDefinition[] = [
   },
   {
     id: 'loan-stress',
+    category: 'finance',
     icon: '🏦',
     badgeKo: '대출·금리 시뮬레이터',
     badgeEn: 'Debt & Rate Simulator',
@@ -101,6 +114,7 @@ export const TOOLS_REGISTRY: ToolDefinition[] = [
   },
   {
     id: 'micromort',
+    category: 'science',
     icon: '🎲',
     badgeKo: '위험과학 도구 · 확률',
     badgeEn: 'Risk Science Tool · Odds',
@@ -124,6 +138,7 @@ export const TOOLS_REGISTRY: ToolDefinition[] = [
   },
   {
     id: 'calerie-diet',
+    category: 'health',
     icon: '🥗',
     badgeKo: '건강·저속노화 계산기',
     badgeEn: 'Health & Longevity Tool',

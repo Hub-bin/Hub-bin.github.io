@@ -1,7 +1,12 @@
 ---
 import type { BlogPost, PostLang } from '../lib/posts';
 import { getPostPath } from '../lib/posts';
-import { getCompanionPostsForTool, TOOLS_REGISTRY } from '../lib/toolsRegistry';
+import {
+  getCompanionPostsForTool,
+  TOOL_CATEGORY_LABELS,
+  TOOLS_REGISTRY,
+  type ToolCategory,
+} from '../lib/toolsRegistry';
 import { withBase } from '../lib/url';
 
 interface Props {
@@ -13,26 +18,167 @@ const { posts, lang = 'ko' } = Astro.props;
 const isEn = lang === 'en';
 
 const toolById = Object.fromEntries(TOOLS_REGISTRY.map((t) => [t.id, t]));
+const defaultTool = TOOLS_REGISTRY[0];
+const activeCategories = Array.from(
+  new Set(TOOLS_REGISTRY.map((t) => t.category))
+) as ToolCategory[];
+const categoryCounts = activeCategories.map((cat) => ({
+  id: cat,
+  label: isEn ? TOOL_CATEGORY_LABELS[cat].en : TOOL_CATEGORY_LABELS[cat].ko,
+  count: TOOLS_REGISTRY.filter((t) => t.category === cat).length,
+}));
 const companionsByTool = new Map(
   TOOLS_REGISTRY.map((tool) => [tool.id, getCompanionPostsForTool(tool, posts)])
 );
 ---
 
 <section class="tools-shell">
-  {/* 도구 전환 탭 바 */}
-  <div class="tools-tab-bar" role="tablist" aria-label={isEn ? 'Select interactive tool' : '도구 선택'}>
-    {TOOLS_REGISTRY.map((tool, idx) => (
-      <button
-        type="button"
-        role="tab"
-        class={`tool-tab-btn${idx === 0 ? ' active' : ''}`}
-        data-tool-tab={tool.id}
-        aria-selected={idx === 0 ? 'true' : 'false'}
-      >
-        <span class="tool-tab-icon" aria-hidden="true">{tool.icon}</span>
-        <span>{isEn ? tool.shortTitleEn : tool.shortTitleKo}</span>
-      </button>
-    ))}
+  {/* 확장형 도구 선택기 (도구 리스트 펼침/접기 + 카테고리·검색 필터) */}
+  <div class="tool-picker" id="tool-picker">
+    <button
+      type="button"
+      class="tool-picker-trigger"
+      id="tool-picker-trigger"
+      aria-expanded="false"
+      aria-controls="tool-picker-drawer"
+    >
+      <div class="tool-picker-current">
+        <span class="tool-picker-current-icon" id="tool-picker-current-icon" aria-hidden="true">
+          {defaultTool.icon}
+        </span>
+        <div class="tool-picker-current-copy">
+          <span class="tool-picker-current-kicker">
+            <span id="tool-picker-current-cat">
+              {isEn
+                ? TOOL_CATEGORY_LABELS[defaultTool.category].en
+                : TOOL_CATEGORY_LABELS[defaultTool.category].ko}
+            </span>
+            <span aria-hidden="true">·</span>
+            <span>{isEn ? 'Active Tool' : '현재 선택된 도구'}</span>
+          </span>
+          <strong class="tool-picker-current-title" id="tool-picker-current-title">
+            {isEn ? defaultTool.titleEn : defaultTool.titleKo}
+          </strong>
+        </div>
+      </div>
+
+      <span class="tool-picker-toggle-pill">
+        <span id="tool-picker-toggle-label">
+          {isEn
+            ? `Browse ${TOOLS_REGISTRY.length} Tools`
+            : `전체 도구 ${TOOLS_REGISTRY.length}개 펼치기`}
+        </span>
+        <svg
+          class="tool-picker-chevron"
+          width="16"
+          height="16"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.4"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <polyline points="6 9 12 15 18 9"></polyline>
+        </svg>
+      </span>
+    </button>
+
+    <div class="tool-picker-drawer" id="tool-picker-drawer" hidden>
+      <div class="tool-picker-controls">
+        <label class="tool-picker-search-wrap">
+          <span class="sr-only">{isEn ? 'Search tools' : '도구 검색'}</span>
+          <svg
+            class="tool-picker-search-icon"
+            width="15"
+            height="15"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input
+            type="search"
+            id="tool-picker-search"
+            class="tool-picker-search"
+            placeholder={isEn ? 'Search tools by name or topic...' : '도구 이름·주제로 빠르게 찾기 (예: 대출, 복리, 칼로리)...'}
+            autocomplete="off"
+          />
+        </label>
+
+        <div class="tool-picker-cats" role="group" aria-label={isEn ? 'Filter by category' : '도구 카테고리 필터'}>
+          <button type="button" class="tool-cat-chip active" data-tool-cat="all">
+            {isEn ? `All (${TOOLS_REGISTRY.length})` : `전체 (${TOOLS_REGISTRY.length})`}
+          </button>
+          {categoryCounts.map((cat) => (
+            <button type="button" class="tool-cat-chip" data-tool-cat={cat.id}>
+              {cat.label} ({cat.count})
+            </button>
+          ))}
+        </div>
+      </div>
+
+      <div class="tool-picker-list" id="tool-picker-list" role="listbox" aria-label={isEn ? 'Interactive tools list' : '서재 도구 목록'}>
+        {TOOLS_REGISTRY.map((tool, idx) => {
+          const catLabel = isEn
+            ? TOOL_CATEGORY_LABELS[tool.category].en
+            : TOOL_CATEGORY_LABELS[tool.category].ko;
+          const searchBlob = [
+            tool.titleKo,
+            tool.titleEn,
+            tool.shortTitleKo,
+            tool.shortTitleEn,
+            tool.badgeKo,
+            tool.badgeEn,
+            tool.descriptionKo,
+            tool.descriptionEn,
+            catLabel,
+            ...tool.matchKeywords,
+          ]
+            .join(' ')
+            .toLowerCase();
+          return (
+            <button
+              type="button"
+              role="option"
+              class={`tool-picker-option${idx === 0 ? ' active' : ''}`}
+              data-tool-tab={tool.id}
+              data-tool-cat={tool.category}
+              data-tool-icon={tool.icon}
+              data-tool-cat-label={catLabel}
+              data-tool-title={isEn ? tool.titleEn : tool.titleKo}
+              data-tool-search={searchBlob}
+              aria-selected={idx === 0 ? 'true' : 'false'}
+            >
+              <span class="tool-option-icon" aria-hidden="true">{tool.icon}</span>
+              <span class="tool-option-body">
+                <span class="tool-option-top">
+                  <strong class="tool-option-title">{isEn ? tool.shortTitleEn : tool.shortTitleKo}</strong>
+                  <span class="tool-option-cat">{catLabel}</span>
+                </span>
+                <span class="tool-option-desc">
+                  {isEn ? tool.descriptionEn : tool.descriptionKo}
+                </span>
+              </span>
+              <span class="tool-option-status">
+                {isEn ? 'Active' : '사용 중'}
+              </span>
+            </button>
+          );
+        })}
+      </div>
+
+      <p class="tool-picker-empty" id="tool-picker-empty" hidden>
+        {isEn ? 'No matching tools found. Try another keyword.' : '조건에 맞는 도구가 없습니다. 다른 키워드로 검색해 보세요.'}
+      </p>
+    </div>
   </div>
 
   {/* ================= TOOL 1: 레버리지 ETF 음의 복리 시뮬레이터 ================= */}
@@ -481,35 +627,114 @@ const companionsByTool = new Map(
   </article>
 </section>
 
-<script is:inline define:vars={{ isEn }}>
+<script is:inline define:vars={{ isEn, totalTools: TOOLS_REGISTRY.length }}>
   (() => {
+    const picker = document.getElementById('tool-picker');
+    const trigger = document.getElementById('tool-picker-trigger');
+    const drawer = document.getElementById('tool-picker-drawer');
+    const toggleLabel = document.getElementById('tool-picker-toggle-label');
+    const currentIconEl = document.getElementById('tool-picker-current-icon');
+    const currentCatEl = document.getElementById('tool-picker-current-cat');
+    const currentTitleEl = document.getElementById('tool-picker-current-title');
+    const searchInput = document.getElementById('tool-picker-search');
+    const emptyEl = document.getElementById('tool-picker-empty');
+    const catChips = Array.from(document.querySelectorAll('.tool-cat-chip'));
     const tabBtns = Array.from(document.querySelectorAll('[data-tool-tab]'));
     const panels = Array.from(document.querySelectorAll('[data-tool-panel]'));
 
-    function activateTool(id, updateHash = true) {
+    let isOpen = false;
+    let activeCat = 'all';
+
+    function setDrawerOpen(open) {
+      isOpen = open;
+      if (drawer) drawer.hidden = !open;
+      if (picker) picker.classList.toggle('is-open', open);
+      if (trigger) trigger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if (toggleLabel) {
+        toggleLabel.textContent = open
+          ? (isEn ? 'Close List' : '목록 접기')
+          : (isEn ? `Browse ${totalTools} Tools` : `전체 도구 ${totalTools}개 펼치기`);
+      }
+      if (open && searchInput) {
+        setTimeout(() => searchInput.focus(), 20);
+      }
+    }
+
+    function filterOptions() {
+      const q = (searchInput?.value || '').trim().toLowerCase();
+      let visibleCount = 0;
+      tabBtns.forEach((btn) => {
+        const catOk = activeCat === 'all' || btn.dataset.toolCat === activeCat;
+        const hay = btn.dataset.toolSearch || '';
+        const qOk = !q || hay.includes(q);
+        const show = catOk && qOk;
+        btn.hidden = !show;
+        if (show) visibleCount++;
+      });
+      if (emptyEl) emptyEl.hidden = visibleCount > 0;
+    }
+
+    function activateTool(id, updateHash = true, closeAfter = false) {
       const valid = panels.some((p) => p.dataset.toolPanel === id) ? id : 'leverage-etf';
+      let matchedBtn = null;
       tabBtns.forEach((b) => {
         const active = b.dataset.toolTab === valid;
         b.classList.toggle('active', active);
         b.setAttribute('aria-selected', active ? 'true' : 'false');
+        if (active) matchedBtn = b;
       });
       panels.forEach((p) => {
         p.hidden = p.dataset.toolPanel !== valid;
       });
+      if (matchedBtn) {
+        if (currentIconEl) currentIconEl.textContent = matchedBtn.dataset.toolIcon || '🧰';
+        if (currentCatEl) currentCatEl.textContent = matchedBtn.dataset.toolCatLabel || '';
+        if (currentTitleEl) currentTitleEl.textContent = matchedBtn.dataset.toolTitle || '';
+      }
       if (updateHash && window.location.hash !== `#${valid}`) {
         history.replaceState(null, '', `#${valid}`);
       }
+      if (closeAfter) {
+        setDrawerOpen(false);
+      }
     }
 
+    trigger?.addEventListener('click', () => setDrawerOpen(!isOpen));
+
     tabBtns.forEach((btn) => {
-      btn.addEventListener('click', () => activateTool(btn.dataset.toolTab || 'leverage-etf', true));
+      btn.addEventListener('click', () => {
+        activateTool(btn.dataset.toolTab || 'leverage-etf', true, true);
+      });
+    });
+
+    catChips.forEach((chip) => {
+      chip.addEventListener('click', () => {
+        activeCat = chip.dataset.toolCat || 'all';
+        catChips.forEach((c) => c.classList.toggle('active', c === chip));
+        filterOptions();
+      });
+    });
+
+    searchInput?.addEventListener('input', filterOptions);
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && isOpen) {
+        setDrawerOpen(false);
+        trigger?.focus();
+      }
+    });
+
+    document.addEventListener('click', (e) => {
+      if (isOpen && picker && !picker.contains(e.target)) {
+        setDrawerOpen(false);
+      }
     });
 
     const initialHash = (window.location.hash || '').replace(/^#/, '');
-    if (initialHash) activateTool(initialHash, false);
+    if (initialHash) activateTool(initialHash, false, false);
     window.addEventListener('hashchange', () => {
       const h = (window.location.hash || '').replace(/^#/, '');
-      if (h) activateTool(h, false);
+      if (h) activateTool(h, false, true);
     });
 
     const fmtMoney = (val) => {
