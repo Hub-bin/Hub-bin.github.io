@@ -1,0 +1,408 @@
+---
+import PostCard from './PostCard.astro';
+import type { BlogPost, PostLang } from '../lib/posts';
+import { estimateReadingMinutes, getPostPath } from '../lib/posts';
+import { formatDateByLang, toUrlSlug, withBase } from '../lib/url';
+
+interface Props {
+  posts: BlogPost[];
+  lang?: PostLang;
+}
+
+const { posts, lang = 'ko' } = Astro.props;
+const isEn = lang === 'en';
+const [leadPost, ...restPosts] = posts;
+
+// 카테고리 목록 & 개수 계산
+const categoryCounts = new Map<string, number>();
+for (const p of posts) {
+  categoryCounts.set(p.data.category, (categoryCounts.get(p.data.category) ?? 0) + 1);
+}
+const activeCategories = Array.from(categoryCounts.entries());
+
+// 분야별 에디터 픽 3선 (leadPost 제외, xShare 우선 + 서로 다른 카테고리 다양성 확보)
+function pickSpotlight(items: BlogPost[], count = 3): BlogPost[] {
+  const picked: BlogPost[] = [];
+  const usedCats = new Set<string>();
+  const prioritized = [...items].sort(
+    (a, b) => Number(Boolean(b.data.xShare)) - Number(Boolean(a.data.xShare))
+  );
+  for (const post of prioritized) {
+    if (picked.length >= count) break;
+    if (!usedCats.has(post.data.category)) {
+      picked.push(post);
+      usedCats.add(post.data.category);
+    }
+  }
+  for (const post of prioritized) {
+    if (picked.length >= count) break;
+    if (!picked.some((p) => p.id === post.id)) {
+      picked.push(post);
+    }
+  }
+  return picked;
+}
+
+const spotlightPosts = pickSpotlight(restPosts, 3);
+
+// 독자 관심사 기반 테마 빠른 필터 칩
+const topicChips = isEn
+  ? [
+      { label: 'Finance & Macro', keywords: 'fomc|buffett|kospi|etf|stock|rate|economy|market|inflation|berkshire' },
+      { label: 'AI & Future Tech', keywords: 'ai|robot|biocomput|chip|steam|education|brain' },
+      { label: 'Health & Longevity', keywords: 'aging|calorie|mitochondria|fat|obesity|drug|medical|health' },
+      { label: 'Science & Materials', keywords: 'ice|cement|plasma|foam|weather|meteorology|micromort|risk' },
+      { label: 'Culture & History', keywords: 'blu-ray|christmas|stone|human|skull|archaeology|museum' },
+    ]
+  : [
+      { label: '금융·증시', keywords: 'fomc|버핏|코스피|etf|금리|증시|버크셔|금융|치킨' },
+      { label: 'AI·로봇', keywords: 'ai|로봇|뇌세포|바이오컴퓨팅|스팀|야자|기상청' },
+      { label: '건강·항노화', keywords: '항노화|소식|미토콘드리아|비만|지방|c3|의학' },
+      { label: '과학·신소재', keywords: '아이스|시멘트|플라스마|금속|마이크로모트|위험|과학' },
+      { label: '세계·역사·문화', keywords: '블루레이|크리스마스|조약돌|인류|기념품|고고학|화석' },
+    ];
+
+// 랜덤 추천용 경량 데이터
+const randomPool = posts.map((p) => ({
+  title: p.data.title,
+  desc: p.data.description,
+  category: p.data.category,
+  href: withBase(getPostPath(p)),
+  image: p.data.heroImage ? withBase(p.data.heroImage) : '',
+  minutes: estimateReadingMinutes(p.body, p.data.readingMinutes, lang),
+}));
+---
+
+{!leadPost ? (
+  <div class="page-card">
+    <h2>{isEn ? 'Global stories coming soon' : '곧 첫 번째 이야기가 공개됩니다'}</h2>
+    <p>
+      {isEn
+        ? 'Our first English-edition deep dives are scheduled to publish shortly.'
+        : '현재 예약된 콘텐츠를 준비 중입니다. 잠시 후 다시 방문해 주세요.'}
+    </p>
+  </div>
+) : (
+  <>
+    {/* 1. 대표 리드 스토리 */}
+    <article class="featured-card">
+      <a href={withBase(getPostPath(leadPost))} class="featured-thumb" aria-label={leadPost.data.title}>
+        {leadPost.data.heroImage ? (
+          <img
+            src={withBase(leadPost.data.heroImage)}
+            alt={leadPost.data.heroAlt || leadPost.data.title}
+            loading="eager"
+            decoding="async"
+          />
+        ) : (
+          <div class="card-thumb-fallback">
+            <span>{leadPost.data.category}</span>
+          </div>
+        )}
+      </a>
+      <div class="featured-body">
+        <span class="featured-label">FEATURED STORY</span>
+        <div class="card-meta" style="margin-bottom: 0.25rem;">
+          <a
+            href={isEn ? withBase('/en/archive/') : withBase(`/category/${toUrlSlug(leadPost.data.category)}/`)}
+            class="category-badge"
+          >
+            {leadPost.data.category}
+          </a>
+          <time datetime={leadPost.data.pubDate.toISOString()}>
+            {formatDateByLang(leadPost.data.pubDate, lang)} ·{' '}
+            {isEn
+              ? `${estimateReadingMinutes(leadPost.body, leadPost.data.readingMinutes, 'en')} min read`
+              : `약 ${estimateReadingMinutes(leadPost.body, leadPost.data.readingMinutes, 'ko')}분`}
+          </time>
+        </div>
+        <h2>
+          <a href={withBase(getPostPath(leadPost))}>{leadPost.data.title}</a>
+        </h2>
+        <p>{leadPost.data.description}</p>
+        <a href={withBase(getPostPath(leadPost))} class="featured-cta">
+          {isEn ? 'Read full article →' : '이야기 전문 읽기 →'}
+        </a>
+      </div>
+    </article>
+
+    {/* 2. 분야별 에디터 추천 3선 */}
+    {spotlightPosts.length >= 2 && (
+      <section class="spotlight-section" aria-label={isEn ? "Editor's Picks" : '분야별 추천 이야기'}>
+        <div class="spotlight-header">
+          <div>
+            <span class="spotlight-eyebrow">{isEn ? "EDITOR'S PICKS" : '분야별 핵심 큐레이션'}</span>
+            <h2>{isEn ? 'Curated Highlights Across Topics' : '지금 놓치기 아까운 분야별 이야기'}</h2>
+          </div>
+          <button type="button" id="surprise-open-btn" class="surprise-btn">
+            {isEn ? 'Surprise Me ↻' : '오늘 뭐 읽지? 랜덤 추천'}
+          </button>
+        </div>
+
+        {/* 클릭 시 열리는 인라인 랜덤 추천 카드 */}
+        <div id="surprise-box" class="surprise-card" hidden>
+          <div class="surprise-thumb-wrap">
+            <img id="surprise-img" src="" alt="" />
+          </div>
+          <div class="surprise-body">
+            <div class="surprise-top">
+              <span id="surprise-cat" class="category-badge"></span>
+              <span id="surprise-min" class="surprise-min"></span>
+            </div>
+            <h3 id="surprise-title"></h3>
+            <p id="surprise-desc"></p>
+            <div class="surprise-actions">
+              <a id="surprise-link" href="#" class="featured-cta" style="margin-top: 0;">
+                {isEn ? 'Read this story →' : '이 글 읽으러 가기 →'}
+              </a>
+              <button type="button" id="surprise-next-btn" class="surprise-secondary-btn">
+                {isEn ? 'Pick another ↻' : '다른 글 뽑기 ↻'}
+              </button>
+              <button type="button" id="surprise-close-btn" class="surprise-close-btn" aria-label="Close">
+                ×
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="spotlight-grid">
+          {spotlightPosts.map((post) => {
+            const href = withBase(getPostPath(post));
+            const mins = estimateReadingMinutes(post.body, post.data.readingMinutes, lang);
+            return (
+              <a href={href} class="spotlight-card">
+                <div class="spotlight-thumb">
+                  {post.data.heroImage ? (
+                    <img
+                      src={withBase(post.data.heroImage)}
+                      alt={post.data.heroAlt || post.data.title}
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  ) : (
+                    <div class="card-thumb-fallback"><span>{post.data.category}</span></div>
+                  )}
+                </div>
+                <div class="spotlight-info">
+                  <span class="spotlight-cat">{post.data.category}</span>
+                  <h3>{post.data.title}</h3>
+                  <span class="spotlight-meta">
+                    {formatDateByLang(post.data.pubDate, lang)} · {isEn ? `${mins} min` : `약 ${mins}분`}
+                  </span>
+                </div>
+              </a>
+            );
+          })}
+        </div>
+      </section>
+    )}
+
+    {/* 3. 취향별 즉시 탐색(카테고리 탭 + 테마 칩 + 실시간 검색 + 더 보기) */}
+    <section class="discovery-section" aria-label={isEn ? 'Explore Stories by Interest' : '관심 주제별 탐색'}>
+      <div class="discovery-bar">
+        <div class="discovery-title-row">
+          <div>
+            <h2>{isEn ? 'Explore by Your Interest' : '관심 있는 주제만 골라 읽기'}</h2>
+            <p class="discovery-sub">
+              {isEn
+                ? 'Filter instantly by category, theme, or keyword without leaving the page.'
+                : '카테고리·관심 테마·키워드로 내가 보고 싶은 글만 바로 모아보세요.'}
+            </p>
+          </div>
+          <span id="discovery-count" class="discovery-count">
+            {isEn ? `${posts.length} stories` : `총 ${posts.length}편`}
+          </span>
+        </div>
+
+        <div class="discovery-controls">
+          <div class="discovery-search-wrap">
+            <input
+              id="home-search-input"
+              type="search"
+              placeholder={
+                isEn
+                  ? 'Search topics (e.g. Buffett, FOMC, AI, Blu-ray, Aging)...'
+                  : '관심 키워드 검색 (예: 버핏, 금리, AI, 블루레이, 항노화)...'
+              }
+              aria-label={isEn ? 'Filter articles by keyword' : '키워드로 글 찾기'}
+              autocomplete="off"
+            />
+          </div>
+          <div class="discovery-theme-chips" role="group" aria-label={isEn ? 'Popular themes' : '인기 관심 테마'}>
+            {topicChips.map((chip) => (
+              <button
+                type="button"
+                class="theme-chip"
+                data-theme-keywords={chip.keywords}
+              >
+                {chip.label}
+              </button>
+            ))}
+          </div>
+        </div>
+
+        <div class="pill-row discovery-pills" role="tablist" aria-label={isEn ? 'Categories' : '카테고리 필터'}>
+          <button type="button" class="pill active" data-home-cat="all">
+            {isEn ? `All (${posts.length})` : `전체 (${posts.length})`}
+          </button>
+          {activeCategories.map(([cat, cnt]) => (
+            <button type="button" class="pill" data-home-cat={cat}>
+              {cat} ({cnt})
+            </button>
+          ))}
+        </div>
+      </div>
+
+      <section id="home-post-grid" class="post-grid" aria-label={isEn ? 'Filtered stories' : '탐색 결과'}>
+        {posts.map((post) => (
+          <PostCard post={post} />
+        ))}
+      </section>
+
+      <p id="home-empty" class="archive-empty" hidden>
+        {isEn
+          ? 'No stories matched your filter. Try another keyword or reset to All.'
+          : '선택한 조건에 맞는 글이 없습니다. 다른 키워드나 전체 보기를 눌러보세요.'}
+      </p>
+
+      <div id="home-loadmore-wrap" class="loadmore-wrap">
+        <button type="button" id="home-loadmore-btn" class="loadmore-btn">
+          {isEn ? 'Load More Stories' : '더 많은 이야기 보기'}
+        </button>
+        <a href={withBase(isEn ? '/en/archive/' : '/archive/')} class="archive-link-btn">
+          {isEn ? 'Full Archive List →' : '전체 목록 한눈에 보기 →'}
+        </a>
+      </div>
+    </section>
+
+    <script is:inline define:vars={{ randomPool, isEn }}>
+      (() => {
+        const PAGE_SIZE = 9;
+        let visibleLimit = PAGE_SIZE;
+        let activeCat = 'all';
+        let activeThemeRegex = null;
+
+        const grid = document.getElementById('home-post-grid');
+        const cards = grid ? Array.from(grid.querySelectorAll('.post-card')) : [];
+        const catBtns = Array.from(document.querySelectorAll('[data-home-cat]'));
+        const themeBtns = Array.from(document.querySelectorAll('[data-theme-keywords]'));
+        const searchInput = document.getElementById('home-search-input');
+        const countEl = document.getElementById('discovery-count');
+        const emptyEl = document.getElementById('home-empty');
+        const loadMoreBtn = document.getElementById('home-loadmore-btn');
+
+        function renderCards() {
+          const query = (searchInput?.value || '').trim().toLowerCase();
+          const isFiltered = activeCat !== 'all' || Boolean(activeThemeRegex) || Boolean(query);
+          const matched = [];
+
+          for (const card of cards) {
+            const cat = card.dataset.category || '';
+            const hay = `${card.dataset.title || ''} ${card.dataset.desc || ''} ${card.dataset.tags || ''} ${cat.toLowerCase()}`;
+            const catOk = activeCat === 'all' || cat === activeCat;
+            const themeOk = !activeThemeRegex || activeThemeRegex.test(hay);
+            const queryOk = !query || hay.includes(query);
+            if (catOk && themeOk && queryOk) {
+              matched.push(card);
+            } else {
+              card.hidden = true;
+            }
+          }
+
+          const cap = isFiltered ? matched.length : visibleLimit;
+          matched.forEach((card, idx) => {
+            card.hidden = idx >= cap;
+          });
+
+          if (countEl) {
+            countEl.textContent = isEn
+              ? `${matched.length} ${matched.length === 1 ? 'story' : 'stories'}`
+              : `총 ${matched.length}편`;
+          }
+          if (emptyEl) emptyEl.hidden = matched.length > 0;
+          if (loadMoreBtn) {
+            const remaining = matched.length - cap;
+            if (!isFiltered && remaining > 0) {
+              loadMoreBtn.hidden = false;
+              loadMoreBtn.textContent = isEn
+                ? `Load More Stories (+${Math.min(PAGE_SIZE, remaining)})`
+                : `더 많은 이야기 보기 (+${Math.min(PAGE_SIZE, remaining)}편)`;
+            } else {
+              loadMoreBtn.hidden = true;
+            }
+          }
+        }
+
+        catBtns.forEach((btn) => {
+          btn.addEventListener('click', () => {
+            activeCat = btn.dataset.homeCat || 'all';
+            catBtns.forEach((b) => b.classList.toggle('active', b === btn));
+            renderCards();
+          });
+        });
+
+        themeBtns.forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const wasActive = btn.classList.contains('active');
+            themeBtns.forEach((b) => b.classList.remove('active'));
+            if (wasActive) {
+              activeThemeRegex = null;
+            } else {
+              btn.classList.add('active');
+              activeThemeRegex = new RegExp(btn.dataset.themeKeywords || '', 'i');
+            }
+            renderCards();
+          });
+        });
+
+        searchInput?.addEventListener('input', renderCards);
+        loadMoreBtn?.addEventListener('click', () => {
+          visibleLimit += PAGE_SIZE;
+          renderCards();
+        });
+
+        renderCards();
+
+        // 랜덤 추천 카드 로직
+        const openBtn = document.getElementById('surprise-open-btn');
+        const nextBtn = document.getElementById('surprise-next-btn');
+        const closeBtn = document.getElementById('surprise-close-btn');
+        const box = document.getElementById('surprise-box');
+        const imgEl = document.getElementById('surprise-img');
+        const catEl = document.getElementById('surprise-cat');
+        const minEl = document.getElementById('surprise-min');
+        const titleEl = document.getElementById('surprise-title');
+        const descEl = document.getElementById('surprise-desc');
+        const linkEl = document.getElementById('surprise-link');
+        let lastIdx = -1;
+
+        function showRandom() {
+          if (!randomPool || randomPool.length === 0 || !box) return;
+          let idx = Math.floor(Math.random() * randomPool.length);
+          if (randomPool.length > 1 && idx === lastIdx) {
+            idx = (idx + 1) % randomPool.length;
+          }
+          lastIdx = idx;
+          const item = randomPool[idx];
+          if (imgEl) {
+            imgEl.src = item.image || '';
+            imgEl.alt = item.title;
+            imgEl.parentElement.style.display = item.image ? '' : 'none';
+          }
+          if (catEl) catEl.textContent = item.category;
+          if (minEl) minEl.textContent = isEn ? `${item.minutes} min read` : `약 ${item.minutes}분`;
+          if (titleEl) titleEl.textContent = item.title;
+          if (descEl) descEl.textContent = item.desc;
+          if (linkEl) linkEl.href = item.href;
+          box.hidden = false;
+        }
+
+        openBtn?.addEventListener('click', showRandom);
+        nextBtn?.addEventListener('click', showRandom);
+        closeBtn?.addEventListener('click', () => {
+          if (box) box.hidden = true;
+        });
+      })();
+    </script>
+  </>
+)}

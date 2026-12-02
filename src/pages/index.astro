@@ -1,13 +1,10 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import PostCard from '../components/PostCard.astro';
-import { estimateReadingMinutes, getPublishedPosts } from '../lib/posts';
+import HomeDiscovery from '../components/HomeDiscovery.astro';
+import { getPublishedPosts } from '../lib/posts';
 import { SITE_DESCRIPTION, SITE_ENG_TITLE, SITE_SUBTITLE, SITE_TITLE } from '../lib/site';
-import { formatKoreanDate, toUrlSlug, withBase } from '../lib/url';
 
-const posts = await getPublishedPosts();
-const activeCategories = Array.from(new Set(posts.map((p) => p.data.category)));
-const [leadPost, ...restPosts] = posts;
+const posts = await getPublishedPosts('ko');
 ---
 
 <BaseLayout description={SITE_DESCRIPTION} alternatePath="/en/">
@@ -18,77 +15,6 @@ const [leadPost, ...restPosts] = posts;
       <p>{SITE_SUBTITLE}</p>
     </section>
 
-    {activeCategories.length > 0 && (
-      <nav class="pill-row" aria-label="카테고리">
-        <a href={withBase('/')} class="pill active">전체 ({posts.length})</a>
-        {activeCategories.map((cat) => (
-          <a href={withBase(`/category/${toUrlSlug(cat)}/`)} class="pill">
-            {cat}
-          </a>
-        ))}
-      </nav>
-    )}
-
-    {!leadPost ? (
-      <div class="page-card">
-        <h2>곧 첫 번째 이야기가 공개됩니다</h2>
-        <p>현재 예약된 콘텐츠를 준비 중입니다. 잠시 후 다시 방문해 주세요.</p>
-      </div>
-    ) : (
-      <>
-        <article class="featured-card">
-          <a href={withBase(`/posts/${leadPost.id}/`)} class="featured-thumb" aria-label={leadPost.data.title}>
-            {leadPost.data.heroImage ? (
-              <img
-                src={withBase(leadPost.data.heroImage)}
-                alt={leadPost.data.heroAlt || leadPost.data.title}
-                loading="eager"
-                decoding="async"
-              />
-            ) : (
-              <div class="card-thumb-fallback">
-                <span>{leadPost.data.category}</span>
-              </div>
-            )}
-          </a>
-          <div class="featured-body">
-            <span class="featured-label">FEATURED STORY</span>
-            <div class="card-meta" style="margin-bottom: 0.25rem;">
-              <a
-                href={withBase(`/category/${toUrlSlug(leadPost.data.category)}/`)}
-                class="category-badge"
-              >
-                {leadPost.data.category}
-              </a>
-              <time datetime={leadPost.data.pubDate.toISOString()}>
-                {formatKoreanDate(leadPost.data.pubDate)} · 약{' '}
-                {estimateReadingMinutes(leadPost.body, leadPost.data.readingMinutes)}분
-              </time>
-            </div>
-            <h2>
-              <a href={withBase(`/posts/${leadPost.id}/`)}>{leadPost.data.title}</a>
-            </h2>
-            <p>{leadPost.data.description}</p>
-            <a href={withBase(`/posts/${leadPost.id}/`)} class="featured-cta">
-              이야기 전문 읽기 →
-            </a>
-          </div>
-        </article>
-
-        {restPosts.length > 0 && (
-          <>
-            <div class="section-heading">
-              <h2>최근 서재에 담긴 이야기</h2>
-              <span>총 {restPosts.length}편</span>
-            </div>
-            <section class="post-grid" aria-label="최신 게시물">
-              {restPosts.map((post) => (
-                <PostCard post={post} />
-              ))}
-            </section>
-          </>
-        )}
-      </>
-    )}
+    <HomeDiscovery posts={posts} lang="ko" />
   </div>
 </BaseLayout>
