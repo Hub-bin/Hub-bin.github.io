@@ -74,6 +74,139 @@ galleries:
     enabled: true
     feed_url: "https://feeds.arstechnica.com/arstechnica/index"
     max_items: 10
+  - id: dart_disclosures
+    name: 금융감독원 DART 주요 공시
+    site: rss
+    type: rss
+    enabled: true
+    feed_url: "https://dart.fss.or.kr/api/todayRSS.xml"
+    max_items: 8
+    include_keywords:
+      - "단일판매"
+      - "공급계약"
+      - "신규시설투자"
+      - "유상증자"
+      - "주식소각"
+      - "자기주식"
+      - "잠정실적"
+      - "영업(잠정)실적"
+      - "회사합병"
+      - "회사분할"
+      - "공개매수"
+      - "삼성전자"
+      - "SK하이닉스"
+      - "한화에어로스페이스"
+      - "두산에너빌리티"
+      - "현대로템"
+      - "LIG넥스원"
+      - "한국항공우주"
+      - "HD현대"
+      - "현대차"
+      - "기아"
+      - "LG에너지솔루션"
+      - "네이버"
+      - "카카오"
+      - "셀트리온"
+      - "삼성바이오로직스"
+    exclude_keywords:
+      - "소유상황보고서"
+      - "대량보유상황보고서"
+      - "의결권대리행사"
+  - id: kr_industry_google
+    name: 국내 주요 산업·정책 동향 (반도체·방산·원전)
+    site: rss
+    type: rss
+    enabled: true
+    feed_url: "https://news.google.com/rss/search?q=%EB%B0%98%EB%8F%84%EC%B2%B4+OR+%EB%B0%A9%EC%82%B0+OR+%EC%9B%90%EC%A0%84+OR+%EC%82%B0%EC%97%85%EC%A0%95%EC%B1%85&hl=ko&gl=KR&ceid=KR:ko"
+    max_items: 10
+    include_keywords:
+      - "반도체"
+      - "HBM"
+      - "파운드리"
+      - "방산"
+      - "K-방산"
+      - "K방산"
+      - "원전"
+      - "SMR"
+      - "원자력"
+      - "조선"
+      - "배터리"
+      - "이차전지"
+      - "2차전지"
+      - "전력망"
+      - "변압기"
+      - "로봇"
+      - "AI"
+      - "바이오"
+      - "수주"
+      - "수출"
+      - "정책"
+      - "규제"
+      - "관세"
+      - "보조금"
+  - id: mk_business_kr
+    name: 매일경제 기업·산업·공시
+    site: rss
+    type: rss
+    enabled: true
+    feed_url: "https://www.mk.co.kr/rss/50100032/"
+    max_items: 8
+    include_keywords:
+      - "반도체"
+      - "HBM"
+      - "방산"
+      - "원전"
+      - "SMR"
+      - "조선"
+      - "배터리"
+      - "AI"
+      - "자사주"
+      - "공시"
+      - "수주"
+      - "실적"
+      - "투자"
+      - "삼성"
+      - "하이닉스"
+      - "현대"
+      - "한화"
+      - "두산"
+      - "LG"
+      - "SK"
+      - "정책"
+      - "규제"
+      - "관세"
+  - id: yna_economy_policy
+    name: 연합뉴스 경제·산업 정책
+    site: rss
+    type: rss
+    enabled: true
+    feed_url: "https://www.yna.co.kr/rss/economy.xml"
+    max_items: 8
+    include_keywords:
+      - "반도체"
+      - "방산"
+      - "원전"
+      - "SMR"
+      - "수출"
+      - "관세"
+      - "금리"
+      - "한국은행"
+      - "한은"
+      - "금융위"
+      - "기재부"
+      - "산업부"
+      - "공정위"
+      - "세제"
+      - "정책"
+      - "규제"
+      - "상법"
+      - "밸류업"
+      - "공시"
+      - "코스피"
+      - "환율"
+      - "배터리"
+      - "조선"
+      - "AI"
 
 request:
   timeout_seconds: 12

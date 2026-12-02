@@ -45,7 +45,7 @@ python3 pipeline/setup_check.py
 1. **100% 한영 동시 발행 (Bilingual Parity)**
    - 모든 주제는 한국어(`lang: "ko"`)와 영어(`lang: "en"`, 파일명 `en-<slug>.md`) 1쌍으로 작성하고, 동일한 `translationSlug`로 서로 연결합니다.
 2. **사전 교차 팩트체크 필수**
-   - 커뮤니티(`singlebungle1472`, `dcbest`, `stockus`, `krstock`)나 뉴스 피드(`hackernews_top`, `sciencedaily_top`, `bbc_world`, `arstechnica`) 소재는 반드시 공신력 있는 출처로 교차 확인 후 **완전 오리지널 장문 원고(공백 제외 800자 이상, 권장 1,400~2,000자)**로 재작성합니다.
+   - 커뮤니티(`singlebungle1472`, `dcbest`, `stockus`, `krstock`), 국내 산업·공시·정책 피드(`dart_disclosures`, `kr_industry_google`, `mk_business_kr`, `yna_economy_policy`), 글로벌 뉴스 피드(`hackernews_top`, `sciencedaily_top`, `bbc_world`, `arstechnica`) — 총 12개 활성 소스 — 의 소재는 반드시 공신력 있는 출처로 교차 확인 후 **완전 오리지널 장문 원고(공백 제외 800자 이상, 권장 1,400~2,000자)**로 재작성합니다.
    - 원문 복사, 커뮤니티 비속어/은어, 확인 안 된 루머, 정치 갈등/혐오/성인 소재는 금지합니다.
 3. **금융·주식 분석 원칙 (`stockus`, `krstock`)**
    - 공식 실적·중앙은행 발표·주요 외신/금융당국 자료로 교차 검증합니다.

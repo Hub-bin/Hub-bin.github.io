@@ -23,9 +23,11 @@ export const SEMANTIC_GROUPS: SemanticGroup[] = [
       '나스닥', '코스피', '국장', '미장', '서학개미', '동학개미', '금리', '기준금리', '연준',
       'fomc', '빅스텝', '점도표', '인플레이션', '물가', 'etf', '레버리지', '배당', '가치투자',
       '버핏', '워런버핏', '워렌버핏', '버크셔', '그레그아벨', '찰리멍거', '자영업', '치킨집',
-      '배달앱', '수수료', '외식물가', '블룸버그', '채권', '달러', '환율',
+      '배달앱', '수수료', '외식물가', '블룸버그', '채권', '달러', '환율', '공시', 'dart', '다트',
+      '자사주', '유상증자', '수주', '실적', '밸류업', '상법', '방산', '원전', 'smr', '조선', '배터리', '정책', '규제', '관세',
       'stock', 'stocks', 'invest', 'investing', 'finance', 'financial', 'economy', 'macro',
       'market', 'fed', 'rate', 'rates', 'inflation', 'buffett', 'berkshire', 'kospi', 'wall street',
+      'disclosure', 'defense', 'nuclear', 'semiconductor', 'policy', 'tariff',
     ],
   },
   {

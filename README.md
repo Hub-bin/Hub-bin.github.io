@@ -9,7 +9,7 @@ Astro 5 기반 **한·영 이중언어 큐레이션 매거진** (`https://hub-bi
 
 ```text
 [로컬 PC (어느 컴퓨터에서나 동일 실행)]
-  1. python3 pipeline/collector.py    → 8개 소스(디시 4곳 + HN + ScienceDaily + BBC + Ars) 수집 + 1차 프리필터
+  1. python3 pipeline/collector.py    → 12개 소스(디시 4 + 국내 산업·DART공시·정책 4 + 글로벌 4) 수집 + 프리필터
   2. python3 pipeline/exporter.py     → 가공 대기 큐 JSON 내보내기
   3. Antigravity 에이전트 (방식 A)     → 교차 팩트체크 + 한·영 장문 오리지널 재작성 + Wikimedia 저작권 안전 이미지 5장
   4. python3 pipeline/publish_post.py → pubDate 예약 배정 + 핵심 글만 xShare: true 선별
@@ -47,7 +47,7 @@ python3 pipeline/setup_check.py
 # 1. 현재 공개/예약 버퍼 현황 확인
 python3 pipeline/status.py
 
-# 2. 최신 화제 수집 (8개 활성 소스: 싱글벙글, 실베, 미주갤, 한주갤, HN, ScienceDaily, BBC, Ars)
+# 2. 최신 화제 수집 (12개 활성 소스: 디시 4곳 + DART공시/반도체·방산·원전/매경/연합 4곳 + 글로벌 4곳)
 python3 pipeline/collector.py --limit 10
 
 # 3. 가공 대기 큐 내보내기

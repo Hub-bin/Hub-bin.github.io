@@ -474,6 +474,23 @@ posts:
             fm_on = set_x_share(out_path, True)
             self.assertTrue(fm_on.get("xShare"))
 
+    def test_gallery_keyword_filtering_for_dart_and_industry(self) -> None:
+        from collector import matches_gallery_keywords
+
+        dart_gallery = {
+            "include_keywords": ["단일판매", "공급계약", "한화에어로스페이스", "자기주식"],
+            "exclude_keywords": ["소유상황보고서"],
+        }
+        self.assertTrue(
+            matches_gallery_keywords("(유가)한화에어로스페이스 - 단일판매·공급계약체결", "", dart_gallery)
+        )
+        self.assertFalse(
+            matches_gallery_keywords("(유가)한화에어로스페이스 - 임원ㆍ주요주주특정증권등소유상황보고서", "", dart_gallery)
+        )
+        self.assertFalse(
+            matches_gallery_keywords("(코스닥)알멕 - 타인에대한채무보증결정", "", dart_gallery)
+        )
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -505,6 +505,24 @@ def _collect_hackernews(
             )
 
 
+def matches_gallery_keywords(
+    title: str,
+    body_text: str,
+    gallery: dict[str, Any],
+) -> bool:
+    """갤러리별 include_keywords / exclude_keywords 조건을 평가합니다."""
+    combined = f"{title}\n{body_text}".lower()
+    exclude = [str(kw).strip().lower() for kw in (gallery.get("exclude_keywords") or []) if str(kw).strip()]
+    if exclude and any(kw in combined for kw in exclude):
+        return False
+
+    include = [str(kw).strip().lower() for kw in (gallery.get("include_keywords") or []) if str(kw).strip()]
+    if include and not any(kw in combined for kw in include):
+        return False
+
+    return True
+
+
 def _collect_rss(
     session: requests.Session,
     conn: Any,
@@ -534,6 +552,8 @@ def _collect_rss(
         if fetched >= max_items:
             break
         stats["scanned"] += 1
+        if not matches_gallery_keywords(item.title, item.body_text, gallery):
+            continue
         if article_exists(conn, item.gallery_id, item.post_no) or similar_title_exists(conn, item.title):
             stats["skipped_existing"] += 1
             continue
