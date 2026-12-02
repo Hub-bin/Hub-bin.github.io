@@ -1,7 +1,12 @@
 import type { BlogPost, PostLang } from './posts';
 import { getCleanSlug } from './posts';
 
-export type ToolId = 'leverage-etf' | 'compound-snowball' | 'micromort' | 'calerie-diet';
+export type ToolId =
+  | 'leverage-etf'
+  | 'compound-snowball'
+  | 'loan-stress'
+  | 'micromort'
+  | 'calerie-diet';
 
 export interface ToolDefinition {
   id: ToolId;
@@ -68,6 +73,30 @@ export const TOOLS_REGISTRY: ToolDefinition[] = [
       '워런버핏', '워렌버핏', '버크셔해서웨이', '가치투자', '복리', 'fomc', '기준금리',
       '인플레이션', '미국증시', '적립식', '연금', '배당', 'warrenbuffett', 'berkshire',
       'valueinvesting', 'inflation', 'interestrates', 'compound',
+    ],
+  },
+  {
+    id: 'loan-stress',
+    icon: '🏦',
+    badgeKo: '대출·금리 시뮬레이터',
+    badgeEn: 'Debt & Rate Simulator',
+    titleKo: '대출 금리 스트레스 테스트 & 상환 방식 비교 계산기',
+    titleEn: 'Loan Rate-Hike Stress Test & Repayment Comparison Calculator',
+    shortTitleKo: '대출 금리 스트레스 계산기',
+    shortTitleEn: 'Loan Rate Stress Test',
+    descriptionKo:
+      '변동금리가 +0.25%p~+1.50%p 오를 때 내 월 상환액과 총 이자가 얼마나 불어나는지, 원리금균등·원금균등·만기일시 상환 차이를 한눈에 비교합니다.',
+    descriptionEn:
+      'Stress-test how a +0.25% to +1.50% rate hike impacts your monthly loan payment—and compare total interest across equal-payment, equal-principal, and interest-only plans.',
+    ctaKo: '내 대출 금리 인상 부담 계산 →',
+    ctaEn: 'Stress-Test Your Loan Rate →',
+    companionSlugs: [
+      'korea-variable-rate-loan-interest-burden-repayment-guide-2026',
+    ],
+    matchKeywords: [
+      '변동금리', '대출', '자영업자대출', '주택담보대출', '주담대', '보금자리론', '이자부담',
+      '원리금균등', '원금균등', '상환방식', '금리인상', 'variable-rate', 'mortgage', 'loan',
+      'repayment', 'debt', 'interestburden',
     ],
   },
   {

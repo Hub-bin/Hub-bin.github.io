@@ -209,6 +209,8 @@ def publish_from_payload(
         frontmatter["affiliateItems"] = payload["affiliateItems"]
     if payload.get("affiliateDisclosure"):
         frontmatter["affiliateDisclosure"] = str(payload["affiliateDisclosure"]).strip()
+    if payload.get("recommendedTool"):
+        frontmatter["recommendedTool"] = str(payload["recommendedTool"]).strip()
     is_x_share = bool(x_share or payload.get("xShare", False))
     if is_x_share and lang == "ko":
         frontmatter["xShare"] = True

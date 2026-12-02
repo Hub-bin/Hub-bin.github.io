@@ -12,6 +12,7 @@ interface Props {
 const { posts, lang = 'ko' } = Astro.props;
 const isEn = lang === 'en';
 
+const toolById = Object.fromEntries(TOOLS_REGISTRY.map((t) => [t.id, t]));
 const companionsByTool = new Map(
   TOOLS_REGISTRY.map((tool) => [tool.id, getCompanionPostsForTool(tool, posts)])
 );
@@ -215,12 +216,121 @@ const companionsByTool = new Map(
     )}
   </article>
 
-  {/* ================= TOOL 3: 마이크로모트 일상 위험도 계산기 ================= */}
+  {/* ================= TOOL 3 (NEW #5): 대출 금리 스트레스 테스트 & 상환 방식 비교 ================= */}
+  <article id="loan-stress" class="tool-panel" data-tool-panel="loan-stress" hidden>
+    <div class="tool-panel-head">
+      <span class="tool-badge">{isEn ? toolById['loan-stress'].badgeEn : toolById['loan-stress'].badgeKo}</span>
+      <h2>{isEn ? toolById['loan-stress'].titleEn : toolById['loan-stress'].titleKo}</h2>
+      <p>{isEn ? toolById['loan-stress'].descriptionEn : toolById['loan-stress'].descriptionKo}</p>
+    </div>
+
+    <div class="tool-preset-row">
+      <span class="tool-preset-label">{isEn ? 'Rate Shock:' : '금리 인상 시나리오:'}</span>
+      <button type="button" class="tool-preset-btn active" data-loan-shock="0.25">+0.25%p</button>
+      <button type="button" class="tool-preset-btn" data-loan-shock="0.50">+0.50%p</button>
+      <button type="button" class="tool-preset-btn" data-loan-shock="1.00">+1.00%p</button>
+      <button type="button" class="tool-preset-btn" data-loan-shock="1.50">+1.50%p</button>
+    </div>
+
+    <div class="tool-grid-2">
+      <div class="tool-controls">
+        <label class="tool-field">
+          <span>{isEn ? 'Loan Principal ($)' : '대출 원금 (만 원)'}</span>
+          <input id="loan-principal" type="number" min="100" step="500" value={isEn ? '300000' : '30000'} />
+        </label>
+        <label class="tool-field">
+          <span>{isEn ? 'Current Annual Interest Rate (%)' : '현재 연 대출 금리 (%)'}</span>
+          <div class="range-row">
+            <input id="loan-rate" type="range" min="1.5" max="12" step="0.1" value="4.5" />
+            <strong id="loan-rate-val">4.5%</strong>
+          </div>
+        </label>
+        <label class="tool-field">
+          <span>{isEn ? 'Loan Term (Years)' : '상환 기간 (년)'}</span>
+          <div class="range-row">
+            <input id="loan-years" type="range" min="3" max="40" step="1" value="30" />
+            <strong id="loan-years-val">{isEn ? '30 yrs' : '30년'}</strong>
+          </div>
+        </label>
+        <label class="tool-field">
+          <span>{isEn ? 'Stress-Test Rate Hike (+%p)' : '금리 상승폭 스트레스 (+%p)'}</span>
+          <div class="range-row">
+            <input id="loan-shock" type="range" min="0" max="3" step="0.25" value="0.25" />
+            <strong id="loan-shock-val">+0.25%p</strong>
+          </div>
+        </label>
+        <p class="tool-micro-note">
+          {isEn
+            ? 'Note: Standard amortization formula for educational planning. Actual bank schedules and fees may differ.'
+            : '※ 표준 금융 상환 공식 기반의 참고용 계산기이며 실제 은행별 우대금리·중도상환수수료와 다를 수 있습니다.'}
+        </p>
+      </div>
+
+      <div class="tool-results">
+        <div class="kpi-grid-3">
+          <div class="kpi-card">
+            <span>{isEn ? 'Current Monthly' : '현재 월 상환액'}</span>
+            <strong id="loan-kpi-now">-</strong>
+          </div>
+          <div class="kpi-card kpi-accent">
+            <span>{isEn ? 'After Rate Hike' : '금리 인상 후 월 상환'}</span>
+            <strong id="loan-kpi-after">-</strong>
+          </div>
+          <div class="kpi-card">
+            <span>{isEn ? 'Extra Annual Cost' : '연간 추가 이자 부담'}</span>
+            <strong id="loan-kpi-diff">-</strong>
+          </div>
+        </div>
+
+        <div class="etf-bar-group" style="margin-top: 0.4rem;">
+          <div class="etf-bar-row">
+            <div class="etf-bar-meta">
+              <strong>{isEn ? 'Equal Principal (Lowest Total Interest)' : '원금균등상환 (총 이자 최소)'}</strong>
+              <span id="loan-int-ep">-</span>
+            </div>
+            <div class="etf-track"><div id="loan-bar-ep" class="etf-fill fill-1x"></div></div>
+          </div>
+          <div class="etf-bar-row">
+            <div class="etf-bar-meta">
+              <strong>{isEn ? 'Equal Monthly Payment (Amortized)' : '원리금균등상환 (매월 일정)'}</strong>
+              <span id="loan-int-eq">-</span>
+            </div>
+            <div class="etf-track"><div id="loan-bar-eq" class="etf-fill fill-2x"></div></div>
+          </div>
+          <div class="etf-bar-row">
+            <div class="etf-bar-meta">
+              <strong>{isEn ? 'Interest-Only (Bullet Maturity)' : '만기일시상환 (총 이자 최대)'}</strong>
+              <span id="loan-int-io">-</span>
+            </div>
+            <div class="etf-track"><div id="loan-bar-io" class="etf-fill fill-3x"></div></div>
+          </div>
+        </div>
+
+        <div id="loan-insight" class="tool-insight-box"></div>
+      </div>
+    </div>
+
+    {(companionsByTool.get('loan-stress') || []).length > 0 && (
+      <div class="tool-companions">
+        <span class="tool-comp-label">{isEn ? 'Related Deep-Dive Articles' : '이 도구와 함께 읽으면 좋은 글'}</span>
+        <div class="tool-comp-list">
+          {(companionsByTool.get('loan-stress') || []).map((p) => (
+            <a href={withBase(getPostPath(p))} class="tool-comp-link">
+              <span>{p.data.category}</span>
+              <strong>{p.data.title} →</strong>
+            </a>
+          ))}
+        </div>
+      </div>
+    )}
+  </article>
+
+  {/* ================= TOOL 4: 마이크로모트 일상 위험도 계산기 ================= */}
   <article id="micromort" class="tool-panel" data-tool-panel="micromort" hidden>
     <div class="tool-panel-head">
-      <span class="tool-badge">{isEn ? TOOLS_REGISTRY[2].badgeEn : TOOLS_REGISTRY[2].badgeKo}</span>
-      <h2>{isEn ? TOOLS_REGISTRY[2].titleEn : TOOLS_REGISTRY[2].titleKo}</h2>
-      <p>{isEn ? TOOLS_REGISTRY[2].descriptionEn : TOOLS_REGISTRY[2].descriptionKo}</p>
+      <span class="tool-badge">{isEn ? toolById['micromort'].badgeEn : toolById['micromort'].badgeKo}</span>
+      <h2>{isEn ? toolById['micromort'].titleEn : toolById['micromort'].titleKo}</h2>
+      <p>{isEn ? toolById['micromort'].descriptionEn : toolById['micromort'].descriptionKo}</p>
     </div>
 
     <div class="tool-grid-2">
@@ -287,12 +397,12 @@ const companionsByTool = new Map(
     )}
   </article>
 
-  {/* ================= TOOL 4: 예일대 CALERIE 12% 완만한 소식 계산기 ================= */}
+  {/* ================= TOOL 5: 예일대 CALERIE 12% 완만한 소식 계산기 ================= */}
   <article id="calerie-diet" class="tool-panel" data-tool-panel="calerie-diet" hidden>
     <div class="tool-panel-head">
-      <span class="tool-badge">{isEn ? TOOLS_REGISTRY[3].badgeEn : TOOLS_REGISTRY[3].badgeKo}</span>
-      <h2>{isEn ? TOOLS_REGISTRY[3].titleEn : TOOLS_REGISTRY[3].titleKo}</h2>
-      <p>{isEn ? TOOLS_REGISTRY[3].descriptionEn : TOOLS_REGISTRY[3].descriptionKo}</p>
+      <span class="tool-badge">{isEn ? toolById['calerie-diet'].badgeEn : toolById['calerie-diet'].badgeKo}</span>
+      <h2>{isEn ? toolById['calerie-diet'].titleEn : toolById['calerie-diet'].titleKo}</h2>
+      <p>{isEn ? toolById['calerie-diet'].descriptionEn : toolById['calerie-diet'].descriptionKo}</p>
     </div>
 
     <div class="tool-grid-2">
@@ -662,5 +772,99 @@ const companionsByTool = new Map(
       el?.addEventListener('change', runCalerie);
     });
     runCalerie();
+
+    // ===== 5. Loan Rate-Hike Stress Test & Repayment Comparison =====
+    const loanPrincipal = document.getElementById('loan-principal');
+    const loanRate = document.getElementById('loan-rate');
+    const loanYears = document.getElementById('loan-years');
+    const loanShock = document.getElementById('loan-shock');
+    const loanShockBtns = Array.from(document.querySelectorAll('[data-loan-shock]'));
+
+    function monthlyEqualPayment(P, annualPct, months) {
+      const r = annualPct / 100 / 12;
+      if (r <= 0) return P / months;
+      const pow = Math.pow(1 + r, months);
+      return (P * r * pow) / (pow - 1);
+    }
+
+    function fmtMonthly(val) {
+      if (isEn) return `$${Math.round(val).toLocaleString('en-US')}`;
+      return val < 20
+        ? `${(Math.round(val * 10) / 10).toLocaleString('ko-KR')}만 원`
+        : `${Math.round(val).toLocaleString('ko-KR')}만 원`;
+    }
+
+    function runLoanStress() {
+      const P = Math.max(10, Number(loanPrincipal?.value || (isEn ? 300000 : 30000)));
+      const baseRate = Number(loanRate?.value || 4.5);
+      const years = Math.max(1, Number(loanYears?.value || 30));
+      const shock = Number(loanShock?.value || 0.25);
+      const months = years * 12;
+
+      const rEl = document.getElementById('loan-rate-val');
+      const yEl = document.getElementById('loan-years-val');
+      const sEl = document.getElementById('loan-shock-val');
+      if (rEl) rEl.textContent = `${baseRate.toFixed(1)}%`;
+      if (yEl) yEl.textContent = isEn ? `${years} yrs` : `${years}년`;
+      if (sEl) sEl.textContent = `+${shock.toFixed(2)}%p`;
+
+      const nowM = monthlyEqualPayment(P, baseRate, months);
+      const shockedRate = baseRate + shock;
+      const afterM = monthlyEqualPayment(P, shockedRate, months);
+      const monthlyDiff = afterM - nowM;
+      const annualDiff = monthlyDiff * 12;
+
+      const elNow = document.getElementById('loan-kpi-now');
+      const elAfter = document.getElementById('loan-kpi-after');
+      const elDiff = document.getElementById('loan-kpi-diff');
+      if (elNow) elNow.textContent = fmtMonthly(nowM);
+      if (elAfter) elAfter.textContent = fmtMonthly(afterM);
+      if (elDiff) elDiff.textContent = `+${fmtMonthly(annualDiff)}`;
+
+      // 상환 방식별 만기 총 이자 비교 (금리 인상 반영 기준)
+      const mr = shockedRate / 100 / 12;
+      const totalIntEq = Math.max(0, afterM * months - P);
+      const totalIntEp = Math.max(0, (P * mr * (months + 1)) / 2);
+      const totalIntIo = Math.max(0, P * mr * months);
+      const maxInt = Math.max(totalIntEq, totalIntEp, totalIntIo, 1);
+
+      const setBar = (k, val) => {
+        const t = document.getElementById(`loan-int-${k}`);
+        const b = document.getElementById(`loan-bar-${k}`);
+        if (t) t.textContent = fmtMoney(val);
+        if (b) b.style.width = `${Math.max(6, (val / maxInt) * 100).toFixed(1)}%`;
+      };
+      setBar('ep', totalIntEp);
+      setBar('eq', totalIntEq);
+      setBar('io', totalIntIo);
+
+      const savedEpVsEq = Math.max(0, totalIntEq - totalIntEp);
+      const totalExtraShock = Math.max(0, (afterM - nowM) * months);
+      const ins = document.getElementById('loan-insight');
+      if (ins) {
+        ins.innerHTML = isEn
+          ? `A <strong>+${shock.toFixed(2)}%p</strong> hike lifts your monthly payment by <strong>+${fmtMonthly(monthlyDiff)}</strong> (adding <strong>+${fmtMoney(totalExtraShock)}</strong> over ${years} years). At ${shockedRate.toFixed(2)}%, choosing <strong>Equal Principal</strong> saves <strong>${fmtMoney(savedEpVsEq)}</strong> in lifetime interest compared to Equal Monthly Payment.`
+          : `변동금리가 <strong>+${shock.toFixed(2)}%p</strong> 오르면 월 상환액이 <strong>+${fmtMonthly(monthlyDiff)}</strong>(연 <strong>+${fmtMonthly(annualDiff)}</strong>, 만기 누적 <strong>+${fmtMoney(totalExtraShock)}</strong>) 늘어납니다. 연 ${shockedRate.toFixed(2)}% 기준 <strong>원금균등상환</strong>은 원리금균등 대비 총 이자를 <strong>${fmtMoney(savedEpVsEq)}</strong> 아낄 수 있습니다.`;
+      }
+    }
+
+    loanShockBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const val = btn.dataset.loanShock || '0.25';
+        if (loanShock) loanShock.value = val;
+        loanShockBtns.forEach((b) => b.classList.toggle('active', b === btn));
+        runLoanStress();
+      });
+    });
+
+    [loanPrincipal, loanRate, loanYears, loanShock].forEach((el) =>
+      el?.addEventListener('input', () => {
+        if (el === loanShock) {
+          loanShockBtns.forEach((b) => b.classList.toggle('active', Number(b.dataset.loanShock) === Number(loanShock.value)));
+        }
+        runLoanStress();
+      })
+    );
+    runLoanStress();
   })();
 </script>
