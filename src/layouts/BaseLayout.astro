@@ -125,11 +125,14 @@ const structuredData = jsonLd ?? defaultJsonLd;
     <script is:inline type="application/ld+json" set:html={JSON.stringify(structuredData)} />
 
     {ADSENSE_CLIENT_ID && (
-      <script
-        async
-        src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT_ID}`}
-        crossorigin="anonymous"
-      />
+      <>
+        <meta name="google-adsense-account" content={ADSENSE_CLIENT_ID} />
+        <script
+          async
+          src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT_ID}`}
+          crossorigin="anonymous"
+        />
+      </>
     )}
 
     {GTM_ID && (
