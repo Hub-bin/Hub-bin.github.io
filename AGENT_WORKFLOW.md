@@ -51,12 +51,13 @@
    - **이미지 최소 5장 이상 필수 (대표 썸네일 1장 + 본문 참고 사진/삽화 4장 이상)**:
      - 대표 썸네일(`heroImage`): `image-generator`로 주제에 맞는 깔끔한 에디토리얼 일러스트를 생성해 `public/images/<slug>.jpg`에 저장합니다.
      - 본문 사진(최소 4장): `python3 pipeline/media_finder.py "<영문 키워드>" --download-first <파일명>`으로 **Wikimedia Commons의 Public Domain / CC0 / CC BY / CC BY-SA 검증 이미지**만 내려받아 각 소제목 섹션마다 고르게 배치하고, 출처·라이선스 캡션을 반드시 함께 표기합니다. (원문 커뮤니티 이미지 무단 복사 금지)
-6. **예약 발행 파일 저장**
+6. **예약 발행 파일 저장 & X 선별 지정 (`xShare`)**
    - 임시 JSON 파일(예: `pipeline/work/post_ready.json`)을 작성한 뒤:
      ```bash
      python3 pipeline/publish_post.py pipeline/work/post_ready.json
      ```
    - `pubDate: "auto"`를 넣으면 `scheduler.py`가 주말을 포함한 다음 빈 슬롯(09:00 / 18:00 KST)에 자동 배정합니다.
+   - **X 선별 발행(`/rss-x.xml`)**: 하루 발행량이 많을 때는 Buffer 무료 큐와 X 게시 빈도를 지키기 위해 **핵심 1~3편만** JSON에 `"xShare": true`를 넣거나 `--x-share` 옵션을 부여합니다. 이미 작성된 글도 `python3 pipeline/x_select.py on <slug>` / `off <slug>` / `list`로 언제든 조정할 수 있습니다.
 7. **최종 상태 확인 & 1회 일괄 푸시**
    ```bash
    python3 pipeline/status.py

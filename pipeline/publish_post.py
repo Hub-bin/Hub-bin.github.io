@@ -149,6 +149,7 @@ def publish_from_payload(
     *,
     config: dict[str, Any] | None = None,
     force: bool = False,
+    x_share: bool = False,
 ) -> Path:
     cfg = config or load_config()
     pub_cfg = cfg.get("publishing", {})
@@ -208,6 +209,9 @@ def publish_from_payload(
         frontmatter["affiliateItems"] = payload["affiliateItems"]
     if payload.get("affiliateDisclosure"):
         frontmatter["affiliateDisclosure"] = str(payload["affiliateDisclosure"]).strip()
+    is_x_share = bool(x_share or payload.get("xShare", False))
+    if is_x_share and lang == "ko":
+        frontmatter["xShare"] = True
     frontmatter["draft"] = bool(payload.get("draft", False))
 
     out_path.write_text(render_markdown(frontmatter, str(payload["body"])), encoding="utf-8")
@@ -237,6 +241,8 @@ def publish_from_payload(
     print(f"[예약 발행 완료] {display_path}")
     print(f"  제목: {frontmatter['title']}")
     print(f"  공개 예정 시각(KST): {pub_date_iso}")
+    if frontmatter.get("xShare"):
+        print("  X 선별 피드(rss-x.xml): 포함 (xShare: true)")
     print(f"  SNS 홍보 문구: {snippet_path}")
     return out_path
 
@@ -261,6 +267,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="가공된 원고 JSON을 Astro 예약 포스트로 발행")
     parser.add_argument("input_json", help="원고 JSON 파일 경로 ('-' 입력 시 stdin 사용)")
     parser.add_argument("--force", action="store_true", help="길이 검증 완화 및 기존 파일 덮어쓰기")
+    parser.add_argument("--x-share", action="store_true", help="X 선별 RSS 피드(rss-x.xml)에 포함 (xShare: true)")
     parser.add_argument("--git-push", action="store_true", help="저장 후 즉시 git commit & push")
     parser.add_argument("--commit-msg", default="chore: schedule curated blog post", help="Git 커밋 메시지")
     args = parser.parse_args()
@@ -270,9 +277,9 @@ def main() -> None:
 
     if isinstance(payload, list):
         for item in payload:
-            publish_from_payload(item, force=args.force)
+            publish_from_payload(item, force=args.force, x_share=args.x_share)
     else:
-        publish_from_payload(payload, force=args.force)
+        publish_from_payload(payload, force=args.force, x_share=args.x_share)
 
     if args.git_push:
         git_commit_and_push(args.commit_msg)

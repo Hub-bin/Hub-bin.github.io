@@ -26,6 +26,7 @@ affiliateItems:
 affiliateDisclosure: '안내: 본 글은 공개된 외신 보도와 금융당국 발표를 바탕으로 작성된 정보 제공용 분석이며, 특정 종목이나 상품에
   대한 투자 권유가 아닙니다. 추천 링크는 추가 독서를 돕기 위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
 draft: false
+xShare: true
 ---
 
 글로벌 인공지능(AI) 반도체 호황 속에서 세계에서 가장 뜨거운 관심을 받던 한국 주식시장(코스피)이 최근 국내외 투자 커뮤니티에서 거센 논쟁의 한복판에 섰습니다. 미국 유력 경제 매체 <strong>블룸버그(Bloomberg) 오피니언</strong>의 칼럼니스트 슐리 렌(Shuli Ren)이 <strong>'한국 역시 투자 부적합 국가가 되어가고 있다(South Korea Is Becoming Uninvestable, Too)'</strong>는 도발적인 제목의 칼럼을 내놓으면서입니다.

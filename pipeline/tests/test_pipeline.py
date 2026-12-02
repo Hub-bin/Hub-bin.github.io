@@ -439,6 +439,41 @@ posts:
             )
             self.assertEqual(found_after, [])
 
+    def test_x_share_flag_and_x_select_toggle(self) -> None:
+        from x_select import set_x_share, split_frontmatter
+
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_path = Path(tmp)
+            posts_dir = tmp_path / "posts"
+            posts_dir.mkdir()
+            cfg = {
+                "paths": {"db_path": str(tmp_path / "p.db"), "posts_dir": str(posts_dir)},
+                "schedule": {"slots_kst": ["09:00", "18:00"]},
+                "publishing": {"min_body_chars": 20, "min_images": 1},
+            }
+            out_path = publish_from_payload(
+                {
+                    "lang": "ko",
+                    "slug": "x-share-test-post",
+                    "title": "X 선별 피드 테스트 글",
+                    "description": "설명 텍스트",
+                    "category": "이슈·트렌드",
+                    "heroImage": "/images/test.jpg",
+                    "pubDate": "2026-12-02T12:00:00+09:00",
+                    "xShare": True,
+                    "body": "충분한 길이의 테스트 본문 내용입니다. X 선별 피드에 포함되는지 확인합니다.",
+                },
+                config=cfg,
+            )
+            fm, _ = split_frontmatter(out_path.read_text(encoding="utf-8"))
+            self.assertTrue(fm.get("xShare"))
+
+            fm_off = set_x_share(out_path, False)
+            self.assertNotIn("xShare", fm_off)
+
+            fm_on = set_x_share(out_path, True)
+            self.assertTrue(fm_on.get("xShare"))
+
 
 if __name__ == "__main__":
     unittest.main()
