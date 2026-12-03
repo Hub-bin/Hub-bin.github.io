@@ -80,6 +80,7 @@ export const TOOLS_REGISTRY: ToolDefinition[] = [
     companionSlugs: [
       'warren-buffett-passes-away-at-96-legacy-berkshire-hathaway-2026',
       'december-2026-fomc-rate-hike-25bp-vs-50bp-dot-plot-analysis',
+      'jpmorgan-korea-long-term-growth-krw-1000-ltcma-2027',
     ],
     matchKeywords: [
       '워런버핏', '워렌버핏', '버크셔해서웨이', '가치투자', '복리', 'fomc', '기준금리',
