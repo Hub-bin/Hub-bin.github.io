@@ -625,6 +625,148 @@ const companionsByTool = new Map(
       </div>
     )}
   </article>
+
+  {/* ================= TOOL 6: 전기차 vs 하이브리드 총유지비(TCO) & 손익분기점 계산기 ================= */}
+  <article id="ev-tco" class="tool-panel" data-tool-panel="ev-tco" hidden>
+    <div class="tool-panel-head">
+      <span class="tool-badge">{isEn ? toolById['ev-tco'].badgeEn : toolById['ev-tco'].badgeKo}</span>
+      <h2>{isEn ? toolById['ev-tco'].titleEn : toolById['ev-tco'].titleKo}</h2>
+      <p>{isEn ? toolById['ev-tco'].descriptionEn : toolById['ev-tco'].descriptionKo}</p>
+    </div>
+
+    <div class="tool-preset-row">
+      <span class="tool-preset-label">{isEn ? 'Driving Profile:' : '운행 패턴 프리셋:'}</span>
+      <button type="button" class="tool-preset-btn active" data-ev-preset="commute">
+        {isEn ? 'Avg Commuter (12k mi/yr)' : '일반 출퇴근 (연 1.5만km · 혼합충전)'}
+      </button>
+      <button type="button" class="tool-preset-btn" data-ev-preset="high">
+        {isEn ? 'High Mileage (22k mi/yr)' : '장거리·영업 (연 2.8만km)'}
+      </button>
+      <button type="button" class="tool-preset-btn" data-ev-preset="home">
+        {isEn ? 'Home Charging ($0.15/kWh)' : '집밥 완속 위주 (200원/kWh)'}
+      </button>
+      <button type="button" class="tool-preset-btn" data-ev-preset="fast">
+        {isEn ? 'Public Fast ($0.45/kWh)' : '급속 충전 위주 (400원/kWh)'}
+      </button>
+    </div>
+
+    <div class="tool-grid-2">
+      <div class="tool-controls">
+        <label class="tool-field">
+          <span>{isEn ? 'EV Net Purchase Price ($ after incentives)' : '전기차 실구매가 (보조금 반영 · 만 원)'}</span>
+          <input id="ev-price" type="number" min="1000" step="100" value={isEn ? '44000' : '5200'} />
+        </label>
+        <label class="tool-field">
+          <span>{isEn ? 'Hybrid / Gas Car Price ($)' : '비교 하이브리드·가솔린 차량가 (만 원)'}</span>
+          <input id="ice-price" type="number" min="1000" step="100" value={isEn ? '36000' : '4200'} />
+        </label>
+        <label class="tool-field">
+          <span>{isEn ? 'Annual Driving Distance (miles)' : '연간 주행거리 (km)'}</span>
+          <div class="range-row">
+            <input
+              id="ev-dist"
+              type="range"
+              min="5000"
+              max={isEn ? '30000' : '40000'}
+              step="1000"
+              value={isEn ? '12000' : '15000'}
+            />
+            <strong id="ev-dist-val">{isEn ? '12,000 mi' : '15,000 km'}</strong>
+          </div>
+        </label>
+        <label class="tool-field">
+          <span>{isEn ? 'Electricity Cost ($/kWh)' : '평균 전기 충전 단가 (원/kWh)'}</span>
+          <div class="range-row">
+            <input
+              id="ev-kwh"
+              type="range"
+              min={isEn ? '0.10' : '150'}
+              max={isEn ? '0.60' : '500'}
+              step={isEn ? '0.01' : '10'}
+              value={isEn ? '0.18' : '280'}
+            />
+            <strong id="ev-kwh-val">{isEn ? '$0.18/kWh' : '280원/kWh'}</strong>
+          </div>
+        </label>
+        <label class="tool-field">
+          <span>{isEn ? 'Gasoline Price ($/gal)' : '휘발유 가격 (원/L)'}</span>
+          <div class="range-row">
+            <input
+              id="ev-gas"
+              type="range"
+              min={isEn ? '2.50' : '1400'}
+              max={isEn ? '6.00' : '2200'}
+              step={isEn ? '0.10' : '50'}
+              value={isEn ? '3.50' : '1700'}
+            />
+            <strong id="ev-gas-val">{isEn ? '$3.50/gal' : '1,700원/L'}</strong>
+          </div>
+        </label>
+        <label class="tool-field">
+          <span>{isEn ? 'Planned Ownership Period (Years)' : '예상 보유 기간 (년)'}</span>
+          <div class="range-row">
+            <input id="ev-years" type="range" min="3" max="12" step="1" value="7" />
+            <strong id="ev-years-val">{isEn ? '7 yrs' : '7년'}</strong>
+          </div>
+        </label>
+        <p class="tool-micro-note">
+          {isEn
+            ? 'Assumes typical efficiency (EV 3.3 mi/kWh vs. Hybrid 34 MPG) and ~$450/yr lower EV oil/maintenance costs. Insurance & resale vary by model.'
+            : '※ 표준 전비 5.2km/kWh vs 하이브리드 복합연비 14.5km/L, 엔진오일·소모품·자동차세 절감(연 35만 원) 기준의 참고 시뮬레이션입니다.'}
+        </p>
+      </div>
+
+      <div class="tool-results">
+        <div class="kpi-grid-3">
+          <div class="kpi-card">
+            <span>{isEn ? 'Annual Running Savings' : '연간 유지비 절감'}</span>
+            <strong id="ev-kpi-annual">-</strong>
+          </div>
+          <div class="kpi-card kpi-accent">
+            <span>{isEn ? 'Break-Even Point' : '차값 회수 손익분기'}</span>
+            <strong id="ev-kpi-breakeven">-</strong>
+          </div>
+          <div class="kpi-card">
+            <span id="ev-kpi-net-label">{isEn ? '7-Yr Net TCO Gap' : '7년 총유지비 차이'}</span>
+            <strong id="ev-kpi-net">-</strong>
+          </div>
+        </div>
+
+        <div class="etf-bar-group" style="margin-top: 0.4rem;">
+          <div class="etf-bar-row">
+            <div class="etf-bar-meta">
+              <strong>{isEn ? 'EV Total Cost (Car + Energy)' : '전기차 총유지비 (차값+충전비)'}</strong>
+              <span id="ev-tco-ev">-</span>
+            </div>
+            <div class="etf-track"><div id="ev-bar-ev" class="etf-fill fill-1x"></div></div>
+          </div>
+          <div class="etf-bar-row">
+            <div class="etf-bar-meta">
+              <strong>{isEn ? 'Hybrid / Gas Total Cost (Car + Fuel + Maint.)' : '하이브리드·가솔린 총유지비 (차값+유류+정비)'}</strong>
+              <span id="ev-tco-ice">-</span>
+            </div>
+            <div class="etf-track"><div id="ev-bar-ice" class="etf-fill fill-2x"></div></div>
+          </div>
+        </div>
+
+        <div id="ev-insight" class="tool-insight-box"></div>
+      </div>
+    </div>
+
+    {(companionsByTool.get('ev-tco') || []).length > 0 && (
+      <div class="tool-companions">
+        <span class="tool-comp-label">{isEn ? 'Related Deep-Dive Articles' : '이 도구와 함께 읽으면 좋은 글'}</span>
+        <div class="tool-comp-list">
+          {(companionsByTool.get('ev-tco') || []).map((p) => (
+            <a href={withBase(getPostPath(p))} class="tool-comp-link">
+              <span>{p.data.category}</span>
+              <strong>{p.data.title} →</strong>
+            </a>
+          ))}
+        </div>
+      </div>
+    )}
+  </article>
 </section>
 
 <script is:inline define:vars={{ isEn, totalTools: TOOLS_REGISTRY.length }}>
@@ -1091,5 +1233,130 @@ const companionsByTool = new Map(
       })
     );
     runLoanStress();
+
+    // ===== 6. EV vs. Hybrid Total Cost of Ownership (TCO) & Break-Even =====
+    const evPrice = document.getElementById('ev-price');
+    const icePrice = document.getElementById('ice-price');
+    const evDist = document.getElementById('ev-dist');
+    const evKwh = document.getElementById('ev-kwh');
+    const evGas = document.getElementById('ev-gas');
+    const evYears = document.getElementById('ev-years');
+    const evPresetBtns = Array.from(document.querySelectorAll('[data-ev-preset]'));
+
+    function runEvTco() {
+      const pEv = Math.max(0, Number(evPrice?.value || (isEn ? 44000 : 5200)));
+      const pIce = Math.max(0, Number(icePrice?.value || (isEn ? 36000 : 4200)));
+      const dist = Math.max(1000, Number(evDist?.value || (isEn ? 12000 : 15000)));
+      const kwhPrice = Number(evKwh?.value || (isEn ? 0.18 : 280));
+      const gasPrice = Number(evGas?.value || (isEn ? 3.5 : 1700));
+      const yrs = Math.max(1, Number(evYears?.value || 7));
+
+      const distEl = document.getElementById('ev-dist-val');
+      const kwhEl = document.getElementById('ev-kwh-val');
+      const gasEl = document.getElementById('ev-gas-val');
+      const yrsEl = document.getElementById('ev-years-val');
+      const netLbl = document.getElementById('ev-kpi-net-label');
+
+      if (distEl) distEl.textContent = isEn ? `${dist.toLocaleString('en-US')} mi` : `${dist.toLocaleString('ko-KR')} km`;
+      if (kwhEl) kwhEl.textContent = isEn ? `$${kwhPrice.toFixed(2)}/kWh` : `${Math.round(kwhPrice).toLocaleString('ko-KR')}원/kWh`;
+      if (gasEl) gasEl.textContent = isEn ? `$${gasPrice.toFixed(2)}/gal` : `${Math.round(gasPrice).toLocaleString('ko-KR')}원/L`;
+      if (yrsEl) yrsEl.textContent = isEn ? `${yrs} yrs` : `${yrs}년`;
+      if (netLbl) netLbl.textContent = isEn ? `${yrs}-Yr Net TCO Gap` : `${yrs}년 총유지비 차이`;
+
+      // 에너지 + 정비·세금 비교 (KO: 만 원 단위, EN: USD 단위)
+      const annualEvEnergy = isEn
+        ? (dist / 3.3) * kwhPrice
+        : ((dist / 5.2) * kwhPrice) / 10000;
+      const annualIceEnergy = isEn
+        ? (dist / 34) * gasPrice
+        : ((dist / 14.5) * gasPrice) / 10000;
+      const annualMaintDiff = isEn ? 450 : 35; // EV가 연간 아끼는 오일·정비·세금
+
+      const annualSaving = annualIceEnergy + annualMaintDiff - annualEvEnergy;
+      const totalEv = pEv + annualEvEnergy * yrs;
+      const totalIce = pIce + (annualIceEnergy + annualMaintDiff) * yrs;
+      const netSaving = totalIce - totalEv; // 양수면 EV 유리
+      const upfrontGap = pEv - pIce;
+
+      const elAnnual = document.getElementById('ev-kpi-annual');
+      const elBreak = document.getElementById('ev-kpi-breakeven');
+      const elNet = document.getElementById('ev-kpi-net');
+
+      if (elAnnual) {
+        const sign = annualSaving >= 0 ? '+' : '-';
+        elAnnual.textContent = `${sign}${fmtMoney(Math.abs(annualSaving))}`;
+      }
+      let breakText = '';
+      if (upfrontGap <= 0 && annualSaving >= 0) {
+        breakText = isEn ? 'Day 1 (EV Cheaper)' : '구매 즉시 유리';
+      } else if (annualSaving <= 0) {
+        breakText = isEn ? 'No Payback' : '회수 불가';
+      } else {
+        const beYrs = upfrontGap / annualSaving;
+        breakText = isEn ? `~${beYrs.toFixed(1)} yrs` : `약 ${beYrs.toFixed(1)}년`;
+      }
+      if (elBreak) elBreak.textContent = breakText;
+
+      if (elNet) {
+        if (netSaving >= 0) {
+          elNet.textContent = isEn ? `EV saves ${fmtMoney(netSaving)}` : `EV ${fmtMoney(netSaving)} 절감`;
+        } else {
+          elNet.textContent = isEn ? `Hybrid saves ${fmtMoney(-netSaving)}` : `하이브리드 ${fmtMoney(-netSaving)} 유리`;
+        }
+      }
+
+      const maxTco = Math.max(totalEv, totalIce, 1);
+      const tEvEl = document.getElementById('ev-tco-ev');
+      const tIceEl = document.getElementById('ev-tco-ice');
+      const bEvEl = document.getElementById('ev-bar-ev');
+      const bIceEl = document.getElementById('ev-bar-ice');
+      if (tEvEl) tEvEl.textContent = fmtMoney(totalEv);
+      if (tIceEl) tIceEl.textContent = fmtMoney(totalIce);
+      if (bEvEl) bEvEl.style.width = `${Math.max(8, (totalEv / maxTco) * 100).toFixed(1)}%`;
+      if (bIceEl) bIceEl.style.width = `${Math.max(8, (totalIce / maxTco) * 100).toFixed(1)}%`;
+
+      const ins = document.getElementById('ev-insight');
+      if (ins) {
+        if (annualSaving <= 0) {
+          ins.innerHTML = isEn
+            ? `At these high electricity rates, the hybrid costs less to fuel and run every year—making the <strong>Hybrid/Gas vehicle cheaper by ${fmtMoney(Math.abs(netSaving))}</strong> over ${yrs} years.`
+            : `현재 충전 단가와 유가 조건에서는 전기차의 연간 유지비 우위가 사라져, <strong>${yrs}년 기준 하이브리드·내연기관이 약 ${fmtMoney(Math.abs(netSaving))} 더 저렴</strong>합니다.`;
+        } else if (netSaving >= 0) {
+          ins.innerHTML = isEn
+            ? `Driving <strong>${dist.toLocaleString('en-US')} mi/yr</strong> saves roughly <strong>${fmtMoney(annualSaving)}/yr</strong> in fuel & maintenance. The EV pays back its upfront gap in <strong>${breakText}</strong> and comes out ahead by <strong>${fmtMoney(netSaving)}</strong> over ${yrs} years.`
+            : `연간 <strong>${dist.toLocaleString('ko-KR')} km</strong> 주행 시 충전비·정비·세금으로 매년 약 <strong>${fmtMoney(annualSaving)}</strong>을 아껴 <strong>${breakText}</strong>이면 차값 차이를 회수합니다. ${yrs}년 보유 시 전기차가 총 <strong>${fmtMoney(netSaving)}</strong> 유리합니다.`;
+        } else {
+          ins.innerHTML = isEn
+            ? `Although the EV saves <strong>${fmtMoney(annualSaving)}/yr</strong>, breaking even takes <strong>${breakText}</strong>—longer than your ${yrs}-year plan. Over ${yrs} years, the hybrid remains ahead by <strong>${fmtMoney(-netSaving)}</strong>.`
+            : `전기차가 매년 약 <strong>${fmtMoney(annualSaving)}</strong>을 절감하지만 초기 차값 격차를 회수하는 데 <strong>${breakText}</strong>이 걸려, ${yrs}년 보유 기준으로는 하이브리드가 약 <strong>${fmtMoney(-netSaving)}</strong> 앞섭니다.`;
+        }
+      }
+    }
+
+    evPresetBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const mode = btn.dataset.evPreset || 'commute';
+        evPresetBtns.forEach((b) => b.classList.toggle('active', b === btn));
+        if (mode === 'commute') {
+          if (evDist) evDist.value = isEn ? '12000' : '15000';
+          if (evKwh) evKwh.value = isEn ? '0.18' : '280';
+        } else if (mode === 'high') {
+          if (evDist) evDist.value = isEn ? '22000' : '28000';
+          if (evKwh) evKwh.value = isEn ? '0.20' : '280';
+        } else if (mode === 'home') {
+          if (evDist) evDist.value = isEn ? '12000' : '15000';
+          if (evKwh) evKwh.value = isEn ? '0.15' : '200';
+        } else if (mode === 'fast') {
+          if (evDist) evDist.value = isEn ? '12000' : '15000';
+          if (evKwh) evKwh.value = isEn ? '0.45' : '400';
+        }
+        runEvTco();
+      });
+    });
+
+    [evPrice, icePrice, evDist, evKwh, evGas, evYears].forEach((el) =>
+      el?.addEventListener('input', runEvTco)
+    );
+    runEvTco();
   })();
 </script>

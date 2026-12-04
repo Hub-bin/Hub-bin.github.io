@@ -5,6 +5,7 @@ export type ToolId =
   | 'leverage-etf'
   | 'compound-snowball'
   | 'loan-stress'
+  | 'ev-tco'
   | 'micromort'
   | 'calerie-diet';
 
@@ -111,6 +112,31 @@ export const TOOLS_REGISTRY: ToolDefinition[] = [
       '변동금리', '대출', '자영업자대출', '주택담보대출', '주담대', '보금자리론', '이자부담',
       '원리금균등', '원금균등', '상환방식', '금리인상', 'variable-rate', 'mortgage', 'loan',
       'repayment', 'debt', 'interestburden',
+    ],
+  },
+  {
+    id: 'ev-tco',
+    category: 'finance',
+    icon: '⚡',
+    badgeKo: '모빌리티·유지비 계산기',
+    badgeEn: 'Mobility & TCO Calculator',
+    titleKo: '전기차 vs 하이브리드 총유지비(TCO) & 손익분기점 계산기',
+    titleEn: 'EV vs. Hybrid Total Cost of Ownership (TCO) & Break-Even Calculator',
+    shortTitleKo: '전기차 vs 하이브리드 유지비 계산기',
+    shortTitleEn: 'EV vs. Hybrid TCO',
+    descriptionKo:
+      '차량 구매가(보조금 반영), 연간 주행거리, 전기 충전 단가와 유가를 입력해 몇 년 타야 전기차가 하이브리드·내연기관보다 유리해지는지 손익분기점을 계산합니다.',
+    descriptionEn:
+      'Compare upfront vehicle prices, electricity vs. gas prices, and annual mileage to see how many years it takes an EV to break even against a hybrid or gas car.',
+    ctaKo: '전기차 vs 하이브리드 손익분기 계산 →',
+    ctaEn: 'Calculate EV Break-Even Year →',
+    companionSlugs: [
+      'hyundai-ulsan-gv90-ev-factory-tco-comparison-2026',
+      'hyundai-motional-ioniq5-uber-driverless-robotaxi-las-vegas-2026',
+    ],
+    matchKeywords: [
+      '전기차', 'gv90', '아이오닉5', '하이브리드', '전기차유지비', '충전요금', '전동화',
+      '현대차', '미래차', 'ev', 'electricvehicle', 'hybrid', 'tco', 'ioniq5', 'charging',
     ],
   },
   {
