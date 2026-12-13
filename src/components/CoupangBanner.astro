@@ -1,5 +1,5 @@
 ---
-import { COUPANG_BANNER_ID, COUPANG_PARTNERS_ID } from '../lib/site';
+import { COUPANG_BANNER_ENABLED, COUPANG_BANNER_ID, COUPANG_PARTNERS_ID } from '../lib/site';
 
 interface Props {
   lang?: 'ko' | 'en';
@@ -7,7 +7,8 @@ interface Props {
 
 const { lang = 'ko' } = Astro.props;
 const bannerIdNum = Number(COUPANG_BANNER_ID);
-const isEnabled = lang === 'ko' && Boolean(COUPANG_PARTNERS_ID && bannerIdNum > 0);
+const isEnabled =
+  COUPANG_BANNER_ENABLED && lang === 'ko' && Boolean(COUPANG_PARTNERS_ID && bannerIdNum > 0);
 ---
 
 {isEnabled && (

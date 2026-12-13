@@ -24,8 +24,9 @@ export const NAVER_SITE_VERIFICATION =
 export const GA_MEASUREMENT_ID = import.meta.env.PUBLIC_GA_ID || 'G-QMDVFSBY3G';
 export const GTM_ID = import.meta.env.PUBLIC_GTM_ID || 'GTM-PJQGJ94F';
 
-// 제휴 마케팅 연동 (가입 후 ID만 입력하면 전체 글에 자동 적용)
+// 제휴 마케팅 연동 (애드센스 재심사 기간 동안 쿠팡 배너 기본 비활성화; 승인 후 PUBLIC_COUPANG_ENABLED=true 로 재활성화)
 export const AMAZON_ASSOCIATES_TAG = import.meta.env.PUBLIC_AMAZON_TAG || '';
+export const COUPANG_BANNER_ENABLED = import.meta.env.PUBLIC_COUPANG_ENABLED === 'true';
 export const COUPANG_PARTNERS_ID = import.meta.env.PUBLIC_COUPANG_ID || 'AF6165212';
 export const COUPANG_BANNER_ID = import.meta.env.PUBLIC_COUPANG_BANNER_ID || '1061334';
 

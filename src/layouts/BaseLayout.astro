@@ -27,6 +27,7 @@ interface Props {
   publishedTime?: string;
   modifiedTime?: string;
   jsonLd?: Record<string, unknown>;
+  noindex?: boolean;
 }
 
 const {
@@ -39,6 +40,7 @@ const {
   publishedTime,
   modifiedTime,
   jsonLd,
+  noindex = false,
 } = Astro.props;
 
 const isEn = lang === 'en';
@@ -70,6 +72,7 @@ const structuredData = jsonLd ?? defaultJsonLd;
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{pageTitle}</title>
     <meta name="description" content={description} />
+    {noindex && <meta name="robots" content="noindex, follow" />}
     <link rel="canonical" href={canonicalUrl} />
 
     {alternateFullUrl && (

@@ -45,6 +45,8 @@ const siteOrigin = Astro.site ?? Astro.url.origin;
 const canonicalUrl = new URL(Astro.url.pathname, siteOrigin).toString();
 const imageUrl = heroImage ? new URL(withBase(heroImage), siteOrigin).toString() : undefined;
 
+const aboutUrl = new URL(withBase(isEn ? '/en/about/' : '/about/'), siteOrigin).toString();
+
 const articleJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'BlogPosting',
@@ -58,10 +60,13 @@ const articleJsonLd = {
   author: {
     '@type': 'Organization',
     name: activeSiteTitle,
+    url: aboutUrl,
   },
   publisher: {
     '@type': 'Organization',
     name: activeSiteTitle,
+    url: new URL(withBase(isEn ? '/en/' : '/'), siteOrigin).toString(),
+    publishingPrinciples: aboutUrl,
   },
   articleSection: category,
   keywords: tags.join(', '),

@@ -21,7 +21,8 @@
   - **Google Search Console**: `PUBLIC_GOOGLE_VERIFICATION` GitHub Variable
   - **Naver Search Advisor**: `src/lib/site.ts` 메타 태그 반영 완료
   - **방문자 수 카운터**: `Footer.astro`에 `hits.sh` (`Today / Total`) 통합 배지 적용
-  - **수익화**: 쿠팡 파트너스(`AF6165212`) 공식 다이나믹 배너(`id: 1061334`, `CoupangBanner.astro` + 공정위 문구). *(참고: Amazon Associates는 사용자 요청으로 가입하지 않음 — 권유 금지)*
+  - **수익화**: 쿠팡 파트너스(`AF6165212`) 공식 다이나믹 배너(`id: 1061334`, `CoupangBanner.astro` + 공정위 문구)는 **애드센스 재심사 통과 전까지 기본 비활성화**(`COUPANG_BANNER_ENABLED`, `PUBLIC_COUPANG_ENABLED=true`로 재활성화 가능). *(참고: Amazon Associates는 사용자 요청으로 가입하지 않음 — 권유 금지)*
+  - **SEO 색인 품질**: 태그 페이지(`/tags/*`)는 `noindex, follow` 적용 및 `sitemap-index.xml`에서 제외해 1포스트 초박형 페이지 색인을 방지합니다.
   - **X(Twitter) 자동 발행 (`@dudqls103`)**: `https://hub-bin.github.io/rss-x.xml` → IFTTT Free (1시간 주기, `Video URL`/`Photo URL` 비움) → Buffer Free (`Add a post to the queue`) → X
 
 ---

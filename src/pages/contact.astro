@@ -12,8 +12,14 @@ import { CONTACT_EMAIL, SITE_TITLE } from '../lib/site';
         위한 게시 중단 요청이나 협업 문의가 있으시면 아래 이메일로 연락해 주세요.
       </p>
       <ul>
-        <li><strong>이메일</strong>: {CONTACT_EMAIL}</li>
+        <li>
+          <strong>이메일</strong>:{' '}
+          <a href={`mailto:${CONTACT_EMAIL}`} style="text-decoration: underline;">
+            {CONTACT_EMAIL}
+          </a>
+        </li>
         <li><strong>안내 사항</strong>: 해당 게시물의 URL과 요청 내용을 함께 기재해 주시면 확인 후 신속히 조치하겠습니다.</li>
+        <li><strong>처리 기준</strong>: 사실관계 오류 제보 및 저작권·권리 보호 요청은 확인 즉시 수정 또는 비공개 처리하며, 결과는 회신 이메일로 안내해 드립니다.</li>
       </ul>
     </article>
   </div>

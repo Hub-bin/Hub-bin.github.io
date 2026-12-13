@@ -1,7 +1,7 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 
-const site = process.env.SITE_URL || 'https://example.github.io';
+const site = process.env.SITE_URL || 'https://hub-bin.github.io';
 const rawBase = process.env.BASE_PATH || '/';
 const base = rawBase.startsWith('/') ? rawBase : `/${rawBase}`;
 
@@ -30,6 +30,7 @@ export default defineConfig({
   trailingSlash: 'always',
   integrations: [
     sitemap({
+      filter: (page) => !page.includes('/tags/'),
       i18n: {
         defaultLocale: 'ko',
         locales: {

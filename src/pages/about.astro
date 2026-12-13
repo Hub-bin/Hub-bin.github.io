@@ -1,32 +1,75 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { SITE_TITLE } from '../lib/site';
+import { CONTACT_EMAIL, SITE_TITLE } from '../lib/site';
+import { withBase } from '../lib/url';
 ---
 
-<BaseLayout title="블로그 소개" alternatePath="/en/about/" description={`${SITE_TITLE}의 운영 목적과 편집 원칙을 소개합니다.`}>
+<BaseLayout
+  title="블로그 소개 및 편집 원칙"
+  alternatePath="/en/about/"
+  description={`${SITE_TITLE}의 운영 목적, 교차 팩트체크 기준, 자체 개발 인터랙티브 계산기 도구와 편집·정정 원칙을 안내합니다.`}
+>
   <div class="article-container">
     <article class="page-card prose">
       <h1>{SITE_TITLE} 소개</h1>
       <p>
-        <strong>{SITE_TITLE}</strong>은 전 세계에서 화제가 되는 흥미로운 이야기, 문화적 차이,
-        역사적 에피소드, 과학·기술 트렌드, 생활 상식을 배경지식과 함께 읽기 쉽게 정리하는
-        정보 큐레이션 매거진입니다.
+        <strong>{SITE_TITLE}(Earth Archive)</strong>은 글로벌 경제·산업 동향, 과학·의학 연구,
+        기술 변화와 일상 속 지식을 1차 자료와 배경 맥락으로 풀어내는 독립 한국어·영어 매거진입니다.
+        단편적인 속보를 빠르게 소비하는 대신, 독자가 실제 의사결정과 교양에 활용할 수 있는 구조적
+        해설과 직접 계산해 볼 수 있는 인터랙티브 도구를 함께 제공하는 것을 목표로 운영합니다.
       </p>
-      <h2>편집 원칙</h2>
+
+      <h2>1. 콘텐츠 제작 및 교차 팩트체크 기준</h2>
       <ul>
         <li>
-          <strong>배경과 맥락 중심</strong>: 단편적인 화제를 넘어, 왜 이런 일이 벌어졌는지
-          역사적·문화적·과학적 맥락을 덧붙여 깊이 있는 읽을거리를 제공합니다.
+          <strong>1차 출처 교차 검증</strong>: 학술지(<em>Nature</em>, <em>NEJM</em>,{' '}
+          <em>Science Advances</em> 등), 중앙은행·금융당국·공식 기업 공시, 공신력 있는 글로벌
+          언론 자료를 교차 확인한 뒤 원고를 집필합니다. 확인되지 않은 루머나 자극적 추측은 다루지
+          않습니다.
         </li>
         <li>
-          <strong>저작권 및 권리 존중</strong>: 외부 원문이나 타인의 저작물을 무단 복제하지 않고,
-          공개된 사실과 주제를 토대로 자체적인 문장과 구성으로 새롭게 집필합니다.
+          <strong>배경과 실용적 맥락 중심</strong>: 단순히 사건을 요약하는 데 그치지 않고, 역사적
+          배경·수치 비교 표·산업적 시사점·실생활 적용 포인트를 더해 독자적인 읽을거리로 완성합니다.
         </li>
         <li>
-          <strong>건전한 콘텐츠 기준</strong>: 혐오 표현, 비방, 자극적인 선정성 콘텐츠를 배제하고
-          누구나 편하게 읽을 수 있는 주제만 다룹니다.
+          <strong>금융·건강 콘텐츠 책임 원칙</strong>: 금융·거시경제 분석은 특정 종목 매수·매도를
+          권유하지 않으며 객관적 구조 설명을 원칙으로 합니다. 건강·의학 해설 역시 일반 교양 정보이며
+          전문 의료진의 진단을 대체하지 않음을 명확히 고지합니다.
+        </li>
+        <li>
+          <strong>저작권 및 이미지 출처 투명성</strong>: 모든 본문은 자체 문장으로 새롭게 작성하며,
+          본문에 사용하는 사진은 Public Domain 및 Creative Commons(CC0 / CC BY / CC BY-SA) 등
+          재사용이 허용된 검증 자료만 엄선해 원작자와 라이선스를 명시합니다.
         </li>
       </ul>
+
+      <h2>2. 독자를 위한 자체 인터랙티브 도구 (도구함)</h2>
+      <p>
+        읽기에서 끝나는 블로그를 넘어, 독자가 본인의 조건을 직접 입력해 수치로 확인할 수 있도록{' '}
+        <a href={withBase('/tools/')} style="text-decoration: underline;">
+          무료 인터랙티브 계산기·시뮬레이터 6종(/tools/)
+        </a>
+        을 자체 개발해 운영하고 있습니다.
+      </p>
+      <ul>
+        <li>레버리지 ETF '음의 복리(변동성 끌림)' 시뮬레이터</li>
+        <li>워런 버핏식 '스노우볼' 복리·실질수익률 계산기</li>
+        <li>대출 금리 스트레스 테스트 &amp; 상환 방식 비교 계산기</li>
+        <li>전기차 vs 하이브리드 총유지비(TCO) &amp; 손익분기점 계산기</li>
+        <li>일상 위험도 '마이크로모트(Micromort)' 계산기</li>
+        <li>예일대 CALERIE 기반 '완만한 소식(12%)' 칼로리 계산기</li>
+      </ul>
+
+      <h2>3. 정정·투명성 및 운영자 문의</h2>
+      <p>
+        게시된 글에 사실관계 오류나 최신 업데이트가 필요한 내용, 또는 저작권·권리 관련 문의가
+        있으시면 언제든{' '}
+        <a href={withBase('/contact/')} style="text-decoration: underline;">
+          문의 페이지
+        </a>
+        {' '}또는 이메일(<strong>{CONTACT_EMAIL}</strong>)로 알려주세요. 확인 후 신속히 검토·정정하고
+        변경 내역을 반영합니다.
+      </p>
     </article>
   </div>
 </BaseLayout>

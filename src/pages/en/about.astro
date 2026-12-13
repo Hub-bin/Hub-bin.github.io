@@ -1,39 +1,83 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { EN_SITE_TITLE } from '../../lib/site';
+import { CONTACT_EMAIL, EN_SITE_TITLE } from '../../lib/site';
+import { withBase } from '../../lib/url';
 ---
 
 <BaseLayout
   lang="en"
   alternatePath="/about/"
-  title="About"
-  description={`Learn about ${EN_SITE_TITLE}'s editorial mission, fact-checking standards, and content principles.`}
+  title="About & Editorial Standards"
+  description={`Learn about ${EN_SITE_TITLE}'s editorial mission, multi-source fact-checking workflow, original interactive calculators, and corrections policy.`}
 >
   <div class="article-container">
     <article class="page-card prose">
       <h1>About {EN_SITE_TITLE}</h1>
       <p>
-        <strong>{EN_SITE_TITLE}</strong> is an independent online curation magazine exploring
-        fascinating developments in global science, technology, food and cultural history,
-        platform economics, and everyday knowledge—written with clear context and verified facts.
+        <strong>{EN_SITE_TITLE}</strong> (Korean edition: <em>지구의 서재</em>) is an independent
+        bilingual online publication exploring global economics, technology, peer-reviewed science,
+        cultural history, and everyday knowledge. Rather than chasing clickbait headlines, we pair
+        structured, context-rich explainers with original interactive calculators that help readers
+        test real-world numbers for themselves.
       </p>
-      <h2>Editorial Principles</h2>
+
+      <h2>1. Editorial &amp; Fact-Checking Standards</h2>
       <ul>
         <li>
-          <strong>Context Over Clickbait</strong>: Rather than repeating brief headlines, we dig
-          into the historical, scientific, and economic background behind why a story matters.
+          <strong>Primary-Source Verification</strong>: Stories are cross-checked against
+          peer-reviewed journals (such as <em>Nature Neuroscience</em>, <em>Science Advances</em>,
+          and <em>NEJM</em>), official corporate filings, central-bank releases, and reputable
+          international journalism before publication.
         </li>
         <li>
-          <strong>Original Writing &amp; Copyright Respect</strong>: Every article is researched,
-          fact-checked against reputable sources, and written originally. Photographs used in our
-          features come strictly from Public Domain or Creative Commons licensed collections with
-          clear attribution.
+          <strong>Depth Over Summary</strong>: Every feature is written originally to explain{' '}
+          <em>why</em> a development matters—incorporating comparison tables, historical context,
+          methodological caveats, and practical takeaways.
         </li>
         <li>
-          <strong>Safe, Reader-First Standards</strong>: We exclude sensationalism, harassment, and
-          unverified rumors in favor of thoughtful, accessible reporting for a global audience.
+          <strong>Responsible Finance &amp; Health Reporting</strong>: Market and macroeconomic
+          analyses are strictly educational and never recommend buying or selling individual
+          securities. Health and science explainers clarify study limitations and never substitute
+          for professional medical advice.
+        </li>
+        <li>
+          <strong>Copyright &amp; Visual Attribution</strong>: All editorial text is original, and
+          accompanying photography is sourced exclusively from verified Public Domain or Creative
+          Commons (CC0, CC BY, CC BY-SA) collections with explicit author and license credits.
         </li>
       </ul>
+
+      <h2>2. Original Interactive Calculators &amp; Simulators</h2>
+      <p>
+        Alongside our editorial features, we build and maintain{' '}
+        <a href={withBase('/en/tools/')} style="text-decoration: underline;">
+          six free bilingual interactive tools (/en/tools/)
+        </a>{' '}
+        so readers can model financial, mobility, risk, and nutrition scenarios directly in the
+        browser:
+      </p>
+      <ul>
+        <li>Leveraged ETF Volatility Drag Simulator</li>
+        <li>Warren Buffett 'Snowball' Compound &amp; Real-Return Calculator</li>
+        <li>Loan Rate-Hike Stress Test &amp; Repayment Comparison Calculator</li>
+        <li>EV vs. Hybrid Total Cost of Ownership (TCO) &amp; Break-Even Calculator</li>
+        <li>Everyday Risk (Micromort) Calculator</li>
+        <li>CALERIE 12% Moderate Calorie Restriction Calculator</li>
+      </ul>
+
+      <h2>3. Corrections &amp; Contact</h2>
+      <p>
+        Transparency matters. If you spot a factual error, outdated figure, or copyright concern,
+        please reach out via our{' '}
+        <a href={withBase('/en/contact/')} style="text-decoration: underline;">
+          contact page
+        </a>{' '}
+        or email{' '}
+        <a href={`mailto:${CONTACT_EMAIL}`} style="text-decoration: underline;">
+          {CONTACT_EMAIL}
+        </a>
+        . Verified corrections are applied promptly.
+      </p>
     </article>
   </div>
 </BaseLayout>
