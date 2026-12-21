@@ -3,22 +3,26 @@ import type { BlogPost, PostLang } from '../lib/posts';
 import { getPostPath } from '../lib/posts';
 import {
   getCompanionPostsForTool,
+  getToolPath,
   TOOL_CATEGORY_LABELS,
   TOOLS_REGISTRY,
   type ToolCategory,
+  type ToolId,
 } from '../lib/toolsRegistry';
 import { withBase } from '../lib/url';
 
 interface Props {
   posts: BlogPost[];
   lang?: PostLang;
+  initialTool?: ToolId;
+  standalone?: boolean;
 }
 
-const { posts, lang = 'ko' } = Astro.props;
+const { posts, lang = 'ko', initialTool = 'leverage-etf', standalone = false } = Astro.props;
 const isEn = lang === 'en';
 
 const toolById = Object.fromEntries(TOOLS_REGISTRY.map((t) => [t.id, t]));
-const defaultTool = TOOLS_REGISTRY[0];
+const defaultTool = toolById[initialTool] ?? TOOLS_REGISTRY[0];
 const activeCategories = Array.from(
   new Set(TOOLS_REGISTRY.map((t) => t.category))
 ) as ToolCategory[];
@@ -126,7 +130,7 @@ const companionsByTool = new Map(
       </div>
 
       <div class="tool-picker-list" id="tool-picker-list" role="listbox" aria-label={isEn ? 'Interactive tools list' : '서재 도구 목록'}>
-        {TOOLS_REGISTRY.map((tool, idx) => {
+        {TOOLS_REGISTRY.map((tool) => {
           const catLabel = isEn
             ? TOOL_CATEGORY_LABELS[tool.category].en
             : TOOL_CATEGORY_LABELS[tool.category].ko;
@@ -144,18 +148,20 @@ const companionsByTool = new Map(
           ]
             .join(' ')
             .toLowerCase();
+          const isSelected = tool.id === defaultTool.id;
           return (
             <button
               type="button"
               role="option"
-              class={`tool-picker-option${idx === 0 ? ' active' : ''}`}
+              class={`tool-picker-option${isSelected ? ' active' : ''}`}
               data-tool-tab={tool.id}
+              data-tool-url={withBase(getToolPath(tool.id, lang))}
               data-tool-cat={tool.category}
               data-tool-icon={tool.icon}
               data-tool-cat-label={catLabel}
               data-tool-title={isEn ? tool.titleEn : tool.titleKo}
               data-tool-search={searchBlob}
-              aria-selected={idx === 0 ? 'true' : 'false'}
+              aria-selected={isSelected ? 'true' : 'false'}
             >
               <span class="tool-option-icon" aria-hidden="true">{tool.icon}</span>
               <span class="tool-option-body">
@@ -182,7 +188,7 @@ const companionsByTool = new Map(
   </div>
 
   {/* ================= TOOL 1: 레버리지 ETF 음의 복리 시뮬레이터 ================= */}
-  <article id="leverage-etf" class="tool-panel" data-tool-panel="leverage-etf">
+  <article id="leverage-etf" class="tool-panel" data-tool-panel="leverage-etf" hidden={defaultTool.id !== 'leverage-etf'}>
     <div class="tool-panel-head">
       <span class="tool-badge">{isEn ? TOOLS_REGISTRY[0].badgeEn : TOOLS_REGISTRY[0].badgeKo}</span>
       <h2>{isEn ? TOOLS_REGISTRY[0].titleEn : TOOLS_REGISTRY[0].titleKo}</h2>
@@ -276,7 +282,7 @@ const companionsByTool = new Map(
   </article>
 
   {/* ================= TOOL 2: 워런 버핏식 스노우볼 복리 계산기 ================= */}
-  <article id="compound-snowball" class="tool-panel" data-tool-panel="compound-snowball" hidden>
+  <article id="compound-snowball" class="tool-panel" data-tool-panel="compound-snowball" hidden={defaultTool.id !== 'compound-snowball'}>
     <div class="tool-panel-head">
       <span class="tool-badge">{isEn ? TOOLS_REGISTRY[1].badgeEn : TOOLS_REGISTRY[1].badgeKo}</span>
       <h2>{isEn ? TOOLS_REGISTRY[1].titleEn : TOOLS_REGISTRY[1].titleKo}</h2>
@@ -363,7 +369,7 @@ const companionsByTool = new Map(
   </article>
 
   {/* ================= TOOL 3 (NEW #5): 대출 금리 스트레스 테스트 & 상환 방식 비교 ================= */}
-  <article id="loan-stress" class="tool-panel" data-tool-panel="loan-stress" hidden>
+  <article id="loan-stress" class="tool-panel" data-tool-panel="loan-stress" hidden={defaultTool.id !== 'loan-stress'}>
     <div class="tool-panel-head">
       <span class="tool-badge">{isEn ? toolById['loan-stress'].badgeEn : toolById['loan-stress'].badgeKo}</span>
       <h2>{isEn ? toolById['loan-stress'].titleEn : toolById['loan-stress'].titleKo}</h2>
@@ -472,7 +478,7 @@ const companionsByTool = new Map(
   </article>
 
   {/* ================= TOOL 4: 마이크로모트 일상 위험도 계산기 ================= */}
-  <article id="micromort" class="tool-panel" data-tool-panel="micromort" hidden>
+  <article id="micromort" class="tool-panel" data-tool-panel="micromort" hidden={defaultTool.id !== 'micromort'}>
     <div class="tool-panel-head">
       <span class="tool-badge">{isEn ? toolById['micromort'].badgeEn : toolById['micromort'].badgeKo}</span>
       <h2>{isEn ? toolById['micromort'].titleEn : toolById['micromort'].titleKo}</h2>
@@ -544,7 +550,7 @@ const companionsByTool = new Map(
   </article>
 
   {/* ================= TOOL 5: 예일대 CALERIE 12% 완만한 소식 계산기 ================= */}
-  <article id="calerie-diet" class="tool-panel" data-tool-panel="calerie-diet" hidden>
+  <article id="calerie-diet" class="tool-panel" data-tool-panel="calerie-diet" hidden={defaultTool.id !== 'calerie-diet'}>
     <div class="tool-panel-head">
       <span class="tool-badge">{isEn ? toolById['calerie-diet'].badgeEn : toolById['calerie-diet'].badgeKo}</span>
       <h2>{isEn ? toolById['calerie-diet'].titleEn : toolById['calerie-diet'].titleKo}</h2>
@@ -627,7 +633,7 @@ const companionsByTool = new Map(
   </article>
 
   {/* ================= TOOL 6: 전기차 vs 하이브리드 총유지비(TCO) & 손익분기점 계산기 ================= */}
-  <article id="ev-tco" class="tool-panel" data-tool-panel="ev-tco" hidden>
+  <article id="ev-tco" class="tool-panel" data-tool-panel="ev-tco" hidden={defaultTool.id !== 'ev-tco'}>
     <div class="tool-panel-head">
       <span class="tool-badge">{isEn ? toolById['ev-tco'].badgeEn : toolById['ev-tco'].badgeKo}</span>
       <h2>{isEn ? toolById['ev-tco'].titleEn : toolById['ev-tco'].titleKo}</h2>
@@ -769,7 +775,7 @@ const companionsByTool = new Map(
   </article>
 </section>
 
-<script is:inline define:vars={{ isEn, totalTools: TOOLS_REGISTRY.length }}>
+<script is:inline define:vars={{ isEn, totalTools: TOOLS_REGISTRY.length, initialToolId: defaultTool.id, standalone }}>
   (() => {
     const picker = document.getElementById('tool-picker');
     const trigger = document.getElementById('tool-picker-trigger');
@@ -845,7 +851,13 @@ const companionsByTool = new Map(
 
     tabBtns.forEach((btn) => {
       btn.addEventListener('click', () => {
-        activateTool(btn.dataset.toolTab || 'leverage-etf', true, true);
+        const targetId = btn.dataset.toolTab || 'leverage-etf';
+        const targetUrl = btn.dataset.toolUrl;
+        if (standalone && targetUrl && targetId !== initialToolId) {
+          window.location.href = targetUrl;
+          return;
+        }
+        activateTool(targetId, !standalone, true);
       });
     });
 
@@ -873,10 +885,14 @@ const companionsByTool = new Map(
     });
 
     const initialHash = (window.location.hash || '').replace(/^#/, '');
-    if (initialHash) activateTool(initialHash, false, false);
+    if (initialHash && !standalone) {
+      activateTool(initialHash, false, false);
+    } else {
+      activateTool(initialToolId, false, false);
+    }
     window.addEventListener('hashchange', () => {
       const h = (window.location.hash || '').replace(/^#/, '');
-      if (h) activateTool(h, false, true);
+      if (h && !standalone) activateTool(h, false, true);
     });
 
     const fmtMoney = (val) => {

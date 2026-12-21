@@ -90,7 +90,7 @@ const articleJsonLd = {
       <header class="article-header">
         <div style="display:flex; align-items:center; justify-content:space-between; gap:0.75rem; flex-wrap:wrap;">
           <a
-            href={isEn ? withBase('/en/archive/') : withBase(`/category/${toUrlSlug(category)}/`)}
+            href={withBase(isEn ? `/en/category/${toUrlSlug(category)}/` : `/category/${toUrlSlug(category)}/`)}
             class="category-badge"
           >
             {category}

@@ -3,7 +3,8 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import ToolsHub from '../components/ToolsHub.astro';
 import { getPublishedPosts } from '../lib/posts';
 import { SITE_TITLE } from '../lib/site';
-import { TOOLS_REGISTRY } from '../lib/toolsRegistry';
+import { TOOLS_REGISTRY, getToolPath } from '../lib/toolsRegistry';
+import { withBase } from '../lib/url';
 
 const posts = await getPublishedPosts('ko');
 const toolNames = TOOLS_REGISTRY.map((t) => t.shortTitleKo).join(', ');
@@ -23,6 +24,14 @@ const toolNames = TOOLS_REGISTRY.map((t) => t.shortTitleKo).join(', ');
         개인 정보는 서버로 전송되지 않습니다.
       </p>
     </section>
+
+    <nav aria-label="개별 도구 바로가기" style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.25rem;">
+      {TOOLS_REGISTRY.map((tool) => (
+        <a href={withBase(getToolPath(tool.id, 'ko'))} class="pill">
+          {tool.icon} {tool.shortTitleKo}
+        </a>
+      ))}
+    </nav>
 
     <ToolsHub posts={posts} lang="ko" />
   </div>

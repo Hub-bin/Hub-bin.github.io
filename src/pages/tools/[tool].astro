@@ -1,0 +1,92 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ToolsHub from '../../components/ToolsHub.astro';
+import { getPublishedPosts } from '../../lib/posts';
+import { SITE_TITLE } from '../../lib/site';
+import { TOOLS_REGISTRY, getToolPath, type ToolDefinition } from '../../lib/toolsRegistry';
+import { withBase } from '../../lib/url';
+
+export async function getStaticPaths() {
+  return TOOLS_REGISTRY.map((tool) => ({
+    params: { tool: tool.id },
+    props: { tool },
+  }));
+}
+
+interface Props {
+  tool: ToolDefinition;
+}
+
+const { tool } = Astro.props;
+const posts = await getPublishedPosts('ko');
+const siteOrigin = Astro.site ?? Astro.url.origin;
+const pageUrl = new URL(withBase(getToolPath(tool.id, 'ko')), siteOrigin).toString();
+const otherTools = TOOLS_REGISTRY.filter((t) => t.id !== tool.id);
+
+const toolJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  name: tool.titleKo,
+  description: tool.descriptionKo,
+  url: pageUrl,
+  applicationCategory: tool.appCategory,
+  operatingSystem: 'Any',
+  inLanguage: 'ko-KR',
+  isAccessibleForFree: true,
+  offers: {
+    '@type': 'Offer',
+    price: '0',
+    priceCurrency: 'KRW',
+  },
+  publisher: {
+    '@type': 'Organization',
+    name: SITE_TITLE,
+    url: new URL(withBase('/'), siteOrigin).toString(),
+  },
+};
+---
+
+<BaseLayout
+  title={tool.seoTitleKo}
+  description={tool.descriptionKo}
+  alternatePath={getToolPath(tool.id, 'en')}
+  jsonLd={toolJsonLd}
+>
+  <div class="container">
+    <div style="margin-bottom: 1.1rem; display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center;">
+      <a href={withBase('/tools/')} class="pill">← 전체 도구함 보기</a>
+      <a href={withBase(getToolPath(tool.id, 'en'))} class="pill">English Version →</a>
+    </div>
+
+    <section class="masthead" style="margin-bottom: 1.5rem;">
+      <span class="masthead-eyebrow">{tool.icon} {tool.badgeKo}</span>
+      <h1>{tool.titleKo}</h1>
+      <p>{tool.descriptionKo}</p>
+    </section>
+
+    <ToolsHub posts={posts} lang="ko" initialTool={tool.id} standalone={true} />
+
+    <section class="article-surface" style="margin-top: 2rem; padding: 1.5rem 1.75rem;">
+      <h2 style="margin-top: 0; font-size: 1.2rem;">계산 원리 및 활용 가이드</h2>
+      <ul style="margin: 0.75rem 0 0; padding-left: 1.2rem; display: grid; gap: 0.6rem; line-height: 1.7;">
+        {tool.guidePointsKo.map((point) => (
+          <li>{point}</li>
+        ))}
+      </ul>
+      <p style="margin: 1rem 0 0; font-size: 0.88rem; color: var(--text-muted);">
+        모든 입력값은 브라우저 내부에서만 즉시 계산되며 서버로 저장·전송되지 않습니다. 본 도구는 정보 제공 및 시뮬레이션 목적이며 개별 투자·금융·의학적 자문을 대체하지 않습니다.
+      </p>
+    </section>
+
+    <nav aria-label="다른 인터랙티브 도구" style="margin-top: 1.75rem;">
+      <h2 style="font-size: 1.05rem; margin: 0 0 0.75rem;">다른 계산기·시뮬레이터 바로가기</h2>
+      <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
+        {otherTools.map((other) => (
+          <a href={withBase(getToolPath(other.id, 'ko'))} class="pill">
+            {other.icon} {other.shortTitleKo}
+          </a>
+        ))}
+      </div>
+    </nav>
+  </div>
+</BaseLayout>

@@ -112,3 +112,22 @@ jobs:
             git commit -m "chore: update X auto-posted state [skip ci]"
             git push
           fi
+
+  notify_indexnow:
+    needs: deploy
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install requests
+        run: python3 -m pip install --quiet requests
+
+      - name: Submit sitemap URLs to IndexNow (Bing / DuckDuckGo / AI Search)
+        run: python3 pipeline/indexnow_ping.py --site "https://hub-bin.github.io"

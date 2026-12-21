@@ -105,7 +105,7 @@ const randomPool = posts.map((p) => ({
         <span class="featured-label">FEATURED STORY</span>
         <div class="card-meta" style="margin-bottom: 0.25rem;">
           <a
-            href={isEn ? withBase('/en/archive/') : withBase(`/category/${toUrlSlug(leadPost.data.category)}/`)}
+            href={withBase(isEn ? `/en/category/${toUrlSlug(leadPost.data.category)}/` : `/category/${toUrlSlug(leadPost.data.category)}/`)}
             class="category-badge"
           >
             {leadPost.data.category}

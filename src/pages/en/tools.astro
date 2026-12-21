@@ -3,7 +3,8 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import ToolsHub from '../../components/ToolsHub.astro';
 import { getPublishedPosts } from '../../lib/posts';
 import { EN_SITE_TITLE } from '../../lib/site';
-import { TOOLS_REGISTRY } from '../../lib/toolsRegistry';
+import { TOOLS_REGISTRY, getToolPath } from '../../lib/toolsRegistry';
+import { withBase } from '../../lib/url';
 
 const posts = await getPublishedPosts('en');
 const toolNames = TOOLS_REGISTRY.map((t) => t.shortTitleEn).join(', ');
@@ -24,6 +25,14 @@ const toolNames = TOOLS_REGISTRY.map((t) => t.shortTitleEn).join(', ');
         100% client-side, instant, and private.
       </p>
     </section>
+
+    <nav aria-label="Direct calculator links" style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.25rem;">
+      {TOOLS_REGISTRY.map((tool) => (
+        <a href={withBase(getToolPath(tool.id, 'en'))} class="pill">
+          {tool.icon} {tool.shortTitleEn}
+        </a>
+      ))}
+    </nav>
 
     <ToolsHub posts={posts} lang="en" />
   </div>

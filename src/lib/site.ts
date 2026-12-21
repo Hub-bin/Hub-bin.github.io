@@ -53,3 +53,16 @@ export const CATEGORY_DESCRIPTIONS: Record<string, string> = {
   '사람·사연': '전 세계 사람들의 유쾌하거나 따뜻한 경험담과 에피소드',
   '지식·상식': '알아두면 대화가 즐거워지는 실용적인 잡학과 배경지식',
 };
+
+export const EN_CATEGORY_DESCRIPTIONS: Record<string, string> = {
+  'Science & Tech':
+    'Peer-reviewed breakthroughs in AI infrastructure, semiconductors, batteries, biotechnology, and space science.',
+  'Trends & Economy':
+    'Macroeconomics, central-bank policy, global markets, and data-backed personal finance explainers.',
+  'World & Culture':
+    'Cross-border tech regulation, global society shifts, history, and cultural trends.',
+  'Human Stories':
+    'Compelling profiles and real-world human journeys from around the globe.',
+  Knowledge:
+    'Evidence-based explainers on health, nutrition, everyday science, and decision-making.',
+};

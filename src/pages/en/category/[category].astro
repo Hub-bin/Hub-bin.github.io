@@ -1,0 +1,58 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import PostCard from '../../../components/PostCard.astro';
+import { getPublishedPosts, type BlogPost } from '../../../lib/posts';
+import { EN_CATEGORY_DESCRIPTIONS } from '../../../lib/site';
+import { toUrlSlug, withBase } from '../../../lib/url';
+
+export async function getStaticPaths() {
+  const posts = await getPublishedPosts('en');
+  const bySlug = new Map<string, { name: string; posts: BlogPost[] }>();
+
+  for (const post of posts) {
+    const slug = toUrlSlug(post.data.category);
+    const existing = bySlug.get(slug);
+    if (existing) {
+      existing.posts.push(post);
+    } else {
+      bySlug.set(slug, { name: post.data.category, posts: [post] });
+    }
+  }
+
+  return Array.from(bySlug.entries()).map(([slug, data]) => ({
+    params: { category: slug },
+    props: { categoryName: data.name, posts: data.posts },
+  }));
+}
+
+interface Props {
+  categoryName: string;
+  posts: BlogPost[];
+}
+
+const { categoryName, posts } = Astro.props;
+const categoryDesc = EN_CATEGORY_DESCRIPTIONS[categoryName];
+---
+
+<BaseLayout
+  lang="en"
+  title={`${categoryName} Articles`}
+  description={categoryDesc ? `${categoryName}: ${categoryDesc} (${posts.length} articles)` : `Explore ${posts.length} curated ${categoryName} deep dives on Earth Archive.`}
+>
+  <div class="container">
+    <div style="margin-bottom: 1.5rem;">
+      <a href={withBase('/en/')} class="pill">← All English Articles</a>
+    </div>
+    <h1 style="margin: 0 0 0.5rem;">{categoryName} ({posts.length})</h1>
+    {categoryDesc && (
+      <p style="margin: 0 0 1.4rem; color: var(--text-muted); font-size: 0.98rem;">
+        {categoryDesc}
+      </p>
+    )}
+    <section class="post-grid">
+      {posts.map((post) => (
+        <PostCard post={post} />
+      ))}
+    </section>
+  </div>
+</BaseLayout>

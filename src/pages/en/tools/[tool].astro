@@ -1,0 +1,93 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import ToolsHub from '../../../components/ToolsHub.astro';
+import { getPublishedPosts } from '../../../lib/posts';
+import { EN_SITE_TITLE } from '../../../lib/site';
+import { TOOLS_REGISTRY, getToolPath, type ToolDefinition } from '../../../lib/toolsRegistry';
+import { withBase } from '../../../lib/url';
+
+export async function getStaticPaths() {
+  return TOOLS_REGISTRY.map((tool) => ({
+    params: { tool: tool.id },
+    props: { tool },
+  }));
+}
+
+interface Props {
+  tool: ToolDefinition;
+}
+
+const { tool } = Astro.props;
+const posts = await getPublishedPosts('en');
+const siteOrigin = Astro.site ?? Astro.url.origin;
+const pageUrl = new URL(withBase(getToolPath(tool.id, 'en')), siteOrigin).toString();
+const otherTools = TOOLS_REGISTRY.filter((t) => t.id !== tool.id);
+
+const toolJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  name: tool.titleEn,
+  description: tool.descriptionEn,
+  url: pageUrl,
+  applicationCategory: tool.appCategory,
+  operatingSystem: 'Any',
+  inLanguage: 'en-US',
+  isAccessibleForFree: true,
+  offers: {
+    '@type': 'Offer',
+    price: '0',
+    priceCurrency: 'USD',
+  },
+  publisher: {
+    '@type': 'Organization',
+    name: EN_SITE_TITLE,
+    url: new URL(withBase('/en/'), siteOrigin).toString(),
+  },
+};
+---
+
+<BaseLayout
+  lang="en"
+  title={tool.seoTitleEn}
+  description={tool.descriptionEn}
+  alternatePath={getToolPath(tool.id, 'ko')}
+  jsonLd={toolJsonLd}
+>
+  <div class="container">
+    <div style="margin-bottom: 1.1rem; display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center;">
+      <a href={withBase('/en/tools/')} class="pill">← All Interactive Tools</a>
+      <a href={withBase(getToolPath(tool.id, 'ko'))} class="pill">한국어 버전 →</a>
+    </div>
+
+    <section class="masthead" style="margin-bottom: 1.5rem;">
+      <span class="masthead-eyebrow">{tool.icon} {tool.badgeEn}</span>
+      <h1>{tool.titleEn}</h1>
+      <p>{tool.descriptionEn}</p>
+    </section>
+
+    <ToolsHub posts={posts} lang="en" initialTool={tool.id} standalone={true} />
+
+    <section class="article-surface" style="margin-top: 2rem; padding: 1.5rem 1.75rem;">
+      <h2 style="margin-top: 0; font-size: 1.2rem;">Methodology & How to Use This Calculator</h2>
+      <ul style="margin: 0.75rem 0 0; padding-left: 1.2rem; display: grid; gap: 0.6rem; line-height: 1.7;">
+        {tool.guidePointsEn.map((point) => (
+          <li>{point}</li>
+        ))}
+      </ul>
+      <p style="margin: 1rem 0 0; font-size: 0.88rem; color: var(--text-muted);">
+        All calculations run 100% locally inside your browser—no inputs are sent to any server. Results are for educational simulation only and do not constitute financial, legal, or medical advice.
+      </p>
+    </section>
+
+    <nav aria-label="More Interactive Calculators" style="margin-top: 1.75rem;">
+      <h2 style="font-size: 1.05rem; margin: 0 0 0.75rem;">Explore More Calculators</h2>
+      <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
+        {otherTools.map((other) => (
+          <a href={withBase(getToolPath(other.id, 'en'))} class="pill">
+            {other.icon} {other.shortTitleEn}
+          </a>
+        ))}
+      </div>
+    </nav>
+  </div>
+</BaseLayout>

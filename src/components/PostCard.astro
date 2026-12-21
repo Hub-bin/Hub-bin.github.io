@@ -13,8 +13,9 @@ const { title, description, pubDate, category, tags, heroImage, heroAlt, reading
 const postLang = lang ?? 'ko';
 const href = withBase(getPostPath(post));
 const minutes = estimateReadingMinutes(post.body, readingMinutes, postLang);
-const categoryHref =
-  postLang === 'en' ? withBase('/en/archive/') : withBase(`/category/${toUrlSlug(category)}/`);
+const categoryHref = withBase(
+  postLang === 'en' ? `/en/category/${toUrlSlug(category)}/` : `/category/${toUrlSlug(category)}/`
+);
 ---
 
 <article

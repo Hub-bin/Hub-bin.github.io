@@ -77,8 +77,8 @@ const structuredData = jsonLd ?? defaultJsonLd;
 
     {alternateFullUrl && (
       <>
-        <link rel="alternate" hreflang={isEn ? 'en' : 'ko'} href={canonicalUrl} />
-        <link rel="alternate" hreflang={isEn ? 'ko' : 'en'} href={alternateFullUrl} />
+        <link rel="alternate" hreflang={isEn ? 'en-US' : 'ko-KR'} href={canonicalUrl} />
+        <link rel="alternate" hreflang={isEn ? 'ko-KR' : 'en-US'} href={alternateFullUrl} />
         <link rel="alternate" hreflang="x-default" href={isEn ? canonicalUrl : alternateFullUrl} />
       </>
     )}
