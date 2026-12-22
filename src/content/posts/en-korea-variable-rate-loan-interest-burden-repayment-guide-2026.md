@@ -77,3 +77,5 @@ Many borrowers focus exclusively on headline interest rates while overlooking ho
 ## 4. The Bottom Line: Don't Guess Rates—Stress-Test Your Cash Flow
 
 Predicting central bank moves is notoriously difficult even for Wall Street economists. What every borrower *can* control is knowing their exact safety margin. Try plugging your own loan amount, rate, and term into our **Loan Rate-Hike Stress Test Calculator** right below to see how your monthly payment and lifetime interest respond across +0.25% to +1.50% scenarios.
+
+*(Disclaimer: This article explains general loan-repayment math and public rate trends for informational purposes only and is not personalized financial or lending advice. Always verify exact terms with your lender.)*

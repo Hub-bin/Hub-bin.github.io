@@ -1,5 +1,5 @@
 ---
-import { AMAZON_ASSOCIATES_TAG } from '../lib/site';
+import { AFFILIATE_CARDS_ENABLED, AMAZON_ASSOCIATES_TAG } from '../lib/site';
 
 interface AffiliateItem {
   title: string;
@@ -59,7 +59,7 @@ if (hasCoupangLink) {
 }
 ---
 
-{resolvedItems.length > 0 && (
+{AFFILIATE_CARDS_ENABLED && resolvedItems.length > 0 && (
   <aside
     class="affiliate-box"
     aria-label={lang === 'en' ? 'Recommended resources' : '관련 추천 도서 및 아이템'}

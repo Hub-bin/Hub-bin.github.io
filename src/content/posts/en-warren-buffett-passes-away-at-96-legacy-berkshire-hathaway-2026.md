@@ -31,6 +31,7 @@ affiliateItems:
 affiliateDisclosure: 'Note: Further reading links may include affiliate links at no
   extra cost to you.'
 draft: false
+recommendedTool: "compound-snowball"
 ---
 
 An era in modern finance has come to a close. <strong>Warren Buffett</strong>—the legendary investor, philanthropist, and longtime architect of **Berkshire Hathaway** universally known as the <strong>"Oracle of Omaha"</strong>—passed away peacefully on <strong>Tuesday, December 1, 2026, at the age of 96</strong>.
@@ -91,3 +92,5 @@ Long after Wall Street's next hype cycle fades, the plainspoken wisdom woven thr
 5. <strong>The best investment you can make is always in yourself.</strong>
 
 Warren Buffett proved that patience, integrity, and rational curiosity can outlast every boom and bust. His voice may be quiet now, but his lessons will guide generations to come.
+
+*(Disclaimer: This article is an educational overview based on public financial history and shareholder letters. It does not constitute investment advice or a recommendation to buy or sell any security.)*

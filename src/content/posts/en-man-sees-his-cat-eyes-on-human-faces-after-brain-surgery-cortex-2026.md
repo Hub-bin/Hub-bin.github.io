@@ -68,3 +68,5 @@ Nearly four decades later, Dartmouth's team took an innovative step further by w
 *▲ Rare perceptual cases remind us that every familiar face we recognize is an active neural reconstruction blending live optics with memory. (Photo: Jason Zhang, CC BY-SA 3.0)*
 
 Cases like Karl's reveal a humbling truth hidden behind everyday sight: every time we recognize a friend across a crowded room, our temporal lobe is quietly running a high-speed editing suite—one that usually works so flawlessly we forget it is editing at all.
+
+*(Disclaimer: This article summarizes a peer-reviewed clinical neuroscience case report for general educational purposes and does not constitute medical advice or diagnosis.)*

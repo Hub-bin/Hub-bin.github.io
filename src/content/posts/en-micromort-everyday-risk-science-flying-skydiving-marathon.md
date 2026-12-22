@@ -30,6 +30,7 @@ affiliateItems:
 affiliateDisclosure: 'Note: Further reading links may include affiliate links at no
   extra cost to you.'
 draft: false
+recommendedTool: "micromort"
 ---
 
 Human intuition is notoriously terrible at judging probability. Many travelers grip their armrests during minor airplane turbulence, yet calmly sip coffee while merging onto a packed highway at 70 mph to get to the airport. We label skydiving a daredevil stunt while celebrating a marathon as pure wholesome fitness.

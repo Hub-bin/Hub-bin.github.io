@@ -30,6 +30,7 @@ affiliateItems:
 affiliateDisclosure: 'Note: Further reading links may include affiliate links at no
   extra cost to you.'
 draft: false
+recommendedTool: "calerie-diet"
 ---
 
 Few interventions in longevity science have a track record as consistent as <strong>calorie restriction</strong>. Across decades of laboratory studies—from fruit flies and mice to primates—eating noticeably fewer calories reliably dampens chronic inflammation and stretches healthy lifespan.
@@ -73,3 +74,5 @@ Yet the Yale scientists emphasize that much work remains. Blocking an immune sen
 ## 4. The Practical Takeaway Today
 
 While a pharmacy-ready "calorie-restriction shortcut" is still years of rigorous trials away, the CALERIE findings carry an encouraging lesson right now: you don't need extreme fasting to move the needle on aging biology. Consistently dialing back excess daily intake by <strong>just 11% to 14%</strong>—roughly skipping one extra snack or oversized portion—was enough to meaningfully quiet one of the body's key age-related inflammatory switches.
+
+*(Disclaimer: This article summarizes peer-reviewed biomedical research for general informational purposes and does not constitute medical or dietary advice. Consult a qualified physician before making significant dietary changes.)*

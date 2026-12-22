@@ -31,6 +31,7 @@ affiliateDisclosure: 'Disclaimer: This article is for informational and educatio
   purposes only and does not constitute financial or investment advice. Reading links
   may include affiliate links at no extra cost to you.'
 draft: false
+recommendedTool: "compound-snowball"
 ---
 
 With the Federal Reserve's final policy meeting of the year scheduled for <strong>December 8–9, 2026</strong>, global equity and bond markets are bracing for another pivotal macro test. While a standard **25-basis-point (0.25%) hike** remains the overwhelming baseline, renewed talk of a <strong>50-basis-point "big step"</strong> tail risk has injected fresh anxiety across trading desks and retail investor forums alike.

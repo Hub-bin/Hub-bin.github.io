@@ -25,6 +25,7 @@ sourceNote: Cross-checked against official Uber announcements and reporting from
 affiliateDisclosure: 'Note: This article is an independent industry report for informational
   purposes only and is not investment advice.'
 draft: false
+recommendedTool: "ev-tco"
 ---
 
 Visitors hailing an ordinary ride on the **Uber** app in Las Vegas may now watch a **Hyundai IONIQ 5** pull up to their casino pickup zone with nobody sitting behind the wheel.

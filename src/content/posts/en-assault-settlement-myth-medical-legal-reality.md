@@ -83,3 +83,5 @@ The highest-return legal and medical strategy is always avoiding physical contac
 3. <strong>Preserve Objective Documentation</strong>: Request official injury certificates, dental/ophthalmology future-treatment estimates, and prompt preservation of nearby security footage.
 
 No realistic settlement check restores a permanently damaged tooth, impaired vision, or a year lost to courtroom stress. Walking away at the first sign of hostility remains the smartest decision—medically, financially, and legally.
+
+*(Disclaimer: This article provides general educational context on medical and legal realities and does not constitute legal or medical advice. Consult qualified legal counsel or medical professionals for individual cases.)*

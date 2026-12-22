@@ -62,3 +62,5 @@ Pinpointing exactly how the amygdala stamps everyday experiences for storage has
 *▲ Cedars-Sinai researchers note that decoding the amygdala's memory-filtering code could open new intervention targets for Alzheimer's disease and temporal lobe epilepsy. (Photo: Jorobeq, CC BY 2.5)*
 
 By uncovering the cellular signals that tag ordinary moments as worth keeping, neuroscientists move closer to targeted therapies—from neuromodulation to precision drugs—designed to protect fragile memory circuits before cherished everyday recollections slip away.
+
+*(Disclaimer: This article summarizes peer-reviewed neuroscience research for general educational purposes and does not constitute medical advice.)*

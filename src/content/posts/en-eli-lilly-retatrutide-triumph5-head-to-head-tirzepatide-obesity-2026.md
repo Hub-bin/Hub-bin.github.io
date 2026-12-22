@@ -25,6 +25,7 @@ affiliateDisclosure: 'Note: This article summarizes public clinical trial data f
   informational purposes only. Retatrutide is an unapproved investigational therapy;
   this content is neither medical advice nor investment advice.'
 draft: false
+recommendedTool: "calerie-diet"
 ---
 
 In the fast-moving race to reshape obesity medicine, Eli Lilly just beat its own reigning champion. In December 2026, the pharmaceutical giant released topline results from <strong>TRIUMPH-5</strong>, an 80-week Phase 3 head-to-head clinical trial pitting its experimental triple-hormone drug **retatrutide** directly against **tirzepatide** (marketed as Zepbound and Mounjaro)—the most potent obesity medication currently on the market.
