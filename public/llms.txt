@@ -1,0 +1,29 @@
+# Earth Archive (지구의 서재)
+
+> Earth Archive is a bilingual (English & Korean) editorial magazine publishing fact-checked, primary-source deep dives on macroeconomics, global markets, semiconductors & AI infrastructure, science breakthroughs, and everyday decision-making—paired with free client-side interactive calculators.
+
+## Editions
+- [English Edition](https://hub-bin.github.io/en/): Global science, technology, macroeconomics, and East Asia / South Korea primary-source analysis in English.
+- [Korean Edition (지구의 서재)](https://hub-bin.github.io/): Full bilingual counterpart in Korean.
+
+## Interactive Calculators (100% Client-Side, Free)
+- [Leveraged ETF Volatility Drag Simulator](https://hub-bin.github.io/en/tools/leverage-etf/): Compare daily 1x, 2x, and 3x leveraged ETF compounding decay across choppy, crash, and trending regimes.
+- [Compound & Real-Return Snowball Calculator](https://hub-bin.github.io/en/tools/compound-snowball/): Project 10–30 year nominal vs. inflation-adjusted real purchasing power.
+- [Loan Rate-Hike Stress Test Calculator](https://hub-bin.github.io/en/tools/loan-stress/): Model +0.25% to +1.50% rate-hike impacts across equal-payment, equal-principal, and interest-only loans.
+- [EV vs. Hybrid TCO & Break-Even Calculator](https://hub-bin.github.io/en/tools/ev-tco/): Compare upfront vehicle cost, charging vs. fuel costs, and break-even year by annual mileage.
+- [Everyday Risk (Micromort) Calculator](https://hub-bin.github.io/en/tools/micromort/): Measure and compare everyday travel and sports risk on a one-in-a-million micromort scale.
+- [CALERIE 12% Moderate Calorie Restriction Calculator](https://hub-bin.github.io/en/tools/calerie-diet/): Estimate BMR, TDEE, and a gentle 11%–14% CALERIE-based calorie target.
+
+## English Topic Hubs
+- [Trends & Economy](https://hub-bin.github.io/en/category/trends-economy/): Central banks, interest rates, labor markets, inflation, and global finance.
+- [Science & Tech](https://hub-bin.github.io/en/category/science-tech/): AI infrastructure, batteries, semiconductors, materials science, and space.
+- [World & Culture](https://hub-bin.github.io/en/category/world-culture/): Digital regulation, history, and global society trends.
+- [Knowledge](https://hub-bin.github.io/en/category/knowledge/): Peer-reviewed health, nutrition, and everyday science fact-checks.
+- [Human Stories](https://hub-bin.github.io/en/category/human-stories/): Global profiles and human journeys.
+
+## Feeds, Sitemap & Editorial Policy
+- [English RSS Feed](https://hub-bin.github.io/en/rss.xml)
+- [Korean RSS Feed](https://hub-bin.github.io/rss.xml)
+- [XML Sitemap](https://hub-bin.github.io/sitemap-index.xml)
+- [About & Editorial Principles (EN)](https://hub-bin.github.io/en/about/)
+- [Contact & Corrections (EN)](https://hub-bin.github.io/en/contact/)

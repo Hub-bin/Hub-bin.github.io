@@ -52,6 +52,11 @@ const toolJsonLd = {
   description={tool.descriptionEn}
   alternatePath={getToolPath(tool.id, 'ko')}
   jsonLd={toolJsonLd}
+  breadcrumbs={[
+    { name: 'Home', url: '/en/' },
+    { name: 'Interactive Tools', url: '/en/tools/' },
+    { name: tool.shortTitleEn, url: getToolPath(tool.id, 'en') },
+  ]}
 >
   <div class="container">
     <div style="margin-bottom: 1.1rem; display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center;">

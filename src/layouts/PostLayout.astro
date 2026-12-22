@@ -46,6 +46,16 @@ const canonicalUrl = new URL(Astro.url.pathname, siteOrigin).toString();
 const imageUrl = heroImage ? new URL(withBase(heroImage), siteOrigin).toString() : undefined;
 
 const aboutUrl = new URL(withBase(isEn ? '/en/about/' : '/about/'), siteOrigin).toString();
+const categoryPath = isEn
+  ? `/en/category/${toUrlSlug(category)}/`
+  : `/category/${toUrlSlug(category)}/`;
+const breadcrumbs = [
+  { name: isEn ? 'Home' : '홈', url: isEn ? '/en/' : '/' },
+  { name: category, url: categoryPath },
+  { name: title, url: getPostPath(post) },
+];
+const shareXUrl = `https://twitter.com/intent/tweet?text=${encodeURIComponent(title)}&url=${encodeURIComponent(canonicalUrl)}`;
+const shareRedditUrl = `https://www.reddit.com/submit?url=${encodeURIComponent(canonicalUrl)}&title=${encodeURIComponent(title)}`;
 
 const articleJsonLd = {
   '@context': 'https://schema.org',
@@ -83,6 +93,7 @@ const articleJsonLd = {
   publishedTime={pubDate.toISOString()}
   modifiedTime={(updatedDate ?? pubDate).toISOString()}
   jsonLd={articleJsonLd}
+  breadcrumbs={breadcrumbs}
 >
   <div id="reading-progress" class="reading-progress" aria-hidden="true"></div>
   <div class="article-container">
@@ -120,7 +131,13 @@ const articleJsonLd = {
 
       {heroImage && (
         <figure class="article-hero">
-          <img src={withBase(heroImage)} alt={heroAlt || title} loading="eager" decoding="async" />
+          <img
+            src={withBase(heroImage)}
+            alt={heroAlt || title}
+            loading="eager"
+            decoding="async"
+            fetchpriority="high"
+          />
           {heroAlt && <figcaption>{heroAlt}</figcaption>}
         </figure>
       )}
@@ -176,9 +193,17 @@ const articleJsonLd = {
             ))}
           </div>
         )}
-        <button type="button" id="copy-link-btn" class="share-btn" data-done={isEn ? 'Copied!' : '복사 완료!'}>
-          {isEn ? 'Copy Link' : '링크 복사'}
-        </button>
+        <div class="share-actions" aria-label={isEn ? 'Share this article' : '공유하기'}>
+          <a href={shareXUrl} target="_blank" rel="noopener noreferrer" class="share-btn">
+            {isEn ? 'Share on X' : 'X 공유'}
+          </a>
+          <a href={shareRedditUrl} target="_blank" rel="noopener noreferrer" class="share-btn">
+            {isEn ? 'Reddit' : 'Reddit'}
+          </a>
+          <button type="button" id="copy-link-btn" class="share-btn" data-done={isEn ? 'Copied!' : '복사 완료!'}>
+            {isEn ? 'Copy Link' : '링크 복사'}
+          </button>
+        </div>
       </div>
 
       <AdSlot slot={import.meta.env.PUBLIC_ADSENSE_SLOT_BOTTOM || ''} />
@@ -210,7 +235,7 @@ const articleJsonLd = {
         <div class="related-header">
           <h2>{isEn ? 'More Stories You Might Like' : '이 글을 재밌게 읽으셨다면'}</h2>
           <a
-            href={isEn ? withBase('/en/archive/') : withBase(`/category/${toUrlSlug(category)}/`)}
+            href={withBase(categoryPath)}
             class="related-more-link"
           >
             {isEn ? `Explore ${category} →` : `${category} 더 보기 →`}

@@ -17,6 +17,11 @@ import {
 import { withBase } from '../lib/url';
 import '../styles/global.css';
 
+interface BreadcrumbItem {
+  name: string;
+  url: string;
+}
+
 interface Props {
   title?: string;
   description?: string;
@@ -27,6 +32,7 @@ interface Props {
   publishedTime?: string;
   modifiedTime?: string;
   jsonLd?: Record<string, unknown>;
+  breadcrumbs?: BreadcrumbItem[];
   noindex?: boolean;
 }
 
@@ -40,6 +46,7 @@ const {
   publishedTime,
   modifiedTime,
   jsonLd,
+  breadcrumbs,
   noindex = false,
 } = Astro.props;
 
@@ -63,6 +70,19 @@ const defaultJsonLd = {
 };
 
 const structuredData = jsonLd ?? defaultJsonLd;
+const breadcrumbJsonLd =
+  breadcrumbs && breadcrumbs.length >= 2
+    ? {
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        itemListElement: breadcrumbs.map((item, idx) => ({
+          '@type': 'ListItem',
+          position: idx + 1,
+          name: item.name,
+          item: new URL(withBase(item.url), siteOrigin).toString(),
+        })),
+      }
+    : undefined;
 ---
 
 <!doctype html>
@@ -84,16 +104,20 @@ const structuredData = jsonLd ?? defaultJsonLd;
     )}
 
     <link rel="icon" type="image/svg+xml" href={withBase('/favicon.svg')} />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600;700&display=swap"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
-    />
+    {!isEn && (
+      <>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+          rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600;700&display=swap"
+        />
+        <link
+          rel="stylesheet"
+          href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
+        />
+      </>
+    )}
     <link
       rel="alternate"
       type="application/rss+xml"
@@ -126,6 +150,9 @@ const structuredData = jsonLd ?? defaultJsonLd;
     {resolvedOgImage && <meta name="twitter:image" content={resolvedOgImage} />}
 
     <script is:inline type="application/ld+json" set:html={JSON.stringify(structuredData)} />
+    {breadcrumbJsonLd && (
+      <script is:inline type="application/ld+json" set:html={JSON.stringify(breadcrumbJsonLd)} />
+    )}
 
     {ADSENSE_CLIENT_ID && (
       <>

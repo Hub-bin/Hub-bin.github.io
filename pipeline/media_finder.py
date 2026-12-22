@@ -8,11 +8,18 @@ from __future__ import annotations
 
 import argparse
 import html
+import io
 import re
 from pathlib import Path
 from typing import Any
 
 import requests
+
+try:
+    from PIL import Image, ImageOps
+except Exception:  # pragma: no cover - optional optimization dependency
+    Image = None
+    ImageOps = None
 
 from db import REPO_ROOT, load_config, resolve_repo_path
 
@@ -111,6 +118,38 @@ def search_commons_images(query: str, limit: int = 8) -> list[dict[str, Any]]:
     return results
 
 
+def _optimize_image_bytes(raw: bytes, ext: str, max_width: int = 1200) -> bytes:
+    """Pillow가 설치된 환경에서 이미지를 웹 로딩용으로 안전하게 경량화합니다."""
+    if Image is None or ImageOps is None or not raw:
+        return raw
+    try:
+        lanczos = getattr(getattr(Image, "Resampling", Image), "LANCZOS")
+        mediancut = getattr(getattr(Image, "Quantize", Image), "MEDIANCUT")
+        with Image.open(io.BytesIO(raw)) as im:
+            im = ImageOps.exif_transpose(im)
+            w, h = im.size
+            if w > max_width:
+                new_h = max(1, int(round(h * (max_width / w))))
+                im = im.resize((max_width, new_h), lanczos)
+            buf = io.BytesIO()
+            if ext == ".png":
+                has_alpha = im.mode in ("RGBA", "LA") or ("transparency" in im.info)
+                if not has_alpha and len(raw) > 700 * 1024:
+                    im.convert("RGB").quantize(colors=256, method=mediancut).save(
+                        buf, format="PNG", optimize=True
+                    )
+                else:
+                    im.save(buf, format="PNG", optimize=True, compress_level=9)
+            else:
+                if im.mode not in ("RGB", "L"):
+                    im = im.convert("RGB")
+                im.save(buf, format="JPEG", quality=82, optimize=True, progressive=True)
+            out = buf.getvalue()
+            return out if 0 < len(out) < len(raw) else raw
+    except Exception:
+        return raw
+
+
 def download_image(item: dict[str, Any], filename_stem: str) -> tuple[Path, str]:
     cfg = load_config()
     images_dir = resolve_repo_path(cfg["paths"]["images_dir"])
@@ -126,7 +165,7 @@ def download_image(item: dict[str, Any], filename_stem: str) -> tuple[Path, str]
         timeout=20,
     )
     resp.raise_for_status()
-    out_path.write_bytes(resp.content)
+    out_path.write_bytes(_optimize_image_bytes(resp.content, ext))
 
     web_path = f"/images/{out_path.name}"
     caption = (

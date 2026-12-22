@@ -51,6 +51,11 @@ const toolJsonLd = {
   description={tool.descriptionKo}
   alternatePath={getToolPath(tool.id, 'en')}
   jsonLd={toolJsonLd}
+  breadcrumbs={[
+    { name: '홈', url: '/' },
+    { name: '서재 도구함', url: '/tools/' },
+    { name: tool.shortTitleKo, url: getToolPath(tool.id, 'ko') },
+  ]}
 >
   <div class="container">
     <div style="margin-bottom: 1.1rem; display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center;">
