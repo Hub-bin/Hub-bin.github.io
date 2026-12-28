@@ -5,14 +5,16 @@ interface Props {
   slot?: string;
   format?: 'auto' | 'fluid';
   layout?: string;
+  lang?: 'ko' | 'en';
 }
 
-const { slot = '', format = 'auto', layout } = Astro.props;
+const { slot = '', format = 'auto', layout, lang = 'ko' } = Astro.props;
 const isConfigured = Boolean(ADSENSE_CLIENT_ID && slot);
+const wrapperClass = format === 'fluid' ? 'ad-wrapper ad-wrapper-fluid' : 'ad-wrapper';
 ---
 
 {isConfigured && (
-  <div class="ad-wrapper" aria-label="광고">
+  <div class={wrapperClass} aria-label={lang === 'en' ? 'Advertisement' : '광고'}>
     <ins
       class="adsbygoogle"
       style={format === 'fluid' ? 'display:block; text-align:center;' : 'display:block'}

@@ -1,8 +1,8 @@
 ---
 lang: ko
 title: 철갑탄도 막아내는 '복합 금속 폼', 자동차 충돌 심각도를 94%까지 낮출 수 있을까?
-description: 노스캐롤라이나 주립대 연구진이 개발한 복합 금속 폼(CMF)을 자동차 전면 충돌 프레임에 적용한 결과, 충돌 심각도 94%·두부
-  상해 지표 83% 감소가 확인됐습니다. 작동 원리와 전기차 안전 적용 가능성을 정리했습니다.
+description: 노스캐롤라이나 주립대 연구진이 개발한 복합 금속 폼(CMF)을 자동차 전면 충돌 프레임에 적용한 결과, 충돌 심각도 94%·두부 상해 지표 83% 감소가 확인됐습니다.
+  작동 원리와 전기차 안전 적용 가능성을 정리했습니다.
 pubDate: '2026-12-01T17:20:00+09:00'
 category: 과학·테크
 tags:
@@ -13,19 +13,18 @@ tags:
 - 충돌테스트
 translationSlug: composite-metal-foam-car-safety
 heroImage: /images/cmf-ev-chassis.jpg
-heroAlt: '전기차 하부 배터리와 전면 충돌 프레임을 보여주는 차체 섀시 구조 (사진: Bill Abbott, CC BY-SA 2.0, Wikimedia
-  Commons)'
-sourceNote: 노스캐롤라이나 주립대학교(NC State) 아파사네 라비에이 교수 연구팀이 국제 학술지 Journal of Composites
-  Science에 발표한 복합 금속 폼(CMF) 충돌 시뮬레이션 연구와 ScienceDaily 보도를 교차 확인해 정리했습니다.
+heroAlt: '전기차 하부 배터리와 전면 충돌 프레임을 보여주는 차체 섀시 구조 (사진: Bill Abbott, CC BY-SA 2.0, Wikimedia Commons)'
+sourceNote: 노스캐롤라이나 주립대학교(NC State) 아파사네 라비에이 교수 연구팀이 국제 학술지 Journal of Composites Science에 발표한 복합 금속
+  폼(CMF) 충돌 시뮬레이션 연구와 ScienceDaily 보도를 교차 확인해 정리했습니다.
 affiliateItems:
 - badge: 추천 도서 · 공학 상식
   title: 세상을 바꾼 신소재와 현대 공학의 비밀 관련 도서 찾아보기
   subtitle: 금속·세라믹·복합소재가 자동차와 우주 산업을 어떻게 바꾸는지 쉽게 풀어낸 입문서 검색
   url: https://www.yes24.com/Product/Search?domain=ALL&query=%EC%8B%A0%EC%86%8C%EC%9E%AC+%EA%B3%B5%ED%95%99
   buttonText: 관련 도서 보기 →
-affiliateDisclosure: '안내: 위 링크는 독자의 추가 학습을 돕기 위한 도서 검색 링크이며, 추후 제휴 파트너스 링크로 교체 시 소정의
-  수수료가 발생할 수 있습니다.'
+affiliateDisclosure: '안내: 위 링크는 독자의 추가 학습을 돕기 위한 도서 검색 링크이며, 추후 제휴 파트너스 링크로 교체 시 소정의 수수료가 발생할 수 있습니다.'
 draft: false
+noindex: true
 ---
 
 자동차 안전 설계에는 수십 년째 풀리지 않는 숙제가 하나 있습니다. 차체를 강하게 만들면 무거워져서 연비와 전기차 주행거리가 떨어지고, 반대로 가볍게 만들면 고속 충돌 시 탑승자를 보호할 에너지 흡수력이 부족해지는 딜레마입니다.

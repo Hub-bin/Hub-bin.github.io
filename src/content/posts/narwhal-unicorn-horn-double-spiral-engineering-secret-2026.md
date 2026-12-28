@@ -1,8 +1,8 @@
 ---
 lang: ko
 title: 중세 유럽을 속였던 '바다 유니콘' 일각고래 뿔의 반전 공학 비밀 — 서로 반대로 꼬인 이중 나선 구조의 힘
-description: 중세 유럽에서 마법의 유니콘 뿔로 거래되던 일각고래(Narwhal)의 길이 2m 엄니는 사실 왼편 위 송곳니입니다. 최첨단
-  X선 단층촬영(SAXS)으로 밝혀진 '역방향 이중 나선 콜라겐 미세구조'와 생체모방 공학의 가능성을 알아봅니다.
+description: 중세 유럽에서 마법의 유니콘 뿔로 거래되던 일각고래(Narwhal)의 길이 2m 엄니는 사실 왼편 위 송곳니입니다. 최첨단 X선 단층촬영(SAXS)으로 밝혀진
+  '역방향 이중 나선 콜라겐 미세구조'와 생체모방 공학의 가능성을 알아봅니다.
 pubDate: '2026-12-05T09:00:00+09:00'
 category: 과학·테크
 tags:
@@ -16,18 +16,19 @@ tags:
 translationSlug: narwhal-unicorn-horn-double-spiral-engineering-secret-2026
 heroImage: /images/wk-nar-whale.jpg
 heroAlt: '북극해 차가운 바다 위로 길쭉한 나선형 엄니를 드러낸 일각고래 (사진: Wikimedia Commons, CC BY-SA 4.0)'
-sourceNote: 사이언스데일리(ScienceDaily)·유레칼러트(EurekAlert) 보도(2026년 12월) 및 국제 재료·생체구조 연구팀의
-  SAXS 텐서 단층촬영 분석 결과를 교차 확인해 재구성했습니다.
+sourceNote: 사이언스데일리(ScienceDaily)·유레칼러트(EurekAlert) 보도(2026년 12월) 및 국제 재료·생체구조 연구팀의 SAXS 텐서 단층촬영 분석 결과를
+  교차 확인해 재구성했습니다.
 affiliateItems:
 - badge: 추천 도서 · 생체모방·재료과학
   title: 자연에서 배우는 생체모방 공학과 해양 생물 도서 살펴보기
   subtitle: 동물 구조의 역학적 비밀과 차세대 복합소재 아이디어를 담은 교양 과학서 검색
   url: https://www.yes24.com/Product/Search?domain=ALL&query=%EC%83%9D%EC%B2%B4%EB%AA%A8%EB%B0%A9+%EA%B3%B5%ED%95%99+%EC%9E%90%EC%97%B0+%EA%B3%BC%ED%95%99
   buttonText: 관련 도서 보기 →
-affiliateDisclosure: '안내: 본 글은 공개된 학술 연구 보도를 바탕으로 작성된 과학 교양 콘텐츠입니다. 추천 링크는 추가 독서를
-  돕기 위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
+affiliateDisclosure: '안내: 본 글은 공개된 학술 연구 보도를 바탕으로 작성된 과학 교양 콘텐츠입니다. 추천 링크는 추가 독서를 돕기 위한 링크이며 추후 제휴 링크
+  적용 시 소정의 수수료가 발생할 수 있습니다.'
 xShare: true
 draft: false
+noindex: true
 ---
 
 중세 유럽의 왕족과 귀족들은 북쪽 바다 건너 바이킹 상인들이 가져온 길쭉하고 나선형으로 꼬인 상아를 보며 <strong>'전설 속 유니콘의 뿔'</strong>이라 믿었습니다. 독을 해독하는 신비한 힘이 깃들어 있다며 같은 무게의 황금보다 몇 배 비싼 값에 거래되곤 했죠.

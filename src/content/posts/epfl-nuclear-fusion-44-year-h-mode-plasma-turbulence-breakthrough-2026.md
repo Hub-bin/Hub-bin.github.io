@@ -1,8 +1,8 @@
 ---
 lang: ko
 title: 44년 묵은 핵융합 최대 난제 '플라스마 H-모드'의 비밀 풀렸다 — 스위스 EPFL 연구진이 연 '지상의 태양' 상용화 길
-description: 스위스 로잔연방공과대학(EPFL) 물리학자들이 44년간 베일에 싸여 있던 토카막 핵융합로 플라스마 난류 억제 현상(H-모드
-  전환)의 통합 이론 모델을 정립했습니다. ITER 등 차세대 핵융합 발전소 설계에 미칠 파장을 정리했습니다.
+description: 스위스 로잔연방공과대학(EPFL) 물리학자들이 44년간 베일에 싸여 있던 토카막 핵융합로 플라스마 난류 억제 현상(H-모드 전환)의 통합 이론 모델을 정립했습니다.
+  ITER 등 차세대 핵융합 발전소 설계에 미칠 파장을 정리했습니다.
 pubDate: '2026-12-07T07:15:00+09:00'
 category: 과학·테크
 tags:
@@ -16,8 +16,7 @@ tags:
 - 미래에너지
 translationSlug: epfl-nuclear-fusion-44-year-h-mode-plasma-turbulence-breakthrough-2026
 heroImage: /images/mon-fus-jet.jpg
-heroAlt: '유럽 공동 토카막(JET) 핵융합 실험 장치 내부의 초고온 플라스마 방전과 자기장 흐름 (사진: X. Litaudon 외, CC
-  BY 3.0)'
+heroAlt: '유럽 공동 토카막(JET) 핵융합 실험 장치 내부의 초고온 플라스마 방전과 자기장 흐름 (사진: X. Litaudon 외, CC BY 3.0)'
 sourceNote: 스위스 로잔연방공과대학(EPFL) 연구 발표 및 사이언스데일리·사이테크데일리 보도(2026년 12월 5일)를 교차 확인해 재구성했습니다.
 affiliateItems:
 - badge: 추천 도서 · 핵융합·플라스마 물리
@@ -25,9 +24,10 @@ affiliateItems:
   subtitle: 토카막·플라스마 가둠 원리와 탄소중립 궁극의 에너지원 핵융합 해설서 검색
   url: https://www.yes24.com/Product/Search?domain=ALL&query=%ED%95%B5%EC%9C%B5%ED%95%A9+%EC%9D%B8%EA%B3%B5%ED%83%9C%EC%96%91+%ED%94%8C%EB%9D%BC%EC%8A%A4%EB%A7%88
   buttonText: 관련 도서 보기 →
-affiliateDisclosure: '안내: 본 글은 공개된 학술 연구 발표와 과학 외신 보도를 바탕으로 작성된 교양 과학 콘텐츠입니다. 추천 링크는
-  추가 독서를 돕기 위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
+affiliateDisclosure: '안내: 본 글은 공개된 학술 연구 발표와 과학 외신 보도를 바탕으로 작성된 교양 과학 콘텐츠입니다. 추천 링크는 추가 독서를 돕기 위한 링크이며
+  추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
 draft: false
+noindex: true
 ---
 
 바닷물에서 얻을 수 있는 중수소와 삼중수소를 융합해 탄소 배출이나 고준위 방사성 폐기물 걱정 없이 무한에 가까운 청정에너지를 만들어 내는 <strong>핵융합(Nuclear Fusion)</strong>, 이른바 <strong>'지상의 인공태양'</strong>. 하지만 태양 중심보다 훨씬 뜨거운 <strong>섭씨 1억 도 이상의 초고온 플라스마</strong>를 도넛 모양의 자기장 용기(토카막) 안에 안정적으로 가두는 일은 반세기 넘게 인류를 괴롭혀 온 물리학의 끝판왕 과제였습니다.

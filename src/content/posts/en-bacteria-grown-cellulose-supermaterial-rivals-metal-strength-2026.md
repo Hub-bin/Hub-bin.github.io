@@ -1,11 +1,10 @@
 ---
 lang: en
-title: Scientists Grew a Biodegradable Supermaterial From Bacteria That Rivals Steel
-  in Strength—and Still Folds Like Film
-description: Researchers at Rice University and the University of Houston used a spinning
-  bioreactor to align bacterial cellulose nanofibers in real time, producing transparent,
-  foldable, biodegradable sheets reaching 436 MPa (and up to 553 MPa with boron nitride
-  nanosheets).
+title: Scientists Grew a Biodegradable Supermaterial From Bacteria That Rivals Steel in Strength—and Still
+  Folds Like Film
+description: Researchers at Rice University and the University of Houston used a spinning bioreactor to
+  align bacterial cellulose nanofibers in real time, producing transparent, foldable, biodegradable sheets
+  reaching 436 MPa (and up to 553 MPa with boron nitride nanosheets).
 pubDate: '2026-12-19T09:00:00+09:00'
 category: Science & Tech
 tags:
@@ -16,15 +15,15 @@ tags:
 - BioManufacturing
 translationSlug: bacteria-grown-cellulose-supermaterial-rivals-metal-strength-2026
 heroImage: /images/sat2-cellulose-hero.jpg
-heroAlt: 'A flexible translucent sheet of microbially grown bacterial cellulose lifted
-  by a gloved hand (Photo: Lightenoughtotravel, Public domain)'
-sourceNote: Cross-checked from the Nature Communications paper by M. A. S. R. Saadi,
-  Muhammad Maksud Rahman, Pulickel M. Ajayan et al. (Rice University and University
-  of Houston), Rice University announcements, and ScienceDaily coverage.
+heroAlt: 'A flexible translucent sheet of microbially grown bacterial cellulose lifted by a gloved hand
+  (Photo: Lightenoughtotravel, Public domain)'
+sourceNote: Cross-checked from the Nature Communications paper by M. A. S. R. Saadi, Muhammad Maksud Rahman,
+  Pulickel M. Ajayan et al. (Rice University and University of Houston), Rice University announcements,
+  and ScienceDaily coverage.
 draft: false
 ---
 
-For decades, eco-friendly alternatives to petroleum plastics have been trapped in an unforgiving trade-off: <strong>materials that biodegrade cleanly are usually too weak for demanding jobs, while materials built to last shed persistent microplastics for centuries</strong>. Now, a research team from **Rice University** and the <strong>University of Houston</strong>, publishing in <strong>*Nature Communications</strong>*, has shown how living microbes can sidestep that compromise.
+For decades, eco-friendly alternatives to petroleum plastics have been trapped in an unforgiving trade-off: <strong>materials that biodegrade cleanly are usually too weak for demanding jobs, while materials built to last shed persistent microplastics for centuries</strong>. Now, a research team from **Rice University** and the <strong>University of Houston</strong>, publishing in <strong><em>Nature Communications</em></strong>, has shown how living microbes can sidestep that compromise.
 
 By cultivating cellulose-producing bacteria inside a custom <strong>spinning rotational bioreactor</strong>, the scientists grew sheets that are <strong>biodegradable, optically transparent, flexible, and foldable—yet reach tensile strengths rivaling low-carbon steel and aluminum alloys</strong>. Here is how the team coaxed bacteria into becoming microscopic precision weavers, how the numbers compare against conventional plastics and metals, and what remains before this supermaterial reaches store shelves.
 

@@ -1,10 +1,10 @@
 ---
 lang: en
-title: '99 Metascore vs. 100,000+ User Reviews: What the GTA 6 Review Bombing Controversy
-  Reveals About Online Ratings'
-description: After launching with a historic 99/100 Metascore, Grand Theft Auto VI
-  was hit by massive Metacritic review bombing and waves of review deletions—while
-  verified console store ratings stayed near 4.8/5. Here is what happened.
+title: '99 Metascore vs. 100,000+ User Reviews: What the GTA 6 Review Bombing Controversy Reveals About
+  Online Ratings'
+description: After launching with a historic 99/100 Metascore, Grand Theft Auto VI was hit by massive
+  Metacritic review bombing and waves of review deletions—while verified console store ratings stayed
+  near 4.8/5. Here is what happened.
 pubDate: '2026-12-01T18:35:00+09:00'
 category: Trends & Economy
 tags:
@@ -15,21 +15,12 @@ tags:
 - DigitalPlatforms
 translationSlug: gta6-metacritic-review-bombing-moderation-debate
 heroImage: /images/gta-miami-night.jpg
-heroAlt: 'Neon-lit Miami Beach Ocean Drive at night, the real-world inspiration for
-  Vice City (Photo: Dough4872, CC BY-SA 4.0, Wikimedia Commons)'
-sourceNote: Independently written and fact-checked using coverage from IGN, Forbes,
-  Kotaku, and gaming platform analytics following the November 19, 2026 release of
-  Grand Theft Auto VI.
-affiliateItems:
-- badge: Recommended Reading
-  title: Books on Open-World Game Design & Gaming Culture
-  subtitle: Explore the craft behind blockbuster open-world games and how online communities
-    shape modern entertainment.
-  url: https://www.amazon.com/s?k=open+world+video+game+design+history+book
-  buttonText: Explore Books →
-affiliateDisclosure: 'Note: Further reading links may include affiliate links at no
-  extra cost to you.'
+heroAlt: 'Neon-lit Miami Beach Ocean Drive at night, the real-world inspiration for Vice City (Photo:
+  Dough4872, CC BY-SA 4.0, Wikimedia Commons)'
+sourceNote: Independently written and fact-checked using coverage from IGN, Forbes, Kotaku, and gaming
+  platform analytics following the November 19, 2026 release of Grand Theft Auto VI.
 draft: false
+noindex: true
 ---
 
 When **Grand Theft Auto VI** finally launched on November 19, 2026, it immediately etched itself into video game history. Critics awarded the blockbuster an astonishing <strong>99/100 Metascore</strong>, tying *The Legend of Zelda: Ocarina of Time* as the highest-rated game ever tracked on Metacritic.

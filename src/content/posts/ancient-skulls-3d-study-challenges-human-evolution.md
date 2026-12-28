@@ -1,8 +1,8 @@
 ---
 lang: ko
 title: '고대 두개골 87개 3D 분석이 뒤집은 교과서: 인류의 뇌는 왜 커지고 얼굴은 작아졌을까?'
-description: 미국 테네시대와 독일 튀빙겐대 연구진이 화석 두개골 87개를 3D로 정밀 분석해 Nature Communications에 발표한
-  결과, 인류 진화는 직선적 자연선택이 아니라 긴 정체기와 '문화적 도약'의 산물임이 드러났습니다.
+description: 미국 테네시대와 독일 튀빙겐대 연구진이 화석 두개골 87개를 3D로 정밀 분석해 Nature Communications에 발표한 결과, 인류 진화는 직선적 자연선택이
+  아니라 긴 정체기와 '문화적 도약'의 산물임이 드러났습니다.
 pubDate: '2026-12-01T18:45:00+09:00'
 category: 세계·문화
 tags:
@@ -13,10 +13,9 @@ tags:
 - 네이처커뮤니케이션즈
 translationSlug: ancient-skulls-3d-study-challenges-human-evolution
 heroImage: /images/skull-neanderthal.jpg
-heroAlt: '독일 베를린 신박물관 석기시대 전시관에 보관된 르 무스티에 네안데르탈인 두개골 화석 (사진: Gary Todd, CC0, Wikimedia
-  Commons)'
-sourceNote: 미국 테네시대학교와 독일 튀빙겐대학교 젠켄베르크 인류진화센터 연구진이 국제 학술지 Nature Communications에 발표한
-  논문과 ScienceDaily 보도를 바탕으로 정리했습니다.
+heroAlt: '독일 베를린 신박물관 석기시대 전시관에 보관된 르 무스티에 네안데르탈인 두개골 화석 (사진: Gary Todd, CC0, Wikimedia Commons)'
+sourceNote: 미국 테네시대학교와 독일 튀빙겐대학교 젠켄베르크 인류진화센터 연구진이 국제 학술지 Nature Communications에 발표한 논문과 ScienceDaily
+  보도를 바탕으로 정리했습니다.
 affiliateItems:
 - badge: 추천 도서 · 인류학·진화
   title: 호모 사피엔스의 기원과 인류 진화사 대표 교양서 보기
@@ -25,11 +24,12 @@ affiliateItems:
   buttonText: 관련 도서 보기 →
 affiliateDisclosure: '안내: 추천 링크는 추가 독서를 돕기 위한 링크이며, 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
 draft: false
+noindex: true
 ---
 
 학교 과학 교과서에서 인류의 진화를 떠올리면 흔히 한 장면이 그려집니다. 원숭이처럼 턱이 튀어나온 조상에서 시작해 시간이 흐를수록 뇌가 점점 커지고 얼굴과 턱은 차츰 작고 매끄러워지며 오늘날의 호모 사피엔스로 한 계단씩 올라가는 직선 그래프입니다.
 
-하지만 최근 국제 학술지 <strong>*Nature Communications</strong>*에 발표된 대규모 3D 화석 분석 연구는 수십 년간 당연하게 믿어 왔던 이 '단순한 직선 진화' 서사에 정면으로 물음표를 던졌습니다. 미국 테네시대학교(University of Tennessee, Knoxville)와 독일 튀빙겐대학교 젠켄베르크 인류진화센터 공동 연구팀이 87개의 고대·현대 두개골을 3D로 정밀 측정한 결과, 인류 두개골의 변화는 우리가 생각했던 것보다 훨씬 복잡하고 흥미로운 길을 걸어왔기 때문입니다.
+하지만 최근 국제 학술지 <strong><em>Nature Communications</em></strong>에 발표된 대규모 3D 화석 분석 연구는 수십 년간 당연하게 믿어 왔던 이 '단순한 직선 진화' 서사에 정면으로 물음표를 던졌습니다. 미국 테네시대학교(University of Tennessee, Knoxville)와 독일 튀빙겐대학교 젠켄베르크 인류진화센터 공동 연구팀이 87개의 고대·현대 두개골을 3D로 정밀 측정한 결과, 인류 두개골의 변화는 우리가 생각했던 것보다 훨씬 복잡하고 흥미로운 길을 걸어왔기 때문입니다.
 
 ## 1. 87개 두개골 3D 정밀 비교: '꾸준한 자연선택' 가설에 금이 가다
 

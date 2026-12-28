@@ -1,11 +1,9 @@
 ---
 lang: en
-title: 'Why Soaking Laundry Overnight Backfires: The Chemistry of Soil Redeposition
-  and ''Permastink'''
-description: A viral Korean online debate over leaving clothes soaking in detergent
-  for hours—or days—highlights a widespread household myth. Here is how surfactant
-  saturation, soil redeposition, and Moraxella osloensis actually ruin long-soaked
-  laundry.
+title: 'Why Soaking Laundry Overnight Backfires: The Chemistry of Soil Redeposition and ''Permastink'''
+description: A viral Korean online debate over leaving clothes soaking in detergent for hours—or days—highlights
+  a widespread household myth. Here is how surfactant saturation, soil redeposition, and Moraxella osloensis
+  actually ruin long-soaked laundry.
 pubDate: '2026-12-08T07:25:00+09:00'
 category: Knowledge
 tags:
@@ -18,14 +16,14 @@ tags:
 - EverydayScience
 translationSlug: soaking-laundry-overnight-myth-soil-redeposition-detergent-science
 heroImage: /images/tue-wash-machine.jpg
-heroAlt: 'Close-up of a stainless steel household washing machine drum (Photo: Petar
-  Milošević, CC BY-SA 4.0)'
-sourceNote: Inspired by a viral Korean online community debate and MBC lifestyle-science
-  reporting, cross-checked with textile chemistry literature on soil redeposition
-  and microbiology studies on Moraxella osloensis.
-affiliateDisclosure: 'Note: This article is an educational overview of textile chemistry
-  and household microbiology for general informational purposes.'
+heroAlt: 'Close-up of a stainless steel household washing machine drum (Photo: Petar Milošević, CC BY-SA
+  4.0)'
+sourceNote: Inspired by a viral Korean online community debate and MBC lifestyle-science reporting, cross-checked
+  with textile chemistry literature on soil redeposition and microbiology studies on Moraxella osloensis.
+affiliateDisclosure: 'Note: This article is an educational overview of textile chemistry and household
+  microbiology for general informational purposes.'
 draft: false
+noindex: true
 ---
 
 It is one of the most stubborn pieces of household folklore across generations: if clothes are stained or dingy, leave them soaking in a tub of soapy water overnight—or even longer—so the detergent can "dissolve the dirt." Recently, a heated debate broke out on a popular Korean online forum after a user vented about family members leaving laundry soaking all day long, echoing claims once popularized by exaggerated detergent commercials that soaking alone could clean clothes effortlessly.
@@ -51,7 +49,7 @@ That suspension, however, is designed to be agitated and drained away—not left
 
 Even worse than graying fabric is the sour smell that lingers on long-soaked towels and gym shirts long after they come out of the washer. Room-temperature water packed with sweat, dead skin cells, and body oils rapidly loses dissolved oxygen, turning a laundry basin into an ideal bacterial incubator.
 
-Landmark microbiology studies (including work by Kubota et al.) identified a Gram-negative bacterium called <strong>*Moraxella osloensis</strong>* as the primary driver of the classic sour "wet-dustcloth" laundry odor. Crucially, *M. osloensis* barely smells on clean, sterile cloth; <strong>it requires trapped sebum and organic residues as fuel</strong>. When soil redeposition coats fabric fibers in a thin layer of body oils, the bacteria digest them and release <strong>4-methyl-3-hexenoic acid (4M3H)</strong>—a volatile fatty acid detectable by the human nose at minuscule concentrations.
+Landmark microbiology studies (including work by Kubota et al.) identified a Gram-negative bacterium called <strong><em>Moraxella osloensis</em></strong> as the primary driver of the classic sour "wet-dustcloth" laundry odor. Crucially, *M. osloensis* barely smells on clean, sterile cloth; <strong>it requires trapped sebum and organic residues as fuel</strong>. When soil redeposition coats fabric fibers in a thin layer of body oils, the bacteria digest them and release <strong>4-methyl-3-hexenoic acid (4M3H)</strong>—a volatile fatty acid detectable by the human nose at minuscule concentrations.
 
 Over repeated cycles of slow soaking and damp drying, these microbes can establish a resilient **biofilm** inside the weave. Standard cold-water washes struggle to break that protective matrix, causing the odor to flare back up the moment the garment warms against your skin.
 

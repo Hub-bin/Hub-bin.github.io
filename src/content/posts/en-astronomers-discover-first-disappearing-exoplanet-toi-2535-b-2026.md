@@ -1,11 +1,10 @@
 ---
 lang: en
-title: 'Astronomers Catch the First ''Disappearing Planet'': Why Hot Jupiter TOI-2535
-  b Vanished From Earth''s View in 2026'
-description: Using seven years of NASA TESS observations, UCLA astronomers discovered
-  TOI-2535 b—the first known exoplanet whose transits faded out completely in early
-  2026. Here is how an unseen neighboring world tilted its orbit out of sight for
-  decades.
+title: 'Astronomers Catch the First ''Disappearing Planet'': Why Hot Jupiter TOI-2535 b Vanished From
+  Earth''s View in 2026'
+description: Using seven years of NASA TESS observations, UCLA astronomers discovered TOI-2535 b—the first
+  known exoplanet whose transits faded out completely in early 2026. Here is how an unseen neighboring
+  world tilted its orbit out of sight for decades.
 pubDate: '2026-12-11T09:25:00+09:00'
 category: Science & Tech
 tags:
@@ -18,13 +17,14 @@ tags:
 - SpaceScience
 translationSlug: astronomers-discover-first-disappearing-exoplanet-toi-2535-b-2026
 heroImage: /images/fri-exo-jupiter.jpg
-heroAlt: 'Artist''s impression of a scorching gas-giant exoplanet orbiting close to
-  its host star (Photo: NASA, ESA and A. Schaller, CC BY 4.0)'
-sourceNote: Cross-checked from December 2026 UCLA astronomy findings reported by ScienceDaily,
-  SciTechDaily, and Discover Magazine.
-affiliateDisclosure: 'Note: This article is an independent astronomy and space-science
-  report prepared for general informational purposes.'
+heroAlt: 'Artist''s impression of a scorching gas-giant exoplanet orbiting close to its host star (Photo:
+  NASA, ESA and A. Schaller, CC BY 4.0)'
+sourceNote: Cross-checked from December 2026 UCLA astronomy findings reported by ScienceDaily, SciTechDaily,
+  and Discover Magazine.
+affiliateDisclosure: 'Note: This article is an independent astronomy and space-science report prepared
+  for general informational purposes.'
 draft: false
+noindex: true
 ---
 
 For years, a Jupiter-sized gas giant 1,000 light-years away kept a punctual cosmic appointment, crossing directly across the face of its star every 8.25 days. Then its timing began to wobble. Its crossings grew shorter and fainter—and by <strong>early 2026</strong>, the planet vanished from telescopes altogether.

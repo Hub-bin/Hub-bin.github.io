@@ -1,10 +1,10 @@
 ---
 lang: en
-title: What Is a Micromort? How Risk Scientists Measure the Odds of Everyday Activities
-  from Flying to Marathons
-description: Did you know a single skydive and running a full marathon carry roughly
-  similar immediate mortality odds? Meet the 'micromort'—a one-in-a-million risk unit
-  coined at Stanford that reveals how wildly our intuition misjudges everyday danger.
+title: What Is a Micromort? How Risk Scientists Measure the Odds of Everyday Activities from Flying to
+  Marathons
+description: Did you know a single skydive and running a full marathon carry roughly similar immediate
+  mortality odds? Meet the 'micromort'—a one-in-a-million risk unit coined at Stanford that reveals how
+  wildly our intuition misjudges everyday danger.
 pubDate: '2026-12-02T08:45:00+09:00'
 category: Knowledge
 tags:
@@ -15,22 +15,13 @@ tags:
 - EverydayScience
 translationSlug: micromort-everyday-risk-science-flying-skydiving-marathon
 heroImage: /images/risk-skydiving-jump.jpg
-heroAlt: 'Skydiver descending under an open parachute against a clear blue sky (Photo:
-  Irhanz, CC BY-SA 4.0, Wikimedia Commons)'
-sourceNote: Inspired by a viral Hacker News interactive visualization of micromorts
-  and cross-checked against Stanford professor Ronald A. Howard's decision-analysis
-  literature and public transport and sports safety statistics.
-affiliateItems:
-- badge: Recommended Reading
-  title: Books on Probability, Risk Perception & Rational Decision-Making
-  subtitle: Discover why human intuition fears turbulence while shrugging off highway
-    driving through classic risk-science books.
-  url: https://www.amazon.com/s?k=risk+perception+probability+decision+making+statistics+books
-  buttonText: Explore Books →
-affiliateDisclosure: 'Note: Further reading links may include affiliate links at no
-  extra cost to you.'
+heroAlt: 'Skydiver descending under an open parachute against a clear blue sky (Photo: Irhanz, CC BY-SA
+  4.0, Wikimedia Commons)'
+sourceNote: Inspired by a viral Hacker News interactive visualization of micromorts and cross-checked
+  against Stanford professor Ronald A. Howard's decision-analysis literature and public transport and
+  sports safety statistics.
 draft: false
-recommendedTool: "micromort"
+recommendedTool: micromort
 ---
 
 Human intuition is notoriously terrible at judging probability. Many travelers grip their armrests during minor airplane turbulence, yet calmly sip coffee while merging onto a packed highway at 70 mph to get to the airport. We label skydiving a daredevil stunt while celebrating a marathon as pure wholesome fitness.

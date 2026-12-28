@@ -8,7 +8,7 @@ import PostCard from '../components/PostCard.astro';
 import ToolCallout from '../components/ToolCallout.astro';
 import type { BlogPost } from '../lib/posts';
 import { estimateReadingMinutes, getPostPath, getTranslationPath } from '../lib/posts';
-import { EN_SITE_TITLE, SITE_LANG, SITE_TITLE } from '../lib/site';
+import { AFFILIATE_CARDS_ENABLED, EN_SITE_TITLE, SITE_LANG, SITE_TITLE } from '../lib/site';
 import { formatDateByLang, toUrlSlug, withBase } from '../lib/url';
 
 interface Props {
@@ -34,7 +34,14 @@ const {
   sourceNote,
   affiliateItems = [],
   affiliateDisclosure,
+  noindex = false,
 } = post.data;
+
+const activeAffiliateItems = AFFILIATE_CARDS_ENABLED
+  ? affiliateItems.filter((item) => !/(^|\.)amazon\./i.test(item.url))
+  : [];
+const hasActiveAffiliate = activeAffiliateItems.length > 0;
+const hasActiveCoupang = activeAffiliateItems.some((item) => /coupang\.com/i.test(item.url));
 
 const isEn = lang === 'en';
 const activeSiteTitle = isEn ? EN_SITE_TITLE : SITE_TITLE;
@@ -68,8 +75,8 @@ const articleJsonLd = {
   mainEntityOfPage: canonicalUrl,
   ...(imageUrl ? { image: [imageUrl] } : {}),
   author: {
-    '@type': 'Organization',
-    name: activeSiteTitle,
+    '@type': 'Person',
+    name: isEn ? 'Hub-bin (Earth Archive Editor)' : 'Hub-bin (지구의 서재 편집장)',
     url: aboutUrl,
   },
   publisher: {
@@ -94,6 +101,7 @@ const articleJsonLd = {
   modifiedTime={(updatedDate ?? pubDate).toISOString()}
   jsonLd={articleJsonLd}
   breadcrumbs={breadcrumbs}
+  noindex={noindex}
 >
   <div id="reading-progress" class="reading-progress" aria-hidden="true"></div>
   <div class="article-container">
@@ -155,7 +163,17 @@ const articleJsonLd = {
         </nav>
       )}
 
-      <AdSlot slot={import.meta.env.PUBLIC_ADSENSE_SLOT_TOP || ''} format="fluid" layout="in-article" />
+      <AdSlot lang={lang} slot={import.meta.env.PUBLIC_ADSENSE_SLOT_TOP || ''} format="fluid" layout="in-article" />
+
+      {hasActiveAffiliate && (
+        <p class="affiliate-disclosure" style="margin: 0 0 1.25rem; font-size: 0.86rem; color: var(--text-muted);">
+          {hasActiveCoupang
+            ? '이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.'
+            : isEn
+              ? 'Disclosure: This article contains affiliate links; we earn a commission on qualifying purchases at no extra cost to you.'
+              : '경제적 이해관계 고지: 본 글에는 제휴 링크가 포함되어 있으며, 구매 시 일정액의 수수료를 제공받습니다.'}
+        </p>
+      )}
 
       <div class="prose">
         <slot />
@@ -206,7 +224,7 @@ const articleJsonLd = {
         </div>
       </div>
 
-      <AdSlot slot={import.meta.env.PUBLIC_ADSENSE_SLOT_BOTTOM || ''} />
+      <AdSlot lang={lang} slot={import.meta.env.PUBLIC_ADSENSE_SLOT_BOTTOM || ''} />
 
       {(newerPost || olderPost) && (
         <nav class="prev-next-nav" aria-label={isEn ? 'Adjacent posts' : '이전 및 다음 게시물'}>

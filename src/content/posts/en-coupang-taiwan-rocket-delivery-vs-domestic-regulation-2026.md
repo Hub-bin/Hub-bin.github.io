@@ -1,11 +1,9 @@
 ---
 lang: en
-title: 'Taiwan Rocket Delivery Boom vs. Regulatory Battles: Coupang''s Dual Fronts
-  in Late 2026'
-description: Coupang's Taiwan Wow membership has surged over 100% as overnight Rocket
-  Delivery reaches half the island's population—yet at home in South Korea, the e-commerce
-  giant faces antitrust scrutiny, trade friction, and a strict crackdown on external
-  AI shopping agents.
+title: 'Taiwan Rocket Delivery Boom vs. Regulatory Battles: Coupang''s Dual Fronts in Late 2026'
+description: Coupang's Taiwan Wow membership has surged over 100% as overnight Rocket Delivery reaches
+  half the island's population—yet at home in South Korea, the e-commerce giant faces antitrust scrutiny,
+  trade friction, and a strict crackdown on external AI shopping agents.
 pubDate: '2026-12-01T19:20:00+09:00'
 category: Trends & Economy
 tags:
@@ -16,21 +14,12 @@ tags:
 - AIAgents
 translationSlug: coupang-taiwan-rocket-delivery-vs-domestic-regulation-2026
 heroImage: /images/coupang-seoul-jamsil.jpg
-heroAlt: 'Skyline of Jamsil in Songpa-gu, Seoul, home to Coupang''s Korean headquarters
-  (Photo: Ox1997cow, CC BY 3.0, Wikimedia Commons)'
-sourceNote: Compiled and independently verified from late-2026 South Korean and international
-  business reporting covering Coupang's Taiwan expansion, KFTC reviews, and AI security
-  policies.
-affiliateItems:
-- badge: Recommended Reading
-  title: Books on Asian E-Commerce & Supply Chain Strategy
-  subtitle: Explore how end-to-end fulfillment networks and paid memberships reshaped
-    retail across East Asia.
-  url: https://www.amazon.com/s?k=ecommerce+logistics+fulfillment+business+strategy+book
-  buttonText: Explore Books →
-affiliateDisclosure: 'Note: Further reading links may include affiliate links at no
-  extra cost to you.'
+heroAlt: 'Skyline of Jamsil in Songpa-gu, Seoul, home to Coupang''s Korean headquarters (Photo: Ox1997cow,
+  CC BY 3.0, Wikimedia Commons)'
+sourceNote: Compiled and independently verified from late-2026 South Korean and international business
+  reporting covering Coupang's Taiwan expansion, KFTC reviews, and AI security policies.
 draft: false
+noindex: true
 ---
 
 Often dubbed the 'Amazon of South Korea,' **Coupang** is navigating a striking split-screen reality in late 2026. Overseas in Taiwan, the company is rapidly replicating its famed overnight Rocket Delivery playbook with explosive subscriber growth. At home in South Korea, however, Coupang finds itself at the center of high-stakes antitrust reviews, tax investigations, U.S.-Korea trade friction, and a pivotal battle over external AI shopping agents.

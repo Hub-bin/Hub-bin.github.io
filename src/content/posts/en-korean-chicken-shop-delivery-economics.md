@@ -1,10 +1,9 @@
 ---
 lang: en
-title: Why South Korea's Beloved Fried Chicken Shops Are Struggling Despite Rising
-  Menu Prices
-description: Korean fried chicken has surged to 25,000–30,000 KRW per order, yet neighborhood
-  shop owners report shrinking profits and record closures. Inside the squeeze of
-  delivery app fees, rising ingredient costs, and the comeback of direct takeout.
+title: Why South Korea's Beloved Fried Chicken Shops Are Struggling Despite Rising Menu Prices
+description: Korean fried chicken has surged to 25,000–30,000 KRW per order, yet neighborhood shop owners
+  report shrinking profits and record closures. Inside the squeeze of delivery app fees, rising ingredient
+  costs, and the comeback of direct takeout.
 pubDate: '2026-12-01T16:15:00+09:00'
 category: Trends & Economy
 tags:
@@ -15,20 +14,12 @@ tags:
 - KoreaTrends
 translationSlug: korean-chicken-shop-delivery-economics
 heroImage: /images/korean-chicken-shop-economics-hero.jpg
-heroAlt: Editorial evening street illustration of a glowing neighborhood Korean fried
-  chicken storefront with delivery scooter silhouette and curling receipt cost trends
-sourceNote: Independently written using public 2025–2026 South Korean small-business
-  statistics, food-delivery platform fee reports, and consumer trend coverage.
-affiliateItems:
-- badge: Recommended Reading
-  title: Books on Platform Economics & Modern Food Business
-  subtitle: Understand how digital marketplaces and delivery algorithms reshape neighborhood
-    retail margins.
-  url: https://www.amazon.com/s?k=platform+economics+food+delivery+business
-  buttonText: Explore Books →
-affiliateDisclosure: 'Note: Further reading links may include affiliate links at no
-  extra cost to you.'
+heroAlt: Editorial evening street illustration of a glowing neighborhood Korean fried chicken storefront
+  with delivery scooter silhouette and curling receipt cost trends
+sourceNote: Independently written using public 2025–2026 South Korean small-business statistics, food-delivery
+  platform fee reports, and consumer trend coverage.
 draft: false
+noindex: true
 ---
 
 Walk through any residential neighborhood in Seoul after sunset and the aroma of crispy Korean fried chicken is never far away. Yet in 2025 and 2026, a puzzling paradox has taken hold across South Korea's iconic 'chimaek' (chicken and beer) economy: <strong>customers feel menu prices have climbed uncomfortably high, while shop owners say their take-home profits have shrunk to historic lows</strong>.

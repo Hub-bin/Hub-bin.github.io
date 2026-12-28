@@ -1,11 +1,9 @@
 ---
 lang: en
-title: 'Why East Asia Eats Fried Chicken and Strawberry Shortcake for Christmas: A
-  Global Table Comparison'
-description: While Europe and North America gather around roast turkey and fruitcake,
-  Christmas tables in Japan and South Korea feature roast chicken and white strawberry
-  shortcake. Explore the 1922 Fujiya cake and 1974 KFC origins alongside European
-  traditions.
+title: 'Why East Asia Eats Fried Chicken and Strawberry Shortcake for Christmas: A Global Table Comparison'
+description: While Europe and North America gather around roast turkey and fruitcake, Christmas tables
+  in Japan and South Korea feature roast chicken and white strawberry shortcake. Explore the 1922 Fujiya
+  cake and 1974 KFC origins alongside European traditions.
 pubDate: '2026-12-01T16:00:00+09:00'
 category: World & Culture
 tags:
@@ -16,21 +14,12 @@ tags:
 - HolidayTraditions
 translationSlug: christmas-chicken-strawberry-cake-world-table
 heroImage: /images/christmas-table-culture-hero.jpg
-heroAlt: Warm editorial illustration of a cozy winter Christmas dinner table with
-  roast chicken, strawberry shortcake, a glowing mini tree, and champagne by a snowy
-  window
-sourceNote: Written by cross-referencing culinary history archives on Japanese and
-  Korean Christmas food culture alongside traditional European holiday dishes.
-affiliateItems:
-- badge: Recommended Reading
-  title: Global Holiday Food & Culinary History Books
-  subtitle: Discover how trade, kitchen design, and marketing shaped festive dishes
-    around the world.
-  url: https://www.amazon.com/s?k=history+of+christmas+food+traditions
-  buttonText: Explore Books →
-affiliateDisclosure: 'Note: Further reading links may include affiliate links at no
-  extra cost to you.'
+heroAlt: Warm editorial illustration of a cozy winter Christmas dinner table with roast chicken, strawberry
+  shortcake, a glowing mini tree, and champagne by a snowy window
+sourceNote: Written by cross-referencing culinary history archives on Japanese and Korean Christmas food
+  culture alongside traditional European holiday dishes.
 draft: false
+noindex: true
 ---
 
 When December arrives across South Korea and Japan, department stores and neighborhood bakeries light up with a holiday pairing that often surprises visitors from the West: <strong>a whole roasted or fried chicken alongside a snowy white strawberry whipped-cream cake</strong>.

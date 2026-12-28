@@ -1,8 +1,8 @@
 ---
 lang: ko
 title: 실리콘 칩 대신 '살아있는 뇌세포'로 컴퓨터를 만들었다? 프린스턴대 바이오 컴퓨팅이 AI 전력 위기를 바꿀까
-description: 프린스턴대 연구진이 수만 개의 살아있는 뇌 신경세포(뉴런)와 초미세 3D 전극 메쉬를 결합해 전기 신호 패턴을 학습하는 생물학적
-  컴퓨팅 장치를 Nature Electronics에 공개했습니다. 실리콘 AI의 막대한 전력 소모를 해결할 열쇠가 될지 살펴봤습니다.
+description: 프린스턴대 연구진이 수만 개의 살아있는 뇌 신경세포(뉴런)와 초미세 3D 전극 메쉬를 결합해 전기 신호 패턴을 학습하는 생물학적 컴퓨팅 장치를 Nature Electronics에
+  공개했습니다. 실리콘 AI의 막대한 전력 소모를 해결할 열쇠가 될지 살펴봤습니다.
 pubDate: '2026-12-02T08:30:00+09:00'
 category: 과학·테크
 tags:
@@ -13,10 +13,9 @@ tags:
 - 신경공학
 translationSlug: princeton-living-brain-cell-biocomputer-ai-energy-2026
 heroImage: /images/bio-neurons-microscope.jpg
-heroAlt: '형광 현미경으로 관찰한 별 모양의 살아있는 신경세포(뉴런) 네트워크 (사진: Madalena Simões-Abade, CC BY-SA
-  4.0, Wikimedia Commons)'
-sourceNote: ScienceDaily의 2026년 11월 30일 보도를 바탕으로, 프린스턴대학교 연구진이 국제 학술지 Nature Electronics에
-  발표한 3D 생물학적 신경망-전자 결합 컴퓨팅 연구 내용을 교차 확인해 정리했습니다.
+heroAlt: '형광 현미경으로 관찰한 별 모양의 살아있는 신경세포(뉴런) 네트워크 (사진: Madalena Simões-Abade, CC BY-SA 4.0, Wikimedia Commons)'
+sourceNote: ScienceDaily의 2026년 11월 30일 보도를 바탕으로, 프린스턴대학교 연구진이 국제 학술지 Nature Electronics에 발표한 3D 생물학적
+  신경망-전자 결합 컴퓨팅 연구 내용을 교차 확인해 정리했습니다.
 affiliateItems:
 - badge: 추천 도서 · 뇌과학·인공지능
   title: 뇌과학과 차세대 뉴로모픽·바이오 AI 관련 도서 살펴보기
@@ -25,6 +24,7 @@ affiliateItems:
   buttonText: 관련 도서 보기 →
 affiliateDisclosure: '안내: 추천 링크는 추가 독서를 돕기 위한 링크이며, 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
 draft: false
+noindex: true
 ---
 
 오늘날 대형 인공지능(AI) 모델 하나를 학습시키고 운영하는 데는 소도시 하나가 쓸 법한 막대한 전력이 들어갑니다. 반면 인간의 뇌는 어떨까요? 수많은 언어·시각·운동 정보를 실시간으로 처리하면서도 <strong>작은 백열전구 하나에도 못 미치는 약 20와트(W)의 에너지</strong>만으로 하루 종일 작동합니다.

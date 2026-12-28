@@ -1,11 +1,10 @@
 ---
 lang: en
-title: Commodity DRAM Prices Rise for 8 Straight Months—How the AI HBM Boom Is Squeezing
-  PC and Smartphone Costs
-description: PC commodity DRAM (DDR4 8Gb) contract prices climbed for eight consecutive
-  months through November 2026 as chipmakers prioritized AI HBM and server DDR5. We
-  examine consumer device cost pressure alongside new cooling signals in NAND and
-  DRAM.
+title: Commodity DRAM Prices Rise for 8 Straight Months—How the AI HBM Boom Is Squeezing PC and Smartphone
+  Costs
+description: PC commodity DRAM (DDR4 8Gb) contract prices climbed for eight consecutive months through
+  November 2026 as chipmakers prioritized AI HBM and server DDR5. We examine consumer device cost pressure
+  alongside new cooling signals in NAND and DRAM.
 pubDate: '2026-12-05T17:50:00+09:00'
 category: Trends & Economy
 tags:
@@ -18,13 +17,13 @@ tags:
 - TechSupplyChain
 translationSlug: commodity-dram-price-8-months-rise-electronics-inflation-2026
 heroImage: /images/wk-dram-stick.jpg
-heroAlt: 'Consumer DDR4 DRAM memory stick used in desktop PCs (Photo: Zicawei, CC
-  BY-SA 4.0)'
-sourceNote: Cross-checked from December 2026 DRAMeXchange and TrendForce monthly contract
-  price reports and Korean business press coverage.
-affiliateDisclosure: 'Note: This article is an independent semiconductor market analysis
-  for informational purposes only and is not investment advice.'
+heroAlt: 'Consumer DDR4 DRAM memory stick used in desktop PCs (Photo: Zicawei, CC BY-SA 4.0)'
+sourceNote: Cross-checked from December 2026 DRAMeXchange and TrendForce monthly contract price reports
+  and Korean business press coverage.
+affiliateDisclosure: 'Note: This article is an independent semiconductor market analysis for informational
+  purposes only and is not investment advice.'
 draft: false
+noindex: true
 ---
 
 Anyone shopping for a new laptop, budget smartphone, or PC memory upgrade in late 2026 has likely noticed stubbornly high price tags. Behind the sticker shock lies an unusual supply-chain squeeze: <strong>commodity PC DRAM (DDR4 8Gb) contract prices have climbed for eight consecutive months from April through November 2026</strong>, hovering near historic peaks.

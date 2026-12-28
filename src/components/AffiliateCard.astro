@@ -1,5 +1,5 @@
 ---
-import { AFFILIATE_CARDS_ENABLED, AMAZON_ASSOCIATES_TAG } from '../lib/site';
+import { AFFILIATE_CARDS_ENABLED } from '../lib/site';
 
 interface AffiliateItem {
   title: string;
@@ -17,45 +17,20 @@ interface Props {
 
 const { items = [], lang = 'ko', disclosure } = Astro.props;
 
-function decorateAffiliateUrl(rawUrl: string): string {
-  if (!AMAZON_ASSOCIATES_TAG) return rawUrl;
-  try {
-    const parsed = new URL(rawUrl);
-    if (/(^|\.)amazon\.(com|co\.uk|ca|de|co\.jp)$/i.test(parsed.hostname)) {
-      if (!parsed.searchParams.has('tag')) {
-        parsed.searchParams.set('tag', AMAZON_ASSOCIATES_TAG);
-      }
-      return parsed.toString();
-    }
-  } catch {
-    return rawUrl;
-  }
-  return rawUrl;
-}
-
-const resolvedItems = items.map((item) => ({
-  ...item,
-  url: decorateAffiliateUrl(item.url),
-}));
-
+// Amazon Associates 링크는 운영 정책상 제외
+const resolvedItems = items.filter((item) => !/(^|\.)amazon\./i.test(item.url));
 const hasCoupangLink = resolvedItems.some((item) => /coupang\.com/i.test(item.url));
-const hasAmazonAffiliateLink =
-  Boolean(AMAZON_ASSOCIATES_TAG) &&
-  resolvedItems.some((item) => /amazon\./i.test(item.url));
 
-// 쿠팡 파트너스 및 아마존 어소시에이트 약관상 필수 표기 문구 자동 적용
+// 공정위 2024.12 개정 추천·보증 심사지침에 맞춰 조건부 표현 대신 명확한 대가성 고지 사용
 let resolvedDisclosure = disclosure;
 if (hasCoupangLink) {
   resolvedDisclosure =
     '이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.';
-} else if (hasAmazonAffiliateLink && lang === 'en') {
-  resolvedDisclosure =
-    'As an Amazon Associate I earn from qualifying purchases.';
 } else if (!resolvedDisclosure) {
   resolvedDisclosure =
     lang === 'en'
-      ? 'Disclosure: Some links above may be affiliate links. We may earn a small commission at no extra cost to you.'
-      : '고지: 위 추천 링크에는 제휴 링크가 포함될 수 있으며, 이에 따른 일정액의 수수료를 제공받을 수 있습니다.';
+      ? 'Disclosure: The recommendations below include affiliate links. We earn a commission on qualifying purchases at no extra cost to you.'
+      : '경제적 이해관계 고지: 아래 추천 링크에는 제휴 링크가 포함되어 있으며, 이를 통한 구매 시 일정액의 수수료를 제공받습니다.';
 }
 ---
 
@@ -67,6 +42,9 @@ if (hasCoupangLink) {
     <div class="affiliate-heading">
       {lang === 'en' ? 'Further Reading & Recommended Picks' : '함께 살펴보면 좋은 도서 · 추천 아이템'}
     </div>
+    <p class="affiliate-disclosure" style="margin: 0 0 0.85rem; font-weight: 500;">
+      {resolvedDisclosure}
+    </p>
     <div class="affiliate-grid">
       {resolvedItems.map((item) => (
         <a
@@ -86,6 +64,5 @@ if (hasCoupangLink) {
         </a>
       ))}
     </div>
-    <p class="affiliate-disclosure">{resolvedDisclosure}</p>
   </aside>
 )}

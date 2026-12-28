@@ -1,11 +1,10 @@
 ---
 lang: en
-title: 'The True Story of Dindim: Why a Rescued Magellanic Penguin Swam Thousands
-  of Miles Back to a Brazilian Fisherman Every Year'
-description: In 2011, retired bricklayer and fisherman João Pereira de Souza rescued
-  an oil-soaked Magellanic penguin named Dindim off Rio de Janeiro. For years afterward,
-  the wild bird swam back across the Atlantic to visit him. Here is the real story
-  and the science behind it.
+title: 'The True Story of Dindim: Why a Rescued Magellanic Penguin Swam Thousands of Miles Back to a Brazilian
+  Fisherman Every Year'
+description: In 2011, retired bricklayer and fisherman João Pereira de Souza rescued an oil-soaked Magellanic
+  penguin named Dindim off Rio de Janeiro. For years afterward, the wild bird swam back across the Atlantic
+  to visit him. Here is the real story and the science behind it.
 pubDate: '2026-12-03T07:00:00+09:00'
 category: Human Stories
 tags:
@@ -16,21 +15,12 @@ tags:
 - Brazil
 translationSlug: dindim-magellanic-penguin-swims-8000km-brazil-fisherman-true-story
 heroImage: /images/dindim-magellanic-penguin.jpg
-heroAlt: 'Wild Magellanic penguin (Spheniscus magellanicus) standing along a South
-  American shoreline (Photo: Charles J. Sharp, CC BY-SA 4.0, Wikimedia Commons)'
-sourceNote: Inspired by renewed online interest in Dindim's story and cross-checked
-  against CNN, CBC, Brazilian local reports from Ilha Grande, and field observations
-  by biologist João Paulo Krajewski.
-affiliateItems:
-- badge: Recommended Reading
-  title: Books on Wildlife Rescues, Penguins & Animal Behavior
-  subtitle: Discover true stories and scientific studies exploring animal memory,
-    migration, and human-wildlife bonds.
-  url: https://www.amazon.com/s?k=true+stories+animal+behavior+penguins+wildlife+migration+books
-  buttonText: Explore Books →
-affiliateDisclosure: 'Note: Further reading links may include affiliate links at no
-  extra cost to you.'
+heroAlt: 'Wild Magellanic penguin (Spheniscus magellanicus) standing along a South American shoreline
+  (Photo: Charles J. Sharp, CC BY-SA 4.0, Wikimedia Commons)'
+sourceNote: Inspired by renewed online interest in Dindim's story and cross-checked against CNN, CBC,
+  Brazilian local reports from Ilha Grande, and field observations by biologist João Paulo Krajewski.
 draft: false
+noindex: true
 ---
 
 If you rescued a dying seabird from a coastal oil spill and released it back into the Atlantic Ocean, you would never expect to see it again. Yet on a quiet island off Rio de Janeiro, Brazil, that exact miracle repeated itself year after year—turning retired bricklayer and part-time fisherman **João Pereira de Souza** and a wild Magellanic penguin named **Dindim** into one of the world's most beloved true stories (even inspiring the 2024 film *My Penguin Friend*).

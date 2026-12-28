@@ -1,10 +1,10 @@
 ---
 lang: en
-title: Facing Extinction, the World's Largest Sea Turtle Makes a Surprising 1,000-Mile
-  Move South to Cooler Ecuador Beaches
-description: After eastern Pacific leatherback populations plunged over 90% since
-  the 1980s, scientists documented record nesting 1,000+ miles south along cooler
-  beaches in Ecuador—revealing an unexpected capacity for climate adaptation.
+title: Facing Extinction, the World's Largest Sea Turtle Makes a Surprising 1,000-Mile Move South to Cooler
+  Ecuador Beaches
+description: After eastern Pacific leatherback populations plunged over 90% since the 1980s, scientists
+  documented record nesting 1,000+ miles south along cooler beaches in Ecuador—revealing an unexpected
+  capacity for climate adaptation.
 pubDate: '2026-12-06T18:00:00+09:00'
 category: World & Culture
 tags:
@@ -17,13 +17,14 @@ tags:
 - Wildlife
 translationSlug: leatherback-sea-turtle-ecuador-nesting-climate-adaptation-2026
 heroImage: /images/wk-turt-leather.png
-heroAlt: 'Leatherback sea turtle (Dermochelys coriacea), the largest living sea turtle
-  species on Earth (Photo: ARC CoE CABAH, CC BY-SA 4.0)'
-sourceNote: Cross-checked from Simon Fraser University (SFU) marine biology research
-  coverage, ScienceDaily, Oceanographic Magazine, and NOAA species records.
-affiliateDisclosure: 'Note: This article is an independent wildlife and environmental
-  science report based on published research coverage.'
+heroAlt: 'Leatherback sea turtle (Dermochelys coriacea), the largest living sea turtle species on Earth
+  (Photo: ARC CoE CABAH, CC BY-SA 4.0)'
+sourceNote: Cross-checked from Simon Fraser University (SFU) marine biology research coverage, ScienceDaily,
+  Oceanographic Magazine, and NOAA species records.
+affiliateDisclosure: 'Note: This article is an independent wildlife and environmental science report based
+  on published research coverage.'
 draft: false
+noindex: true
 ---
 
 Weighing over half a metric ton and measuring up to two meters long, the <strong>leatherback sea turtle (*Dermochelys coriacea*)</strong> is the largest sea turtle on Earth—an ancient oceanic voyager whose lineage survived the extinction of the dinosaurs. Yet the eastern Pacific population has endured a devastating collapse, **plummeting more than 90% since the 1980s** and prompting grim projections of regional extinction within decades.

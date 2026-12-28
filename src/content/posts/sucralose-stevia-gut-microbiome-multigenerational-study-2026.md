@@ -1,8 +1,8 @@
 ---
 lang: ko
 title: '''제로 칼로리''라 마음껏 마셨는데 2세대까지 영향? — 수크랄로스·스테비아 장내 미생물 연구의 진실과 한계'
-description: 국제 학술지 Frontiers in Nutrition에 발표된 칠레대 동물실험에서 수크랄로스와 스테비아가 장내 미생물·단쇄지방산·염증
-  유전자에 미친 변화가 2세대까지 이어졌습니다. 수크랄로스 vs 스테비아 차이와 동물실험 해석 시 반드시 알아야 할 한계를 정리했습니다.
+description: 국제 학술지 Frontiers in Nutrition에 발표된 칠레대 동물실험에서 수크랄로스와 스테비아가 장내 미생물·단쇄지방산·염증 유전자에 미친 변화가 2세대까지
+  이어졌습니다. 수크랄로스 vs 스테비아 차이와 동물실험 해석 시 반드시 알아야 할 한계를 정리했습니다.
 pubDate: '2026-12-09T07:20:00+09:00'
 category: 지식·상식
 tags:
@@ -16,19 +16,20 @@ tags:
 translationSlug: sucralose-stevia-gut-microbiome-multigenerational-study-2026
 heroImage: /images/wed-swt-soda.jpg
 heroAlt: '얼음이 담긴 탄산음료 유리잔 모습 (사진: pic_p_ter, Public domain)'
-sourceNote: 국제 영양학 학술지 Frontiers in Nutrition 게재 논문(칠레대 프란시스카 콘차 셀루메 연구팀) 및 사이언스데일리·더
-  사이언티스트·뉴트리션인사이트 보도를 교차 확인해 재구성했습니다.
+sourceNote: 국제 영양학 학술지 Frontiers in Nutrition 게재 논문(칠레대 프란시스카 콘차 셀루메 연구팀) 및 사이언스데일리·더 사이언티스트·뉴트리션인사이트
+  보도를 교차 확인해 재구성했습니다.
 affiliateItems:
 - badge: 추천 도서 · 영양학·장내 미생물
   title: 장내 마이크로바이옴과 혈당·식습관 과학 도서 살펴보기
   subtitle: 대체감미료, 장내 세균 생태계, 인슐린 대사의 관계를 쉽게 풀어낸 건강 교양서 검색
   url: https://www.yes24.com/Product/Search?domain=ALL&query=%EC%9E%A5%EB%82%B4+%EB%AF%B8%EC%83%9D%EB%AC%BC+%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%9C%EB%B0%94%EC%9D%B4%EC%98%B4+%ED%98%88%EB%8B%B9
   buttonText: 관련 도서 보기 →
-affiliateDisclosure: '안내: 본 글은 학술지 발표 동물실험 연구를 바탕으로 작성된 건강·영양 교양 콘텐츠이며 개인의 의학적 진단이나
-  식이 처방을 대체하지 않습니다. 추천 링크는 추가 독서를 돕기 위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
+affiliateDisclosure: '안내: 본 글은 학술지 발표 동물실험 연구를 바탕으로 작성된 건강·영양 교양 콘텐츠이며 개인의 의학적 진단이나 식이 처방을 대체하지 않습니다.
+  추천 링크는 추가 독서를 돕기 위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
 recommendedTool: calerie-diet
 xShare: true
 draft: false
+noindex: true
 ---
 
 설탕 대신 제로 콜라, 제로 아이스티, 스테비아 커피를 고르는 습관은 이제 한국과 전 세계 어디서나 흔한 일상이 됐습니다. 칼로리가 '0'이고 혈당을 직접 올리지 않으니 우리 몸을 아무 흔적 없이 통과할 것이라는 믿음 덕분이죠. 그런데 <strong>"제로 감미료는 몸에 아무 영향도 남기지 않는다"는 오랜 통념에 정면으로 물음표를 던지는 연구</strong>가 학계에서 주목받고 있습니다.

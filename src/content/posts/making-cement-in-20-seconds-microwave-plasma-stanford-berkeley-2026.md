@@ -1,8 +1,8 @@
 ---
 lang: ko
 title: 거대한 전자레인지로 단 20초 만에 시멘트를 굽는다? 탄소 배출 90% 줄이는 스탠퍼드·UC버클리의 플라스마 혁신
-description: 전 세계 탄소 배출의 약 8%를 차지하는 200년 된 시멘트 제조 공정을 바꿀 기술이 등장했습니다. 스탠퍼드대와 UC버클리
-  연구진이 탄소섬유와 마이크로파 플라스마로 2,400℃를 구현해 단 20초 만에 시멘트를 만들고 폐콘크리트까지 재활용하는 데 성공했습니다.
+description: 전 세계 탄소 배출의 약 8%를 차지하는 200년 된 시멘트 제조 공정을 바꿀 기술이 등장했습니다. 스탠퍼드대와 UC버클리 연구진이 탄소섬유와 마이크로파 플라스마로
+  2,400℃를 구현해 단 20초 만에 시멘트를 만들고 폐콘크리트까지 재활용하는 데 성공했습니다.
 pubDate: '2026-12-02T14:42:00+09:00'
 category: 과학·테크
 tags:
@@ -13,10 +13,9 @@ tags:
 - 폐콘크리트재활용
 translationSlug: making-cement-in-20-seconds-microwave-plasma-stanford-berkeley-2026
 heroImage: /images/cement-kiln-plant.jpg
-heroAlt: '거대한 회전 가마와 사일로가 들어선 전통적인 대규모 시멘트 제조 공장 전경 (사진: Kotivalo, CC BY-SA 4.0, Wikimedia
-  Commons)'
-sourceNote: Ars Technica의 2026년 12월 1일 보도를 바탕으로, 스탠퍼드대학교(이 추이 교수)와 UC버클리(파올로 몬테이로
-  교수) 공동 연구진의 마이크로파 플라스마 시멘트 제조 및 콘크리트 재활용 연구 내용을 교차 확인해 정리했습니다.
+heroAlt: '거대한 회전 가마와 사일로가 들어선 전통적인 대규모 시멘트 제조 공장 전경 (사진: Kotivalo, CC BY-SA 4.0, Wikimedia Commons)'
+sourceNote: Ars Technica의 2026년 12월 1일 보도를 바탕으로, 스탠퍼드대학교(이 추이 교수)와 UC버클리(파올로 몬테이로 교수) 공동 연구진의 마이크로파 플라스마
+  시멘트 제조 및 콘크리트 재활용 연구 내용을 교차 확인해 정리했습니다.
 affiliateItems:
 - badge: 추천 도서 · 기후테크·신소재
   title: 탄소중립 산업 혁신과 친환경 건축·기후테크 도서 살펴보기
@@ -25,6 +24,7 @@ affiliateItems:
   buttonText: 관련 도서 보기 →
 affiliateDisclosure: '안내: 추천 링크는 추가 독서를 돕기 위한 링크이며, 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
 draft: false
+noindex: true
 ---
 
 인류가 물 다음으로 가장 많이 소비하는 물질이 무엇인지 아시나요? 바로 <strong>콘크리트</strong>, 그리고 그 핵심 원료인 <strong>시멘트</strong>입니다. 현대 도시의 도로·아파트·다리·댐을 지탱하는 포틀랜드 시멘트 제조 공정은 놀랍게도 <strong>지난 200년 동안 큰 틀이 거의 바뀌지 않았습니다.</strong>

@@ -1,10 +1,10 @@
 ---
 lang: en
-title: 'Samsung''s Biggest Acquisition Ever: Inside the $14.46 Billion Cash Deal for
-  U.S. AI Data Center Cooling Giant Modexus'
-description: Samsung Electronics is buying 110-year-old U.S. thermal management leader
-  Modexus Solutions for $14.46 billion (~19 trillion won)—nearly double its 2017 Harman
-  deal—to capture booming AI data center cooling demand.
+title: 'Samsung''s Biggest Acquisition Ever: Inside the $14.46 Billion Cash Deal for U.S. AI Data Center
+  Cooling Giant Modexus'
+description: Samsung Electronics is buying 110-year-old U.S. thermal management leader Modexus Solutions
+  for $14.46 billion (~19 trillion won)—nearly double its 2017 Harman deal—to capture booming AI data
+  center cooling demand.
 pubDate: '2026-12-10T07:30:00+09:00'
 category: Trends & Economy
 tags:
@@ -17,14 +17,13 @@ tags:
 - LiquidCooling
 translationSlug: samsung-acquires-us-modexus-19-trillion-won-ai-datacenter-cooling-2026
 heroImage: /images/thu-sam-hq.jpg
-heroAlt: 'Samsung Electronics headquarters complex in Suwon, South Korea (Photo: hyolee2,
-  CC BY-SA 4.0)'
-sourceNote: Cross-checked from Samsung Electronics' December 2026 official acquisition
-  announcement and Korean financial press coverage (Maeil Business Newspaper, Hankyung,
-  Chosun Ilbo, Yonhap Infomax).
-affiliateDisclosure: 'Note: This article is an independent technology and industrial
-  M&A analysis for informational purposes only and is not investment advice.'
+heroAlt: 'Samsung Electronics headquarters complex in Suwon, South Korea (Photo: hyolee2, CC BY-SA 4.0)'
+sourceNote: Cross-checked from Samsung Electronics' December 2026 official acquisition announcement and
+  Korean financial press coverage (Maeil Business Newspaper, Hankyung, Chosun Ilbo, Yonhap Infomax).
+affiliateDisclosure: 'Note: This article is an independent technology and industrial M&A analysis for
+  informational purposes only and is not investment advice.'
 draft: false
+noindex: true
 ---
 
 For nearly a decade after its $8 billion purchase of automotive electronics firm Harman in 2017, investors wondered when **Samsung Electronics** would finally deploy its massive cash war chest on another transformative acquisition. Now they have their answer—and it sits right at the hottest physical bottleneck of the artificial intelligence boom.

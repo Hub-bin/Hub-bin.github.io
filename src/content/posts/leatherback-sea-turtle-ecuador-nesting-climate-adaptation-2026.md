@@ -1,8 +1,8 @@
 ---
 lang: ko
 title: 개체 수 90% 급감한 '지구 최대 바다거북'의 반전 생존 전략 — 열대 해변 버리고 1,600km 남쪽 에콰도르로 향한 장수거북
-description: 1980년대 이후 90% 이상 급감하며 멸종 위기에 몰렸던 동태평양 장수거북(Leatherback)이 뜨거운 멕시코·코스타리카
-  해변 대신 1,600km 남쪽 서늘한 에콰도르 해안에서 기록적인 산란에 성공하고 있습니다. 기후 변화 속 자연의 놀라운 적응 이야기를 전합니다.
+description: 1980년대 이후 90% 이상 급감하며 멸종 위기에 몰렸던 동태평양 장수거북(Leatherback)이 뜨거운 멕시코·코스타리카 해변 대신 1,600km 남쪽 서늘한
+  에콰도르 해안에서 기록적인 산란에 성공하고 있습니다. 기후 변화 속 자연의 놀라운 적응 이야기를 전합니다.
 pubDate: '2026-12-06T18:00:00+09:00'
 category: 세계·문화
 tags:
@@ -15,20 +15,19 @@ tags:
 - 자연다큐
 translationSlug: leatherback-sea-turtle-ecuador-nesting-climate-adaptation-2026
 heroImage: /images/wk-turt-leather.png
-heroAlt: '지구상에서 가장 큰 바다거북 종인 장수거북(Dermochelys coriacea)의 특징적인 등껍질과 지느러미 (사진: ARC CoE
-  CABAH, CC BY-SA 4.0)'
-sourceNote: 캐나다 사이먼 프레이저 대학(SFU) 해양생물학 연구팀 발표 및 사이언스데일리·오셔노그래픽 매거진·NOAA 자료를 교차 확인해
-  재구성했습니다.
+heroAlt: '지구상에서 가장 큰 바다거북 종인 장수거북(Dermochelys coriacea)의 특징적인 등껍질과 지느러미 (사진: ARC CoE CABAH, CC BY-SA 4.0)'
+sourceNote: 캐나다 사이먼 프레이저 대학(SFU) 해양생물학 연구팀 발표 및 사이언스데일리·오셔노그래픽 매거진·NOAA 자료를 교차 확인해 재구성했습니다.
 affiliateItems:
 - badge: 추천 도서 · 해양생태·자연과학
   title: 바다거북과 해양 생태계·기후 변화 교양 도서 살펴보기
   subtitle: 멸종 위기 해양 생물의 대양 횡단과 자연의 진화적 적응을 다룬 생태 교양서 검색
   url: https://www.yes24.com/Product/Search?domain=ALL&query=%EB%B0%94%EB%8B%A4%EA%B1%B0%EB%B6%81+%ED%95%B4%EC%96%91+%EC%83%9D%ED%83%9C%EA%B3%84+%EA%B8%B0%ED%9B%84%EB%B3%80%ED%99%94
   buttonText: 관련 도서 보기 →
-affiliateDisclosure: '안내: 본 글은 공개된 해양생물학 학술 연구 보도를 바탕으로 작성된 환경·자연 교양 콘텐츠입니다. 추천 링크는
-  추가 독서를 돕기 위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
+affiliateDisclosure: '안내: 본 글은 공개된 해양생물학 학술 연구 보도를 바탕으로 작성된 환경·자연 교양 콘텐츠입니다. 추천 링크는 추가 독서를 돕기 위한 링크이며
+  추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
 xShare: true
 draft: false
+noindex: true
 ---
 
 몸길이 최대 2m, 몸무게 500~700kg을 훌쩍 넘기는 지구상에서 가장 거대한 파충류 중 하나이자 공룡 시대부터 대양을 지켜온 살아있는 화석, <strong>장수거북(Leatherback sea turtle)</strong>. 특히 동태평양에 서식하는 장수거북 개체군은 <strong>1980년대 이후 무려 90% 이상 급감</strong>하며 학계에서 "수십 년 안에 지역적 멸종을 피하기 어려울 것"이라는 비관적 선고까지 받아 왔습니다.

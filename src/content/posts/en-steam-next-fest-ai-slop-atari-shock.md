@@ -1,10 +1,9 @@
 ---
 lang: en
-title: Valve's Steam Next Fest Overhaul and the 'Second Atari Shock' Debate in Indie
-  Gaming
-description: After an influx of over 8,000 demos and AI-generated shovelware swamped
-  October's showcase, Valve canceled February 2027's Steam Next Fest for a major overhaul.
-  Here is why gamers are comparing it to the 1983 Atari Shock.
+title: Valve's Steam Next Fest Overhaul and the 'Second Atari Shock' Debate in Indie Gaming
+description: After an influx of over 8,000 demos and AI-generated shovelware swamped October's showcase,
+  Valve canceled February 2027's Steam Next Fest for a major overhaul. Here is why gamers are comparing
+  it to the 1983 Atari Shock.
 pubDate: '2026-12-01T14:50:00+09:00'
 category: Trends & Economy
 tags:
@@ -15,21 +14,12 @@ tags:
 - GamingIndustry
 translationSlug: steam-next-fest-ai-slop-atari-shock
 heroImage: /images/steam-next-fest-ai-slop-atari-shock.jpg
-heroAlt: Editorial illustration of a single handcrafted glowing indie game cartridge
-  standing out amid a wave of identical mass-produced game boxes
-sourceNote: Independently fact-checked and written using public announcements and
-  international gaming media reports (IGN, PC Gamer, GamesRadar) alongside video game
-  industry history.
-affiliateItems:
-- badge: Recommended Reading
-  title: Books on Video Game History & Indie Game Design
-  subtitle: Explore behind-the-scenes stories of the 1983 console crash, Nintendo's
-    revival, and modern indie development.
-  url: https://www.amazon.com/s?k=Blood+Sweat+and+Pixels+video+game+history
-  buttonText: Browse Books →
-affiliateDisclosure: 'Note: Further reading links may include affiliate links at no
-  extra cost to you.'
+heroAlt: Editorial illustration of a single handcrafted glowing indie game cartridge standing out amid
+  a wave of identical mass-produced game boxes
+sourceNote: Independently fact-checked and written using public announcements and international gaming
+  media reports (IGN, PC Gamer, GamesRadar) alongside video game industry history.
 draft: false
+noindex: true
 ---
 
 Across global gaming forums and developer circles, a heavy historical phrase has been resurfacing with growing urgency: <strong>the 'Second Atari Shock.'</strong> The trigger is Valve's decision to <strong>cancel the February 2027 edition of Steam Next Fest</strong>—arguably the single most important discovery showcase for independent PC games—to undertake a sweeping structural overhaul.

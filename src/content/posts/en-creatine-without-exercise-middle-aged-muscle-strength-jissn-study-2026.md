@@ -1,11 +1,10 @@
 ---
 lang: en
-title: Can Creatine Build Muscle and Strength Without Exercise? Inside Texas A&M's
-  12-Week Study—and the DXA Water Caveat
-description: A 12-week Texas A&M University trial published in JISSN found that sedentary
-  adults aged 45–65 taking creatine gained ~2.4 lbs of lean tissue and measurable
-  strength without structured workouts. Here is the biochemistry, the intracellular
-  water caveat, and practical dosing guidance.
+title: Can Creatine Build Muscle and Strength Without Exercise? Inside Texas A&M's 12-Week Study—and the
+  DXA Water Caveat
+description: A 12-week Texas A&M University trial published in JISSN found that sedentary adults aged
+  45–65 taking creatine gained ~2.4 lbs of lean tissue and measurable strength without structured workouts.
+  Here is the biochemistry, the intracellular water caveat, and practical dosing guidance.
 pubDate: '2026-12-14T07:45:00+09:00'
 category: Knowledge
 tags:
@@ -16,16 +15,16 @@ tags:
 - StrengthTraining
 translationSlug: creatine-without-exercise-middle-aged-muscle-strength-jissn-study-2026
 heroImage: /images/mon2-crea-powder.jpg
-heroAlt: 'Creatine monohydrate, one of the most extensively researched dietary supplements
-  in sports nutrition (Photo: Lauramontserrat, CC0)'
-sourceNote: Cross-checked from the 12-week clinical trial led by Dr. Richard Kreider
-  at Texas A&M University published in the Journal of the International Society of
-  Sports Nutrition (JISSN) and ScienceDaily coverage (December 2026).
+heroAlt: 'Creatine monohydrate, one of the most extensively researched dietary supplements in sports nutrition
+  (Photo: Lauramontserrat, CC0)'
+sourceNote: Cross-checked from the 12-week clinical trial led by Dr. Richard Kreider at Texas A&M University
+  published in the Journal of the International Society of Sports Nutrition (JISSN) and ScienceDaily coverage
+  (December 2026).
 recommendedTool: calerie-diet
 draft: false
 ---
 
-For decades, **creatine monohydrate** lived squarely inside weight rooms—widely regarded as a supplement that only paid off if you were lifting heavy barbells five days a week. A 12-week clinical trial from <strong>Texas A&M University</strong>, led by veteran sports-nutrition researcher **Dr. Richard Kreider** and published in the <strong>*Journal of the International Society of Sports Nutrition (JISSN)</strong>*, challenges that narrow view.
+For decades, **creatine monohydrate** lived squarely inside weight rooms—widely regarded as a supplement that only paid off if you were lifting heavy barbells five days a week. A 12-week clinical trial from <strong>Texas A&M University</strong>, led by veteran sports-nutrition researcher **Dr. Richard Kreider** and published in the <strong><em>Journal of the International Society of Sports Nutrition (JISSN)</em></strong>, challenges that narrow view.
 
 Studying healthy, sedentary adults aged <strong>45 to 65</strong>, the researchers found that participants taking creatine <strong>gained an average of 2.4 pounds of lean tissue and improved real-world muscular strength and endurance—even without following a structured exercise program</strong>. Before anyone cancels a gym membership, however, understanding the exact numbers, the biochemistry of cellular hydration, and how DXA scans classify "lean tissue" is essential.
 

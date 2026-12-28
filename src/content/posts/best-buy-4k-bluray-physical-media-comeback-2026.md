@@ -1,8 +1,8 @@
 ---
 lang: ko
 title: OTT 전성시대에 블루레이가 매장으로 돌아왔다? 베스트바이의 유턴으로 본 '실물 미디어' 역주행 이유
-description: 2024년 실물 영화 디스크 판매 중단을 선언했던 미국 최대 가전 유통사 베스트바이가 2026년 11월 4K UHD 블루레이를
-  대부분 매장에 다시 들였습니다. 스트리밍 피로감과 소장 가치, 압도적 화질 차이가 만든 실물 미디어 역주행 현상을 정리했습니다.
+description: 2024년 실물 영화 디스크 판매 중단을 선언했던 미국 최대 가전 유통사 베스트바이가 2026년 11월 4K UHD 블루레이를 대부분 매장에 다시 들였습니다.
+  스트리밍 피로감과 소장 가치, 압도적 화질 차이가 만든 실물 미디어 역주행 현상을 정리했습니다.
 pubDate: '2026-12-02T07:50:00+09:00'
 category: 세계·문화
 tags:
@@ -13,10 +13,9 @@ tags:
 - 영화수집
 translationSlug: best-buy-4k-bluray-physical-media-comeback-2026
 heroImage: /images/bluray-disc-stack.jpg
-heroAlt: '4K Ultra HD 블루레이 광학 디스크와 홈시어터 재생 장치 (사진: Danino2200, CC BY-SA 4.0, Wikimedia
-  Commons)'
-sourceNote: Ars Technica의 베스트바이 블루레이 매장 복귀 보도를 바탕으로, 베스트바이 2026년 11월 실적 발표 내용과 글로벌
-  4K UHD 실물 미디어 시장 동향을 교차 확인해 정리했습니다.
+heroAlt: '4K Ultra HD 블루레이 광학 디스크와 홈시어터 재생 장치 (사진: Danino2200, CC BY-SA 4.0, Wikimedia Commons)'
+sourceNote: Ars Technica의 베스트바이 블루레이 매장 복귀 보도를 바탕으로, 베스트바이 2026년 11월 실적 발표 내용과 글로벌 4K UHD 실물 미디어 시장 동향을
+  교차 확인해 정리했습니다.
 affiliateItems:
 - badge: 추천 도서 · 영화·미디어
   title: 영화 감상과 홈시어터·미디어 컬렉션 관련 도서 살펴보기
@@ -25,6 +24,7 @@ affiliateItems:
   buttonText: 관련 도서 보기 →
 affiliateDisclosure: '안내: 추천 링크는 추가 독서를 돕기 위한 링크이며, 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
 draft: false
+noindex: true
 ---
 
 불과 2년 전인 2024년, 미국 최대 가전 유통업체 <strong>베스트바이(Best Buy)</strong>가 전국 오프라인 매장에서 DVD와 블루레이 디스크를 완전히 철수하겠다고 발표했을 때 많은 사람들은 <strong>'실물 영화 매체의 종말'</strong>이 공식화됐다고 여겼습니다. 넷플릭스·디즈니플러스·애플TV 등 OTT 구독만으로 수만 편의 영화를 즉시 보는 시대에 플라스틱 원반을 사 모을 이유가 없어 보였기 때문입니다.

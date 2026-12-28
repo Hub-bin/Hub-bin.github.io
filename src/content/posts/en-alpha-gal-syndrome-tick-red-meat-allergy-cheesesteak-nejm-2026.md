@@ -1,10 +1,10 @@
 ---
 lang: en
-title: 'A Fatal Cheesesteak Six Hours Later: What a New NEJM Case Reveals About Tick-Linked
-  Alpha-Gal Red Meat Allergy'
-description: A New England Journal of Medicine case study documents a Missouri man's
-  fatal delayed anaphylaxis six hours after eating a cheesesteak—highlighting how
-  tick-induced alpha-gal syndrome (AGS) can masquerade as overnight stomach illness.
+title: 'A Fatal Cheesesteak Six Hours Later: What a New NEJM Case Reveals About Tick-Linked Alpha-Gal
+  Red Meat Allergy'
+description: A New England Journal of Medicine case study documents a Missouri man's fatal delayed anaphylaxis
+  six hours after eating a cheesesteak—highlighting how tick-induced alpha-gal syndrome (AGS) can masquerade
+  as overnight stomach illness.
 pubDate: '2026-12-06T17:50:00+09:00'
 category: Knowledge
 tags:
@@ -17,13 +17,14 @@ tags:
 - PublicHealth
 translationSlug: alpha-gal-syndrome-tick-red-meat-allergy-cheesesteak-nejm-2026
 heroImage: /images/wk-tick-lone.jpg
-heroAlt: 'Female Lone Star tick (Amblyomma americanum), the primary North American
-  vector of alpha-gal syndrome (Photo: Benjamin Smith, CC BY 2.0)'
-sourceNote: Cross-checked from a New England Journal of Medicine (NEJM) case study
-  and coverage from Ars Technica, MedPage Today, and CIDRAP (University of Minnesota).
-affiliateDisclosure: 'Note: This article is an educational health explainer summarizing
-  a published medical case report and does not replace professional medical advice.'
+heroAlt: 'Female Lone Star tick (Amblyomma americanum), the primary North American vector of alpha-gal
+  syndrome (Photo: Benjamin Smith, CC BY 2.0)'
+sourceNote: Cross-checked from a New England Journal of Medicine (NEJM) case study and coverage from Ars
+  Technica, MedPage Today, and CIDRAP (University of Minnesota).
+affiliateDisclosure: 'Note: This article is an educational health explainer summarizing a published medical
+  case report and does not replace professional medical advice.'
 draft: false
+noindex: true
 ---
 
 Most people think of severe food allergies as instant emergencies—a child bites into a peanut and breaks into hives within minutes. Yet a sobering case study published in the *New England Journal of Medicine* (NEJM) illustrates how a bizarre, tick-triggered red-meat allergy can strike silently in the middle of the night, hours after dinner.

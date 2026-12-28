@@ -1,8 +1,8 @@
 ---
 lang: ko
 title: 수심 6,148m 심해에서 화산이 '폭발'했다? — 마리아나 해구서 로봇 잠수정이 밝혀낸 지구 최심부 화산의 비밀
-description: 원격조종잠수정(ROV) 제이슨·메데아가 지구에서 가장 깊은 마리아나 해구(챌린저 딥 인근) 수심 6,148m에서 인류 관측
-  사상 가장 깊은 폭발적 해저 화산의 증거(화산쇄설암)를 발견했습니다. 엄청난 수압을 뚫은 심해 분출의 비밀을 정리했습니다.
+description: 원격조종잠수정(ROV) 제이슨·메데아가 지구에서 가장 깊은 마리아나 해구(챌린저 딥 인근) 수심 6,148m에서 인류 관측 사상 가장 깊은 폭발적 해저 화산의
+  증거(화산쇄설암)를 발견했습니다. 엄청난 수압을 뚫은 심해 분출의 비밀을 정리했습니다.
 pubDate: '2026-12-12T09:00:00+09:00'
 category: 과학·테크
 tags:
@@ -16,18 +16,18 @@ tags:
 translationSlug: robot-submarine-discovers-deepest-explosive-volcano-mariana-trench-2026
 heroImage: /images/wk2-mar-rov.jpg
 heroAlt: '심해 지질 탐사에 투입되는 원격조종잠수정(ROV) 제이슨 관제 설비 (사진: Wünderbrot, CC BY-SA 4.0)'
-sourceNote: 국제 지구과학 학술지 Frontiers in Earth Science 게재 논문 및 사이언스데일리(ScienceDaily)·사이테크데일리
-  보도를 교차 확인해 재구성했습니다.
+sourceNote: 국제 지구과학 학술지 Frontiers in Earth Science 게재 논문 및 사이언스데일리(ScienceDaily)·사이테크데일리 보도를 교차 확인해 재구성했습니다.
 affiliateItems:
 - badge: 추천 도서 · 심해 탐사·지구과학
   title: 마리아나 해구와 판구조론·심해 화산 과학 도서 살펴보기
   subtitle: 바다 밑 6,000m 극한 환경의 지질 활동과 심해 탐사 로보틱스를 다룬 교양서 검색
   url: https://www.yes24.com/Product/Search?domain=ALL&query=%EB%A7%88%EB%A6%AC%EC%95%84%EB%82%98+%ED%95%B4%EA%B5%AC+%EC%8B%AC%ED%95%B4+%ED%99%94%EC%82%B0+%EC%A7%80%EA%B5%AC%EA%B3%BC%ED%95%99
   buttonText: 관련 도서 보기 →
-affiliateDisclosure: '안내: 본 글은 지구과학 학술지와 과학 외신 보도를 바탕으로 작성된 과학 교양 콘텐츠입니다. 추천 링크는 추가
-  독서를 돕기 위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
+affiliateDisclosure: '안내: 본 글은 지구과학 학술지와 과학 외신 보도를 바탕으로 작성된 과학 교양 콘텐츠입니다. 추천 링크는 추가 독서를 돕기 위한 링크이며 추후
+  제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
 xShare: true
 draft: false
+noindex: true
 ---
 
 바닷속으로 6km 이상 내려가면 대기압의 <strong>600배가 넘는 무시무시한 수압</strong>이 사방을 짓누릅니다. 그동안 지질학 교과서에서는 이처럼 극단적인 심해 고압 환경에서는 마그마 속 가스가 부풀어 오르지 못해 용암이 조용히 스며 나올 수는 있어도, 육지 화산처럼 격렬하게 <strong>'폭발 분출'</strong>하는 일은 사실상 불가능하다고 여겨왔습니다.

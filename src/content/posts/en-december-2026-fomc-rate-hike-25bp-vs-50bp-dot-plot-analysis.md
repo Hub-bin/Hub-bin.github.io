@@ -1,10 +1,10 @@
 ---
 lang: en
-title: 'December 2026 FOMC Preview: Why a 50bp ''Big Step'' Tail Risk Rattled Markets—and
-  Why the Dot Plot Matters Most'
-description: Ahead of the Federal Reserve's final meeting of 2026 on December 8–9,
-  markets heavily price in a 25bp hike to 4.00%–4.25%—yet sticky 3.3% core PCE and
-  4.3% Q3 GDP briefly put a 50bp tail risk back on traders' radars.
+title: 'December 2026 FOMC Preview: Why a 50bp ''Big Step'' Tail Risk Rattled Markets—and Why the Dot
+  Plot Matters Most'
+description: Ahead of the Federal Reserve's final meeting of 2026 on December 8–9, markets heavily price
+  in a 25bp hike to 4.00%–4.25%—yet sticky 3.3% core PCE and 4.3% Q3 GDP briefly put a 50bp tail risk
+  back on traders' radars.
 pubDate: '2026-12-02T12:12:00+09:00'
 category: Trends & Economy
 tags:
@@ -15,23 +15,13 @@ tags:
 - MacroAnalysis
 translationSlug: december-2026-fomc-rate-hike-25bp-vs-50bp-dot-plot-analysis
 heroImage: /images/fin-fed-building.jpg
-heroAlt: 'The Marriner S. Eccles Federal Reserve Board Building in Washington, D.C.
-  (Photo: G. Edward Johnson, CC BY 4.0, Wikimedia Commons)'
-sourceNote: Prompted by active retail investor discussions ahead of the December 8–9,
-  2026 FOMC meeting and cross-checked against U.S. PCE/GDP macroeconomic prints, CME
-  FedWatch pricing, and Federal Reserve commentary.
-affiliateItems:
-- badge: Recommended Reading
-  title: Books on Federal Reserve Policy, Interest Rates & Macroeconomics
-  subtitle: Understand how central bank dot plots, inflation cycles, and Treasury
-    yields move global equity markets.
-  url: https://www.amazon.com/s?k=Federal+Reserve+monetary+policy+macroeconomics+interest+rates+books
-  buttonText: Explore Books →
-affiliateDisclosure: 'Disclaimer: This article is for informational and educational
-  purposes only and does not constitute financial or investment advice. Reading links
-  may include affiliate links at no extra cost to you.'
+heroAlt: 'The Marriner S. Eccles Federal Reserve Board Building in Washington, D.C. (Photo: G. Edward
+  Johnson, CC BY 4.0, Wikimedia Commons)'
+sourceNote: Prompted by active retail investor discussions ahead of the December 8–9, 2026 FOMC meeting
+  and cross-checked against U.S. PCE/GDP macroeconomic prints, CME FedWatch pricing, and Federal Reserve
+  commentary.
 draft: false
-recommendedTool: "compound-snowball"
+recommendedTool: compound-snowball
 ---
 
 With the Federal Reserve's final policy meeting of the year scheduled for <strong>December 8–9, 2026</strong>, global equity and bond markets are bracing for another pivotal macro test. While a standard **25-basis-point (0.25%) hike** remains the overwhelming baseline, renewed talk of a <strong>50-basis-point "big step"</strong> tail risk has injected fresh anxiety across trading desks and retail investor forums alike.

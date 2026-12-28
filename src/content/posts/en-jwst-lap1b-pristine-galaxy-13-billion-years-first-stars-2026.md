@@ -1,10 +1,10 @@
 ---
 lang: en
-title: James Webb Spots 'LAP1-B,' a Nearly Pristine Galaxy From 13 Billion Years Ago—Preserving
-  Fingerprints of the First Stars
-description: Using galaxy cluster MACS J0416 as a 100x gravitational magnifying glass,
-  the James Webb Space Telescope observed LAP1-B—a faint galaxy just 800 million years
-  after the Big Bang with only 1/240th the Sun's oxygen.
+title: James Webb Spots 'LAP1-B,' a Nearly Pristine Galaxy From 13 Billion Years Ago—Preserving Fingerprints
+  of the First Stars
+description: Using galaxy cluster MACS J0416 as a 100x gravitational magnifying glass, the James Webb
+  Space Telescope observed LAP1-B—a faint galaxy just 800 million years after the Big Bang with only 1/240th
+  the Sun's oxygen.
 pubDate: '2026-12-06T08:50:00+09:00'
 category: Science & Tech
 tags:
@@ -17,13 +17,14 @@ tags:
 - FirstStars
 translationSlug: jwst-lap1b-pristine-galaxy-13-billion-years-first-stars-2026
 heroImage: /images/wk-jwst-macs.png
-heroAlt: 'Composite Hubble and James Webb Space Telescope image of galaxy cluster
-  MACS J0416 (Photo: NASA, ESA, CSA, STScI, Public Domain)'
-sourceNote: Cross-checked from ScienceDaily and Daily Galaxy coverage of observations
-  led by an international team including Kimihiko Nakajima (Kanazawa University).
-affiliateDisclosure: 'Note: This article is an educational astronomy report based
-  on published JWST research coverage.'
+heroAlt: 'Composite Hubble and James Webb Space Telescope image of galaxy cluster MACS J0416 (Photo: NASA,
+  ESA, CSA, STScI, Public Domain)'
+sourceNote: Cross-checked from ScienceDaily and Daily Galaxy coverage of observations led by an international
+  team including Kimihiko Nakajima (Kanazawa University).
+affiliateDisclosure: 'Note: This article is an educational astronomy report based on published JWST research
+  coverage.'
 draft: false
+noindex: true
 ---
 
 In the immediate aftermath of the Big Bang, the cosmos contained virtually none of the heavy elements—oxygen, carbon, or iron—that build planets and living cells today. Only after the **universe's very first generation of stars** ignited and exploded did cosmic chemistry begin to enrich the interstellar void.

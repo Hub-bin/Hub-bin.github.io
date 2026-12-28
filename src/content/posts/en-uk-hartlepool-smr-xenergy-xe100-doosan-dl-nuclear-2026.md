@@ -1,11 +1,10 @@
 ---
 lang: en
-title: 'X-energy''s Xe-100 Becomes First Project Selected for the UK Advanced Nuclear
-  Pipeline: What 960MW of Gen-4 SMRs Means for Doosan and DL E&C'
-description: X-energy and Centrica's 12-unit (960MW) Hartlepool Xe-100 project became
-  the first entrant to the UK's Advanced Nuclear Pipeline in December 2026—a major
-  milestone for helium-cooled Gen-4 SMRs and Korean supply-chain partners Doosan Enerbility
-  and DL E&C.
+title: 'X-energy''s Xe-100 Becomes First Project Selected for the UK Advanced Nuclear Pipeline: What 960MW
+  of Gen-4 SMRs Means for Doosan and DL E&C'
+description: X-energy and Centrica's 12-unit (960MW) Hartlepool Xe-100 project became the first entrant
+  to the UK's Advanced Nuclear Pipeline in December 2026—a major milestone for helium-cooled Gen-4 SMRs
+  and Korean supply-chain partners Doosan Enerbility and DL E&C.
 pubDate: '2026-12-04T10:25:00+09:00'
 category: Trends & Economy
 tags:
@@ -19,14 +18,14 @@ tags:
 - CleanEnergy
 translationSlug: uk-hartlepool-smr-xenergy-xe100-doosan-dl-nuclear-2026
 heroImage: /images/smr-hartlepool-uk.jpg
-heroAlt: 'Hartlepool nuclear power station site in the United Kingdom, planned location
-  for 12 Xe-100 SMR units (Photo: Geni, CC BY-SA 4.0)'
-sourceNote: Cross-checked from December 2026 reporting on the UK Advanced Nuclear
-  Pipeline selection, X-energy and Centrica disclosures, and Korean industrial filings
-  by Doosan Enerbility and DL E&C.
-affiliateDisclosure: 'Note: This article is an independent industry analysis for informational
-  purposes only and does not constitute financial or investment advice.'
+heroAlt: 'Hartlepool nuclear power station site in the United Kingdom, planned location for 12 Xe-100
+  SMR units (Photo: Geni, CC BY-SA 4.0)'
+sourceNote: Cross-checked from December 2026 reporting on the UK Advanced Nuclear Pipeline selection,
+  X-energy and Centrica disclosures, and Korean industrial filings by Doosan Enerbility and DL E&C.
+affiliateDisclosure: 'Note: This article is an independent industry analysis for informational purposes
+  only and does not constitute financial or investment advice.'
 draft: false
+noindex: true
 ---
 
 As surging AI data center electricity demand collides with net-zero mandates, small modular reactors (SMRs) are steadily crossing the threshold from design concepts into government-backed energy pipelines.

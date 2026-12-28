@@ -1,8 +1,8 @@
 ---
 lang: ko
 title: 기름지고 달콤한 음식을 먹어도 살이 안 찐다? '미토콘드리아 브레이크'를 풀어 지방을 태우는 차세대 비만 신약 연구
-description: 미국 텍사스대 보건과학센터(UT Health San Antonio) 연구진이 미토콘드리아의 마그네슘 유입을 조절해 고지방·고당
-  식단에서도 체중 증가와 지방간을 막는 신약 후보 물질을 공개했습니다. 위고비 같은 GLP-1 식욕억제제와 무엇이 다른지 정리했습니다.
+description: 미국 텍사스대 보건과학센터(UT Health San Antonio) 연구진이 미토콘드리아의 마그네슘 유입을 조절해 고지방·고당 식단에서도 체중 증가와 지방간을
+  막는 신약 후보 물질을 공개했습니다. 위고비 같은 GLP-1 식욕억제제와 무엇이 다른지 정리했습니다.
 pubDate: '2026-12-02T14:48:00+09:00'
 category: 과학·테크
 tags:
@@ -13,21 +13,22 @@ tags:
 - 바이오의학
 translationSlug: mitochondria-magnesium-fat-burning-drug-obesity-study-2026
 heroImage: /images/fat-mitochondria-cell.jpg
-heroAlt: '형광 현미경으로 촬영한 세포 내부의 에너지 발전소 미토콘드리아 네트워크 (사진: Institute of Molecular Medicine
-  I, University of Düsseldorf, CC BY 4.0, Wikimedia Commons)'
-sourceNote: ScienceDaily의 2026년 12월 1일 보도를 바탕으로, 미국 텍사스대 보건과학센터(UT Health San Antonio)
-  마데시 무니스와미(Madesh Muniswamy) 박사 연구팀의 미토콘드리아 마그네슘 수송 억제 연구 내용을 교차 확인해 정리했습니다.
+heroAlt: '형광 현미경으로 촬영한 세포 내부의 에너지 발전소 미토콘드리아 네트워크 (사진: Institute of Molecular Medicine I, University of
+  Düsseldorf, CC BY 4.0, Wikimedia Commons)'
+sourceNote: ScienceDaily의 2026년 12월 1일 보도를 바탕으로, 미국 텍사스대 보건과학센터(UT Health San Antonio) 마데시 무니스와미(Madesh
+  Muniswamy) 박사 연구팀의 미토콘드리아 마그네슘 수송 억제 연구 내용을 교차 확인해 정리했습니다.
 affiliateItems:
 - badge: 추천 도서 · 대사과학·건강
   title: 미토콘드리아 대사와 건강한 체중 관리 과학 도서 살펴보기
   subtitle: 세포 에너지 대사 원리부터 최신 비만·지방간 의학 연구까지 이해하는 건강 과학서 검색
   url: https://www.yes24.com/Product/Search?domain=ALL&query=%EB%AF%B8%ED%86%A0%EC%BD%98%EB%93%9C%EB%A6%AC%EC%95%84+%EB%8C%80%EC%82%AC+%EB%B9%84%EB%A7%8C+%EC%9D%98%ED%95%99
   buttonText: 관련 도서 보기 →
-affiliateDisclosure: '안내: 본 글은 최신 의학 기초 연구 소식을 전하는 정보 콘텐츠이며 의학적 진단·처방을 대체하지 않습니다.
-  추천 링크는 추가 독서를 돕기 위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
+affiliateDisclosure: '안내: 본 글은 최신 의학 기초 연구 소식을 전하는 정보 콘텐츠이며 의학적 진단·처방을 대체하지 않습니다. 추천 링크는 추가 독서를 돕기 위한
+  링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
 xShare: true
 draft: false
-recommendedTool: "calerie-diet"
+recommendedTool: calerie-diet
+noindex: true
 ---
 
 최근 몇 년간 전 세계 제약·바이오 시장을 뒤흔든 주인공은 단연 위고비(Wegovy)·오젬픽(Ozempic)·마운자로 같은 <strong>GLP-1 계열 비만 치료제</strong>였습니다. 뇌의 포만감 중추를 자극해 <strong>'덜 먹게 만드는'</strong> 방식으로 엄청난 체중 감량 효과를 입증했죠.

@@ -1,10 +1,10 @@
 ---
 lang: en
-title: 'Why Early Humans Collected Pretty Stones 500,000 Years Ago: Inside the Prehistoric
-  Birth of Souvenirs and Memory'
-description: A joint Tel Aviv University and University of Oxford study in Evolutionary
-  Anthropology proposes that early humans collected colorful pebbles, fossils, and
-  ancient tools half a million years ago—helping shape human memory and identity.
+title: 'Why Early Humans Collected Pretty Stones 500,000 Years Ago: Inside the Prehistoric Birth of Souvenirs
+  and Memory'
+description: A joint Tel Aviv University and University of Oxford study in Evolutionary Anthropology proposes
+  that early humans collected colorful pebbles, fossils, and ancient tools half a million years ago—helping
+  shape human memory and identity.
 pubDate: '2026-12-02T14:35:00+09:00'
 category: World & Culture
 tags:
@@ -15,21 +15,12 @@ tags:
 - Prehistory
 translationSlug: early-humans-collected-strange-stones-500000-years-ago-souvenirs
 heroImage: /images/stone-colorful-pebbles.jpg
-heroAlt: 'Smooth naturally patterned coastal pebbles and stones along a shoreline
-  (Photo: Kirt Edblom, CC BY-SA 2.0, Wikimedia Commons)'
-sourceNote: Based on ScienceDaily's November 29, 2026 report and cross-checked against
-  the Tel Aviv University and University of Oxford study published in Evolutionary
-  Anthropology.
-affiliateItems:
-- badge: Recommended Reading
-  title: Books on Human Evolution, Prehistoric Archaeology & Memory
-  subtitle: Explore how early artifacts, symbols, and keepsakes shaped the evolution
-    of human consciousness and culture.
-  url: https://www.amazon.com/s?k=human+evolution+prehistoric+archaeology+early+humans+culture+books
-  buttonText: Explore Books →
-affiliateDisclosure: 'Note: Further reading links may include affiliate links at no
-  extra cost to you.'
+heroAlt: 'Smooth naturally patterned coastal pebbles and stones along a shoreline (Photo: Kirt Edblom,
+  CC BY-SA 2.0, Wikimedia Commons)'
+sourceNote: Based on ScienceDaily's November 29, 2026 report and cross-checked against the Tel Aviv University
+  and University of Oxford study published in Evolutionary Anthropology.
 draft: false
+noindex: true
 ---
 
 Almost everyone has slipped a smooth pebble or seashell into a pocket during a walk on the beach—not because it serves any practical purpose, but because holding it later brings back the light, sounds, and company of that afternoon.

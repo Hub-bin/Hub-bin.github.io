@@ -1,8 +1,8 @@
 ---
 lang: ko
 title: '''밤 10시까지 야자하던 시절이 억울하다?'' AI 시대에 한국식 암기·야자 교육 문화가 다시 도마에 오른 이유'
-description: 온라인 커뮤니티에서 'AI 시대에 가장 헛고생이 된 문화 1순위 = 야간자율학습과 무한 암기'라는 자조 섞인 공감이 화제를
-  모으고 있습니다. 야자의 역사적 배경과 OECD 교육 2030이 강조하는 AI 시대 핵심 역량을 짚어봤습니다.
+description: 온라인 커뮤니티에서 'AI 시대에 가장 헛고생이 된 문화 1순위 = 야간자율학습과 무한 암기'라는 자조 섞인 공감이 화제를 모으고 있습니다. 야자의 역사적 배경과
+  OECD 교육 2030이 강조하는 AI 시대 핵심 역량을 짚어봤습니다.
 pubDate: '2026-12-02T09:00:00+09:00'
 category: 이슈·트렌드
 tags:
@@ -13,10 +13,9 @@ tags:
 - OECD교육
 translationSlug: ai-era-night-study-hall-memorization-education-debate
 heroImage: /images/edu-korea-classroom.jpg
-heroAlt: '교과서와 문제집이 빼곡히 쌓인 동아시아 고등학교 교실 책상 풍경 (사진: Kychn, CC BY-SA 4.0, Wikimedia
-  Commons)'
-sourceNote: 온라인 커뮤니티에서 화제가 된 'AI 시대와 야간자율학습·암기 교육' 논쟁을 계기로, 국내 야간자율학습의 역사적 변화와 OECD
-  Education 2030·PISA 교육 연구 보고서를 교차 확인해 정리했습니다.
+heroAlt: '교과서와 문제집이 빼곡히 쌓인 동아시아 고등학교 교실 책상 풍경 (사진: Kychn, CC BY-SA 4.0, Wikimedia Commons)'
+sourceNote: 온라인 커뮤니티에서 화제가 된 'AI 시대와 야간자율학습·암기 교육' 논쟁을 계기로, 국내 야간자율학습의 역사적 변화와 OECD Education 2030·PISA
+  교육 연구 보고서를 교차 확인해 정리했습니다.
 affiliateItems:
 - badge: 추천 도서 · 미래 교육·AI
   title: AI 시대 미래 교육과 비판적 사고력 관련 도서 살펴보기
@@ -25,6 +24,7 @@ affiliateItems:
   buttonText: 관련 도서 보기 →
 affiliateDisclosure: '안내: 추천 링크는 추가 독서를 돕기 위한 링크이며, 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
 draft: false
+noindex: true
 ---
 
 최근 한국 온라인 커뮤니티에서 많은 직장인과 대학생들의 씁쓸한 공감을 끌어낸 한 줄짜리 화제가 있습니다. 바로 <strong>'AI 시대가 오고 나서 돌아보니 가장 헛수고가 되어버린 문화 = 강제 야간자율학습(야자)과 무한 암기'</strong>라는 이야기입니다.

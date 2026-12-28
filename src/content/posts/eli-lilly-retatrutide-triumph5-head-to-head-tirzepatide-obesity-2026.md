@@ -1,8 +1,8 @@
 ---
 lang: ko
 title: 마운자로·젭바운드마저 넘었다 — 체중 28.9% 감량 입증한 삼중작용 비만약 '레타트루타이드' TRIUMPH-5 임상 분석
-description: 일라이 릴리의 차세대 삼중작용제(GLP-1·GIP·글루카곤) 레타트루타이드가 80주 직접 비교 3상(TRIUMPH-5)에서
-  터제파타이드를 제치고 비당뇨 환자 평균 28.9% 감량을 기록했습니다. 작동 원리와 이상감각·중단율 등 부작용 쟁점을 정리했습니다.
+description: 일라이 릴리의 차세대 삼중작용제(GLP-1·GIP·글루카곤) 레타트루타이드가 80주 직접 비교 3상(TRIUMPH-5)에서 터제파타이드를 제치고 비당뇨 환자 평균
+  28.9% 감량을 기록했습니다. 작동 원리와 이상감각·중단율 등 부작용 쟁점을 정리했습니다.
 pubDate: '2026-12-08T07:20:00+09:00'
 category: 과학·테크
 tags:
@@ -15,22 +15,21 @@ tags:
 - 바이오테크
 translationSlug: eli-lilly-retatrutide-triumph5-head-to-head-tirzepatide-obesity-2026
 heroImage: /images/tue-reta-lab.jpg
-heroAlt: '차세대 의약품 효능과 안전성을 분석하는 임상 제약 연구실 모습 (사진: The U.S. Food and Drug Administration,
-  Public domain)'
-sourceNote: 일라이 릴리(Eli Lilly)의 TRIUMPH-5 3상 임상 톱라인 발표(2026년 12월) 및 아스테크니카·피어스바이오텍·바이오파마다이브
-  보도를 교차 확인해 재구성했습니다.
+heroAlt: '차세대 의약품 효능과 안전성을 분석하는 임상 제약 연구실 모습 (사진: The U.S. Food and Drug Administration, Public domain)'
+sourceNote: 일라이 릴리(Eli Lilly)의 TRIUMPH-5 3상 임상 톱라인 발표(2026년 12월) 및 아스테크니카·피어스바이오텍·바이오파마다이브 보도를 교차 확인해
+  재구성했습니다.
 affiliateItems:
 - badge: 추천 도서 · 의학·대사 과학
   title: 비만 치료제와 인체 대사 호르몬 과학 도서 살펴보기
   subtitle: GLP-1 호르몬 작용 원리, 비만 대사 의학, 신약 임상 개발을 다룬 교양서 검색
   url: https://www.yes24.com/Product/Search?domain=ALL&query=GLP-1+%EB%B9%84%EB%A7%8C+%EC%B9%98%EB%A3%8C%EC%A0%9C+%ED%98%B8%EB%A5%B4%EB%AA%AC+%EC%8B%A0%EC%95%BD
   buttonText: 관련 도서 보기 →
-affiliateDisclosure: '안내: 본 글은 공개된 제약 임상 톱라인 발표와 과학 외신 보도를 정리한 정보 제공용 콘텐츠이며, 특정 의약품
-  처방 권유나 제약사 종목 투자 추천이 아닙니다. 추천 링크는 추가 독서를 돕기 위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수
-  있습니다.'
+affiliateDisclosure: '안내: 본 글은 공개된 제약 임상 톱라인 발표와 과학 외신 보도를 정리한 정보 제공용 콘텐츠이며, 특정 의약품 처방 권유나 제약사 종목 투자 추천이
+  아닙니다. 추천 링크는 추가 독서를 돕기 위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
 xShare: true
 draft: false
-recommendedTool: "calerie-diet"
+recommendedTool: calerie-diet
+noindex: true
 ---
 
 위고비(세마글루타이드)로 열리고 젭바운드·마운자로(터제파타이드)가 왕좌를 차지했던 글로벌 비만 치료제 시장에, 기존 최강자를 정면 대결에서 꺾은 차세대 후보 물질이 등장했습니다. 제약사 스스로 자사의 블록버스터 신약과 맞붙여 우월성을 입증한 임상 결과가 공개되면서 의학계와 바이오 업계의 시선이 일제히 쏠리고 있습니다.

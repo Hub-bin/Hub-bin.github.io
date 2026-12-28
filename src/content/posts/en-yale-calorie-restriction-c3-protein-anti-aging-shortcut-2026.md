@@ -1,10 +1,10 @@
 ---
 lang: en
-title: A Shortcut to the Anti-Aging Benefits of Eating Less? Inside Yale's Discovery
-  of the Inflammation Protein C3
-description: Yale School of Medicine researchers publishing in Nature Aging found
-  that moderate calorie restriction lowers an age-linked immune protein called C3—even
-  independently of weight loss. Here is what it means for future health-span therapies.
+title: A Shortcut to the Anti-Aging Benefits of Eating Less? Inside Yale's Discovery of the Inflammation
+  Protein C3
+description: Yale School of Medicine researchers publishing in Nature Aging found that moderate calorie
+  restriction lowers an age-linked immune protein called C3—even independently of weight loss. Here is
+  what it means for future health-span therapies.
 pubDate: '2026-12-02T10:20:00+09:00'
 category: Science & Tech
 tags:
@@ -15,22 +15,13 @@ tags:
 - Inflammaging
 translationSlug: yale-calorie-restriction-c3-protein-anti-aging-shortcut-2026
 heroImage: /images/aging-mediterranean-food.jpg
-heroAlt: 'Fresh fruit and plant-based bowl symbolizing balanced moderate nutrition
-  (Photo: Manjeshwari poet mysore, CC BY-SA 4.0, Wikimedia Commons)'
-sourceNote: Based on ScienceDaily's November 28, 2026 coverage and cross-checked against
-  Yale School of Medicine's Nature Aging study analyzing blood plasma from the NIH-funded
-  CALERIE clinical trial.
-affiliateItems:
-- badge: Recommended Reading
-  title: Books on Longevity Science, Inflammaging & Nutrition
-  subtitle: Explore evidence-based books on cellular aging, immune health, and practical
-    strategies for extending health-span.
-  url: https://www.amazon.com/s?k=longevity+science+healthy+aging+calorie+restriction+books
-  buttonText: Explore Books →
-affiliateDisclosure: 'Note: Further reading links may include affiliate links at no
-  extra cost to you.'
+heroAlt: 'Fresh fruit and plant-based bowl symbolizing balanced moderate nutrition (Photo: Manjeshwari
+  poet mysore, CC BY-SA 4.0, Wikimedia Commons)'
+sourceNote: Based on ScienceDaily's November 28, 2026 coverage and cross-checked against Yale School of
+  Medicine's Nature Aging study analyzing blood plasma from the NIH-funded CALERIE clinical trial.
 draft: false
-recommendedTool: "calerie-diet"
+recommendedTool: calerie-diet
+noindex: true
 ---
 
 Few interventions in longevity science have a track record as consistent as <strong>calorie restriction</strong>. Across decades of laboratory studies—from fruit flies and mice to primates—eating noticeably fewer calories reliably dampens chronic inflammation and stretches healthy lifespan.

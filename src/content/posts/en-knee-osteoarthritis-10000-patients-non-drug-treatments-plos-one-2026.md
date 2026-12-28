@@ -1,10 +1,10 @@
 ---
 lang: en
-title: Nearly 10,000 Patients Reveal What Actually Works for Knee Arthritis Pain—and
-  Simple Tools Beat High-Tech Machines
-description: A massive PLOS One network meta-analysis of 139 clinical trials involving
-  nearly 10,000 knee osteoarthritis patients ranked simple non-drug therapies—knee
-  braces, hydrotherapy, and regular exercise—far ahead of therapeutic ultrasound.
+title: Nearly 10,000 Patients Reveal What Actually Works for Knee Arthritis Pain—and Simple Tools Beat
+  High-Tech Machines
+description: A massive PLOS One network meta-analysis of 139 clinical trials involving nearly 10,000 knee
+  osteoarthritis patients ranked simple non-drug therapies—knee braces, hydrotherapy, and regular exercise—far
+  ahead of therapeutic ultrasound.
 pubDate: '2026-12-07T07:20:00+09:00'
 category: Knowledge
 tags:
@@ -17,13 +17,14 @@ tags:
 - HealthScience
 translationSlug: knee-osteoarthritis-10000-patients-non-drug-treatments-plos-one-2026
 heroImage: /images/mon-knee-physio.jpg
-heroAlt: 'Physical therapist guiding lower-limb rehabilitation exercises for joint
-  recovery (Photo: U.S. Air Force / Chanceler Nardone, Public Domain)'
-sourceNote: Cross-checked from a PLOS One network meta-analysis of 139 randomized
-  trials (~10,000 patients) and coverage from ScienceDaily and News-Medical.
-affiliateDisclosure: 'Note: This article is an educational health summary based on
-  published peer-reviewed research and does not replace professional medical advice.'
+heroAlt: 'Physical therapist guiding lower-limb rehabilitation exercises for joint recovery (Photo: U.S.
+  Air Force / Chanceler Nardone, Public Domain)'
+sourceNote: Cross-checked from a PLOS One network meta-analysis of 139 randomized trials (~10,000 patients)
+  and coverage from ScienceDaily and News-Medical.
+affiliateDisclosure: 'Note: This article is an educational health summary based on published peer-reviewed
+  research and does not replace professional medical advice.'
 draft: false
+noindex: true
 ---
 
 When chronic **knee osteoarthritis** makes every flight of stairs a painful chore, patients are often caught between two imperfect options: swallowing anti-inflammatory pills (NSAIDs) day after day or paying out of pocket for high-tech clinic gadgets promising quick relief.

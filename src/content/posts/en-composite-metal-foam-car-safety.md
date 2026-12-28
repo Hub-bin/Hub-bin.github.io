@@ -1,9 +1,9 @@
 ---
 lang: en
 title: How Bullet-Stopping Composite Metal Foam Could Cut Car Crash Severity by 94%
-description: Engineering simulations from NC State University show that replacing
-  standard steel front rails with Composite Metal Foam (CMF) reduces crash severity
-  by 94% and head injury risk by 83% without adding extra weight.
+description: Engineering simulations from NC State University show that replacing standard steel front
+  rails with Composite Metal Foam (CMF) reduces crash severity by 94% and head injury risk by 83% without
+  adding extra weight.
 pubDate: '2026-12-01T17:20:00+09:00'
 category: Science & Tech
 tags:
@@ -14,21 +14,12 @@ tags:
 - CrashTest
 translationSlug: composite-metal-foam-car-safety
 heroImage: /images/cmf-ev-chassis.jpg
-heroAlt: 'Exposed modern electric vehicle chassis highlighting front crash rails and
-  battery protection structure (Photo: Bill Abbott, CC BY-SA 2.0, Wikimedia Commons)'
-sourceNote: Based on engineering simulation findings published in the Journal of Composites
-  Science by Professor Afsaneh Rabiei's team at North Carolina State University and
-  reported via ScienceDaily.
-affiliateItems:
-- badge: Recommended Reading
-  title: Explore Materials Science & Automotive Engineering Classics
-  subtitle: Discover accessible books explaining how advanced alloys and composites
-    reshape modern vehicles and aerospace.
-  url: https://www.amazon.com/s?k=materials+science+automotive+engineering
-  buttonText: Browse Books →
-affiliateDisclosure: 'Note: Resource links are provided for further reading and may
-  include affiliate links in the future at no extra cost to you.'
+heroAlt: 'Exposed modern electric vehicle chassis highlighting front crash rails and battery protection
+  structure (Photo: Bill Abbott, CC BY-SA 2.0, Wikimedia Commons)'
+sourceNote: Based on engineering simulation findings published in the Journal of Composites Science by
+  Professor Afsaneh Rabiei's team at North Carolina State University and reported via ScienceDaily.
 draft: false
+noindex: true
 ---
 
 For decades, automotive engineers have wrestled with an unforgiving physics trade-off: making a vehicle safer in high-speed collisions usually means adding heavier steel reinforcements, which hurts fuel efficiency and shrinks electric vehicle driving range.

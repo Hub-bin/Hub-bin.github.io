@@ -1,10 +1,10 @@
 ---
 lang: en
-title: 'Why a 0.25% Rate Hike Adds 1.9 Trillion Won in Interest: Inside Variable-Rate
-  Debt Risk and Loan Repayment Math'
-description: Bank of Korea data shows 68% of South Korean self-employed loans (747
-  trillion won) carry variable rates—meaning a single 0.25% hike adds ~1.9 trillion
-  won in annual interest. Here is how rate shocks and repayment schedules affect borrowers.
+title: 'Why a 0.25% Rate Hike Adds 1.9 Trillion Won in Interest: Inside Variable-Rate Debt Risk and Loan
+  Repayment Math'
+description: Bank of Korea data shows 68% of South Korean self-employed loans (747 trillion won) carry
+  variable rates—meaning a single 0.25% hike adds ~1.9 trillion won in annual interest. Here is how rate
+  shocks and repayment schedules affect borrowers.
 pubDate: '2026-12-03T07:25:00+09:00'
 category: Trends & Economy
 tags:
@@ -15,21 +15,10 @@ tags:
 - MacroEconomy
 translationSlug: korea-variable-rate-loan-interest-burden-repayment-guide-2026
 heroImage: /images/loan-bok-seoul.jpg
-heroAlt: 'Historic headquarters of the Bank of Korea in central Seoul (Photo: Wikimedia
-  Commons, Public Domain)'
-sourceNote: Cross-checked against Bank of Korea data submitted to South Korea's National
-  Assembly and Yonhap News economic reporting showing 747 trillion won (68.0%) in
-  variable-rate self-employed debt.
-affiliateItems:
-- badge: Recommended Reading
-  title: Books on Personal Finance, Debt Strategy & Interest-Rate Cycles
-  subtitle: Master amortization math, fixed vs. variable mortgage choices, and household
-    risk management.
-  url: https://www.amazon.com/s?k=personal+finance+mortgage+amortization+interest+rates+books
-  buttonText: Explore Books →
-affiliateDisclosure: 'Disclaimer: This article is for informational and educational
-  purposes only and does not constitute personalized financial advice. Reading links
-  may include affiliate links at no extra cost to you.'
+heroAlt: 'Historic headquarters of the Bank of Korea in central Seoul (Photo: Wikimedia Commons, Public
+  Domain)'
+sourceNote: Cross-checked against Bank of Korea data submitted to South Korea's National Assembly and
+  Yonhap News economic reporting showing 747 trillion won (68.0%) in variable-rate self-employed debt.
 recommendedTool: loan-stress
 draft: false
 ---

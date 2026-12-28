@@ -1,8 +1,8 @@
 ---
 lang: ko
 title: '''덜 먹어야 오래 산다''는데 굶지 않고 항노화 효과만 얻을까? 예일대가 찾아낸 염증 단백질 C3의 비밀'
-description: 예일대 의대 연구진이 국제 학술지 Nature Aging에 발표한 연구에 따르면, 적당한 소식(칼로리 11~14% 제한)은
-  체중 감량과 무관하게 노화성 염증 단백질 C3를 크게 줄입니다. 굶지 않고 소식의 항노화 이점만 모방할 가능성을 정리했습니다.
+description: 예일대 의대 연구진이 국제 학술지 Nature Aging에 발표한 연구에 따르면, 적당한 소식(칼로리 11~14% 제한)은 체중 감량과 무관하게 노화성 염증 단백질
+  C3를 크게 줄입니다. 굶지 않고 소식의 항노화 이점만 모방할 가능성을 정리했습니다.
 pubDate: '2026-12-02T10:20:00+09:00'
 category: 과학·테크
 tags:
@@ -13,10 +13,9 @@ tags:
 - 건강수명
 translationSlug: yale-calorie-restriction-c3-protein-anti-aging-shortcut-2026
 heroImage: /images/aging-mediterranean-food.jpg
-heroAlt: '신선한 제철 과일과 식물성 식재료가 담긴 건강한 식단 볼 (사진: Manjeshwari poet mysore, CC BY-SA 4.0,
-  Wikimedia Commons)'
-sourceNote: ScienceDaily의 2026년 11월 28일 보도를 바탕으로, 예일대 의대 연구진이 Nature Aging에 발표한 NIH
-  CALERIE 임상 데이터 기반 보체 단백질 C3 연구 내용을 교차 확인해 정리했습니다.
+heroAlt: '신선한 제철 과일과 식물성 식재료가 담긴 건강한 식단 볼 (사진: Manjeshwari poet mysore, CC BY-SA 4.0, Wikimedia Commons)'
+sourceNote: ScienceDaily의 2026년 11월 28일 보도를 바탕으로, 예일대 의대 연구진이 Nature Aging에 발표한 NIH CALERIE 임상 데이터 기반
+  보체 단백질 C3 연구 내용을 교차 확인해 정리했습니다.
 affiliateItems:
 - badge: 추천 도서 · 저속노화·건강과학
   title: 저속노화와 소식·면역 과학 관련 도서 살펴보기
@@ -25,7 +24,8 @@ affiliateItems:
   buttonText: 관련 도서 보기 →
 affiliateDisclosure: '안내: 추천 링크는 추가 독서를 돕기 위한 링크이며, 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
 draft: false
-recommendedTool: "calerie-diet"
+recommendedTool: calerie-diet
+noindex: true
 ---
 
 노화 과학계에서 지난 수십 년간 가장 확실하게 검증된 장수 비결 중 하나는 바로 <strong>'소식(칼로리 제한, Calorie Restriction)'</strong>입니다. 초파리부터 생쥐, 영장류에 이르기까지 섭취 열량을 줄이면 만성 염증이 낮아지고 건강 수명이 늘어난다는 결과가 수없이 보고되었습니다.

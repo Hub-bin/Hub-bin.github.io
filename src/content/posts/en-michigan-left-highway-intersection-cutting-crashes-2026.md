@@ -1,11 +1,10 @@
 ---
 lang: en
-title: 'Why Banning Left Turns Cuts Fatal Crashes in Half: Inside the Clever Highway
-  Engineering of the ''Michigan Left'''
-description: Out-of-state drivers are often baffled when Michigan intersections forbid
-  direct left turns—sending cars past the light to make a median U-turn instead. Federal
-  data shows this 60-year-old traffic design cuts severe crashes up to 54% while speeding
-  up commutes by 20%.
+title: 'Why Banning Left Turns Cuts Fatal Crashes in Half: Inside the Clever Highway Engineering of the
+  ''Michigan Left'''
+description: Out-of-state drivers are often baffled when Michigan intersections forbid direct left turns—sending
+  cars past the light to make a median U-turn instead. Federal data shows this 60-year-old traffic design
+  cuts severe crashes up to 54% while speeding up commutes by 20%.
 pubDate: '2026-12-06T09:00:00+09:00'
 category: Knowledge
 tags:
@@ -17,14 +16,14 @@ tags:
 - Transportation
 translationSlug: michigan-left-highway-intersection-cutting-crashes-2026
 heroImage: /images/wk-mich-inter.jpg
-heroAlt: 'Aerial view of a busy multi-lane highway intersection illustrating traffic
-  conflict points (Photo: Philip Mallis, CC BY-SA 2.0)'
-sourceNote: Cross-checked from U.S. Federal Highway Administration (FHWA), Michigan
-  Department of Transportation (MDOT), and North Carolina State University traffic
-  engineering studies.
-affiliateDisclosure: 'Note: This article is an educational transportation-engineering
-  explainer based on public safety statistics.'
+heroAlt: 'Aerial view of a busy multi-lane highway intersection illustrating traffic conflict points (Photo:
+  Philip Mallis, CC BY-SA 2.0)'
+sourceNote: Cross-checked from U.S. Federal Highway Administration (FHWA), Michigan Department of Transportation
+  (MDOT), and North Carolina State University traffic engineering studies.
+affiliateDisclosure: 'Note: This article is an educational transportation-engineering explainer based
+  on public safety statistics.'
 draft: false
+noindex: true
 ---
 
 Visitors driving through Michigan for the first time are often bewildered at major boulevard intersections. Even when they clearly need to go left, signs prohibit direct left turns—directing them instead to drive straight past the intersection, swing through a dedicated median U-turn lane a few hundred feet ahead, and then make a simple right turn.

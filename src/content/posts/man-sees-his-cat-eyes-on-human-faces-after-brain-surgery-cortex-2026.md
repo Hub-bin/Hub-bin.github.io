@@ -1,8 +1,8 @@
 ---
 lang: ko
 title: 뇌수술 뒤 사람 얼굴에 '반려묘의 눈'이 겹쳐 보이기 시작한 남성 — 뇌가 얼굴을 조립하는 충격적 메커니즘
-description: 국제 신경심리학 학술지 Cortex에 보고된 28세 남성 칼(Karl)의 희귀 증례. 우측 측두엽 수술 뒤 아침에 처음 본
-  반려묘 '루나'의 눈과 무늬가 온종일 사람 얼굴에 겹쳐 보인 '시각 잔상(Palinopsia)×안면 왜곡(PMO)'의 뇌과학적 의미를 정리했습니다.
+description: 국제 신경심리학 학술지 Cortex에 보고된 28세 남성 칼(Karl)의 희귀 증례. 우측 측두엽 수술 뒤 아침에 처음 본 반려묘 '루나'의 눈과 무늬가 온종일
+  사람 얼굴에 겹쳐 보인 '시각 잔상(Palinopsia)×안면 왜곡(PMO)'의 뇌과학적 의미를 정리했습니다.
 pubDate: '2026-12-10T07:25:00+09:00'
 category: 지식·상식
 tags:
@@ -16,18 +16,19 @@ tags:
 translationSlug: man-sees-his-cat-eyes-on-human-faces-after-brain-surgery-cortex-2026
 heroImage: /images/thu-cat-tabby.jpg
 heroAlt: '아몬드형 눈매와 뚜렷한 줄무늬가 돋보이는 고양이 눈 클로즈업 (사진: Alvesgaspar, CC BY-SA 3.0)'
-sourceNote: 국제 신경심리학 학술지 Cortex 증례 보고(미국 다트머스대 브래드 듀체인 교수 연구팀) 및 사이언스데일리·파퓰러사이언스·뉴아틀라스
-  보도(2026년 12월)를 교차 확인해 재구성했습니다.
+sourceNote: 국제 신경심리학 학술지 Cortex 증례 보고(미국 다트머스대 브래드 듀체인 교수 연구팀) 및 사이언스데일리·파퓰러사이언스·뉴아틀라스 보도(2026년 12월)를
+  교차 확인해 재구성했습니다.
 affiliateItems:
 - badge: 추천 도서 · 뇌과학·시지각 심리학
   title: 인간의 뇌가 얼굴과 시각 정보를 인식하는 원리 도서 살펴보기
   subtitle: 신경과학 희귀 증례, 착시와 지각 심리학, 기억이 현실 인식을 바꾸는 원리 교양서 검색
   url: https://www.yes24.com/Product/Search?domain=ALL&query=%EB%87%8C%EA%B3%BC%ED%95%99+%EC%8B%9C%EC%A7%80%EA%B0%81+%EC%B0%A9%EC%8B%9C+%EC%98%AC%EB%A6%AC%EB%B2%84+%EC%83%89%EC%8A%A4
   buttonText: 관련 도서 보기 →
-affiliateDisclosure: '안내: 본 글은 학술지 Cortex에 발표된 신경과학 증례 보고를 정리한 과학 교양 콘텐츠이며 개인의 의학적
-  진단을 대체하지 않습니다. 추천 링크는 추가 독서를 돕기 위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
+affiliateDisclosure: '안내: 본 글은 학술지 Cortex에 발표된 신경과학 증례 보고를 정리한 과학 교양 콘텐츠이며 개인의 의학적 진단을 대체하지 않습니다. 추천 링크는
+  추가 독서를 돕기 위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
 xShare: true
 draft: false
+noindex: true
 ---
 
 아침에 눈을 떠 침대 옆에 앉아 있는 반려묘와 눈을 마주친 뒤 집을 나섰는데, 그날 만나는 모든 사람의 얼굴—직장 동료부터 길거리 행인, 심지어 스마트폰 화면 속 인물까지—에 <strong>내 고양이의 아몬드형 눈과 줄무늬가 정교하게 덮어씌워져 보인다</strong>면 어떤 기분일까요?

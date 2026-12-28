@@ -1,11 +1,10 @@
 ---
 lang: en
-title: 'Inside Jensen Huang''s Bruising Senate Hearing: Diverted AI Chips, Governance
-  Scrutiny, and What Comes Next for Export Controls'
-description: Nvidia CEO Jensen Huang faced bipartisan grilling before the U.S. Senate
-  Banking Committee on December 3, 2026, acknowledging AI chip diversion to China
-  amid Megaspeed compliance questions. Here are the key takeaways and December milestones
-  ahead.
+title: 'Inside Jensen Huang''s Bruising Senate Hearing: Diverted AI Chips, Governance Scrutiny, and What
+  Comes Next for Export Controls'
+description: Nvidia CEO Jensen Huang faced bipartisan grilling before the U.S. Senate Banking Committee
+  on December 3, 2026, acknowledging AI chip diversion to China amid Megaspeed compliance questions. Here
+  are the key takeaways and December milestones ahead.
 pubDate: '2026-12-04T10:30:00+09:00'
 category: Trends & Economy
 tags:
@@ -18,15 +17,14 @@ tags:
 - Semiconductors
 translationSlug: jensen-huang-senate-hearing-ai-chip-export-controls-nvidia-2026
 heroImage: /images/jh-jensen-huang.jpg
-heroAlt: 'Nvidia CEO Jensen Huang speaking at an industry event (Photo: Maurizio Pesce,
-  CC BY 2.0)'
-sourceNote: Cross-checked against U.S. Senate Banking Committee public hearing coverage
-  (December 3, 2026) from BBC, The Washington Post, CBS News, The Guardian, and Tech
-  Policy Press.
-affiliateDisclosure: 'Note: This article is an independent news analysis based on
-  public congressional hearings and reputable media reporting. It is for informational
-  purposes only and is not investment advice.'
+heroAlt: 'Nvidia CEO Jensen Huang speaking at an industry event (Photo: Maurizio Pesce, CC BY 2.0)'
+sourceNote: Cross-checked against U.S. Senate Banking Committee public hearing coverage (December 3, 2026)
+  from BBC, The Washington Post, CBS News, The Guardian, and Tech Policy Press.
+affiliateDisclosure: 'Note: This article is an independent news analysis based on public congressional
+  hearings and reputable media reporting. It is for informational purposes only and is not investment
+  advice.'
 draft: false
+noindex: true
 ---
 
 In early December 2026, <strong>Nvidia CEO Jensen Huang</strong>—long celebrated as the chief architect of the global AI boom—faced the toughest political scrutiny of his career on Capitol Hill. Following an almost 12-hour closed-door transcribed interview with House committees on December 1, Huang appeared publicly on **December 3** before the **U.S. Senate Committee on Banking, Housing, and Urban Affairs** for a three-hour-and-twenty-minute hearing titled *"Protecting America's AI Advantage: Oversight of US Export Controls."*

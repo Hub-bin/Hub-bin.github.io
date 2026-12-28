@@ -1,10 +1,10 @@
 ---
 lang: en
-title: 'One Million Robots, Agentic Shopping, and Taking On NVIDIA: Inside Amazon''s
-  Late-2026 Master Plan'
-description: Fresh off a 12-day Black Friday marathon powered by over one million
-  warehouse robots, Amazon kicked off AWS re:Invent 2026 with plans to sell Trainium
-  AI chips directly to outside data centers and launch agent-first productivity tools.
+title: 'One Million Robots, Agentic Shopping, and Taking On NVIDIA: Inside Amazon''s Late-2026 Master
+  Plan'
+description: Fresh off a 12-day Black Friday marathon powered by over one million warehouse robots, Amazon
+  kicked off AWS re:Invent 2026 with plans to sell Trainium AI chips directly to outside data centers
+  and launch agent-first productivity tools.
 pubDate: '2026-12-01T19:25:00+09:00'
 category: Science & Tech
 tags:
@@ -15,21 +15,12 @@ tags:
 - AgenticAI
 translationSlug: amazon-one-million-robots-ai-shopping-trainium-2026
 heroImage: /images/amazon-spheres-seattle.jpg
-heroAlt: 'The Amazon Spheres architectural conservatory at Amazon''s Seattle headquarters
-  (Photo: Sea Cow, CC BY-SA 4.0, Wikimedia Commons)'
-sourceNote: Independently written and fact-checked from Amazon's November–December
-  2026 holiday logistics releases, AWS re:Invent 2026 announcements, and reporting
-  from TrendForce and Retail Week.
-affiliateItems:
-- badge: Recommended Reading
-  title: Books on Amazon's Logistics, Cloud Computing & AI Strategy
-  subtitle: Deep dives into how Amazon scaled from online bookstore to global robotics
-    and cloud powerhouse.
-  url: https://www.amazon.com/s?k=Working+Backwards+Amazon+strategy+AWS+book
-  buttonText: Explore Books →
-affiliateDisclosure: 'Note: Further reading links may include affiliate links at no
-  extra cost to you.'
+heroAlt: 'The Amazon Spheres architectural conservatory at Amazon''s Seattle headquarters (Photo: Sea
+  Cow, CC BY-SA 4.0, Wikimedia Commons)'
+sourceNote: Independently written and fact-checked from Amazon's November–December 2026 holiday logistics
+  releases, AWS re:Invent 2026 announcements, and reporting from TrendForce and Retail Week.
 draft: false
+noindex: true
 ---
 
 At the turn of December 2026, Amazon is putting the full breadth of its physical and digital empire on display. Just as its extended <strong>12-day Black Friday and Cyber Monday mega-sale (November 19–30)</strong> wrapped up, its annual cloud flagship **AWS re:Invent 2026** kicked off in Las Vegas with bold hardware and AI announcements.

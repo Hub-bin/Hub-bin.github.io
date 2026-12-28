@@ -1,10 +1,10 @@
 ---
 lang: en
-title: 'EPFL Physicists Crack a 44-Year Nuclear Fusion Mystery: Explaining the Plasma
-  ''H-Mode'' Switch Behind Sun-on-Earth Power'
-description: Researchers at Switzerland's EPFL developed a unified theoretical framework
-  solving a 44-year puzzle in tokamak nuclear fusion—predicting how plasma flows,
-  collisions, and magnetic geometry trigger turbulence-suppressing H-mode.
+title: 'EPFL Physicists Crack a 44-Year Nuclear Fusion Mystery: Explaining the Plasma ''H-Mode'' Switch
+  Behind Sun-on-Earth Power'
+description: Researchers at Switzerland's EPFL developed a unified theoretical framework solving a 44-year
+  puzzle in tokamak nuclear fusion—predicting how plasma flows, collisions, and magnetic geometry trigger
+  turbulence-suppressing H-mode.
 pubDate: '2026-12-07T07:15:00+09:00'
 category: Science & Tech
 tags:
@@ -17,13 +17,14 @@ tags:
 - CleanEnergy
 translationSlug: epfl-nuclear-fusion-44-year-h-mode-plasma-turbulence-breakthrough-2026
 heroImage: /images/mon-fus-jet.jpg
-heroAlt: 'Superheated plasma discharge and magnetic flux inside the Joint European
-  Torus (JET) tokamak (Photo: X. Litaudon et al., CC BY 3.0)'
-sourceNote: Cross-checked from December 5, 2026 ScienceDaily and SciTechDaily coverage
-  of EPFL (École Polytechnique Fédérale de Lausanne) plasma physics research.
-affiliateDisclosure: 'Note: This article is an educational physics and energy report
-  based on published academic research coverage.'
+heroAlt: 'Superheated plasma discharge and magnetic flux inside the Joint European Torus (JET) tokamak
+  (Photo: X. Litaudon et al., CC BY 3.0)'
+sourceNote: Cross-checked from December 5, 2026 ScienceDaily and SciTechDaily coverage of EPFL (École
+  Polytechnique Fédérale de Lausanne) plasma physics research.
+affiliateDisclosure: 'Note: This article is an educational physics and energy report based on published
+  academic research coverage.'
 draft: false
+noindex: true
 ---
 
 For more than half a century, physicists chasing <strong>nuclear fusion</strong>—replicating the clean, virtually limitless energy that powers the Sun—have faced one relentless enemy inside donut-shaped magnetic reactors called <strong>tokamaks</strong>: swirling **plasma turbulence** that drains vital heat faster than reactors can trap it.

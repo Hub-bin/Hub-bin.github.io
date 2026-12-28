@@ -29,6 +29,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      site_origin: ${{ steps.pages.outputs.origin }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -52,6 +54,9 @@ jobs:
           PUBLIC_ADSENSE_CLIENT: ${{ vars.PUBLIC_ADSENSE_CLIENT }}
           PUBLIC_ADSENSE_SLOT_TOP: ${{ vars.PUBLIC_ADSENSE_SLOT_TOP }}
           PUBLIC_ADSENSE_SLOT_BOTTOM: ${{ vars.PUBLIC_ADSENSE_SLOT_BOTTOM }}
+          PUBLIC_ADSENSE_SLOT_TOOL: ${{ vars.PUBLIC_ADSENSE_SLOT_TOOL }}
+          PUBLIC_AFFILIATE_ENABLED: ${{ vars.PUBLIC_AFFILIATE_ENABLED }}
+          PUBLIC_COUPANG_ENABLED: ${{ vars.PUBLIC_COUPANG_ENABLED }}
           PUBLIC_GOOGLE_VERIFICATION: ${{ vars.PUBLIC_GOOGLE_VERIFICATION }}
           PUBLIC_NAVER_VERIFICATION: ${{ vars.PUBLIC_NAVER_VERIFICATION }}
           PUBLIC_GA_ID: ${{ vars.PUBLIC_GA_ID }}
@@ -114,7 +119,7 @@ jobs:
           fi
 
   notify_indexnow:
-    needs: deploy
+    needs: [build, deploy]
     runs-on: ubuntu-latest
     continue-on-error: true
     steps:
@@ -130,4 +135,4 @@ jobs:
         run: python3 -m pip install --quiet requests
 
       - name: Submit sitemap URLs to IndexNow (Bing / DuckDuckGo / AI Search)
-        run: python3 pipeline/indexnow_ping.py --site "https://hub-bin.github.io"
+        run: python3 pipeline/indexnow_ping.py --site "${{ needs.build.outputs.site_origin || 'https://hub-bin.github.io' }}"

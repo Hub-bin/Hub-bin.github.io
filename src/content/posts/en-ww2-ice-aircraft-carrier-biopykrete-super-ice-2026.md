@@ -1,10 +1,9 @@
 ---
 lang: en
-title: How a Forgotten WWII 'Ice Aircraft Carrier' Project Inspired Concrete-Strong
-  'Super Ice'
-description: Inspired by Pykrete—a bizarre 1940s ice-and-sawdust composite meant for
-  an unsinkable WWII aircraft carrier—researchers have engineered 'BioPykrete,' a
-  super ice 10 times stronger than ordinary ice that rivals concrete.
+title: How a Forgotten WWII 'Ice Aircraft Carrier' Project Inspired Concrete-Strong 'Super Ice'
+description: Inspired by Pykrete—a bizarre 1940s ice-and-sawdust composite meant for an unsinkable WWII
+  aircraft carrier—researchers have engineered 'BioPykrete,' a super ice 10 times stronger than ordinary
+  ice that rivals concrete.
 pubDate: '2026-12-02T08:10:00+09:00'
 category: Knowledge
 tags:
@@ -15,21 +14,13 @@ tags:
 - ArcticEngineering
 translationSlug: ww2-ice-aircraft-carrier-biopykrete-super-ice-2026
 heroImage: /images/ice-glacier-wall.jpg
-heroAlt: 'Massive expanse of Arctic glacier ice and sea ice observed during NASA Operation
-  IceBridge (Photo: NASA ICE, Public Domain, Wikimedia Commons)'
-sourceNote: 'Based on ScienceDaily''s December 2026 report and cross-checked against
-  Professor Ido Braslavsky''s BioPykrete study at the Hebrew University of Jerusalem
-  (Colloids and Surfaces B: Biointerfaces) alongside WWII Project Habakkuk archives.'
-affiliateItems:
-- badge: Recommended Reading
-  title: Books on Materials Science & Extraordinary WWII Inventions
-  subtitle: Discover the surprising history of engineered materials, from reinforced
-    concrete to bio-inspired nanocomposites.
-  url: https://www.amazon.com/s?k=materials+science+popular+books+WWII+inventions+pykrete
-  buttonText: Explore Books →
-affiliateDisclosure: 'Note: Further reading links may include affiliate links at no
-  extra cost to you.'
+heroAlt: 'Massive expanse of Arctic glacier ice and sea ice observed during NASA Operation IceBridge (Photo:
+  NASA ICE, Public Domain, Wikimedia Commons)'
+sourceNote: 'Based on ScienceDaily''s December 2026 report and cross-checked against Professor Ido Braslavsky''s
+  BioPykrete study at the Hebrew University of Jerusalem (Colloids and Surfaces B: Biointerfaces) alongside
+  WWII Project Habakkuk archives.'
 draft: false
+noindex: true
 ---
 
 Ordinary ice is notoriously brittle: drop a heavy tool on a frozen slab and cracks race across it in milliseconds. Yet what if ice could behave less like fragile glass and more like <strong>structural concrete</strong>? Remarkably, a 2026 breakthrough in bio-engineered materials traces its direct lineage to one of World War II's wildest secret engineering plans—an unsinkable aircraft carrier carved out of reinforced ice.

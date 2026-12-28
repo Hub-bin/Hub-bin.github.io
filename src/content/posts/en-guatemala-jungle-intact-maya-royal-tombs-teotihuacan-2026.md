@@ -1,10 +1,10 @@
 ---
 lang: en
-title: Two Untouched 1,650-Year-Old Maya Royal Tombs Discovered in Guatemala—With
-  the Oldest Known Tortilla Griddle and Teotihuacan Clues
-description: Archaeologists working in Guatemala's Petén jungle uncovered two unlooted
-  Early Classic Maya royal tombs—containing a Chaak jade pendant and the Maya Lowlands'
-  oldest ceramic tortilla griddle—alongside a nearby ritual shaft linked to Teotihuacan.
+title: Two Untouched 1,650-Year-Old Maya Royal Tombs Discovered in Guatemala—With the Oldest Known Tortilla
+  Griddle and Teotihuacan Clues
+description: Archaeologists working in Guatemala's Petén jungle uncovered two unlooted Early Classic Maya
+  royal tombs—containing a Chaak jade pendant and the Maya Lowlands' oldest ceramic tortilla griddle—alongside
+  a nearby ritual shaft linked to Teotihuacan.
 pubDate: '2026-12-04T10:15:00+09:00'
 category: World & Culture
 tags:
@@ -17,14 +17,14 @@ tags:
 - NationalGeographic
 translationSlug: guatemala-jungle-intact-maya-royal-tombs-teotihuacan-2026
 heroImage: /images/maya-tikal-jungle.jpg
-heroAlt: 'Ancient Maya pyramid rising above the dense rainforest canopy of Petén,
-  Guatemala (Photo: Jeanne Menjoulet, CC BY 2.0)'
-sourceNote: Cross-checked from December 2026 announcements by Guatemala's Ministry
-  of Culture and Sports, National Geographic (Holmul Archaeological Project led by
-  Francisco Estrada-Belli), and Ars Technica.
-affiliateDisclosure: 'Note: This article is an independent science and history report
-  for informational purposes only.'
+heroAlt: 'Ancient Maya pyramid rising above the dense rainforest canopy of Petén, Guatemala (Photo: Jeanne
+  Menjoulet, CC BY 2.0)'
+sourceNote: Cross-checked from December 2026 announcements by Guatemala's Ministry of Culture and Sports,
+  National Geographic (Holmul Archaeological Project led by Francisco Estrada-Belli), and Ars Technica.
+affiliateDisclosure: 'Note: This article is an independent science and history report for informational
+  purposes only.'
 draft: false
+noindex: true
 ---
 
 Directly beneath a palace ransacked by looters decades ago, two sealed burial chambers holding **1,650-year-old Maya royalty** waited undisturbed in the Guatemalan rainforest.

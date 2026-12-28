@@ -1,11 +1,10 @@
 ---
 lang: en
-title: Burning Fat Without Starving? Inside the New Experimental Drug That Releases
-  a Hidden Brake on Cellular Metabolism
-description: Scientists at UT Health San Antonio have developed an experimental compound
-  that limits magnesium transport into mitochondria—keeping mice slim and protecting
-  their livers even on a high-fat, high-sugar diet. Here is how it differs from GLP-1
-  drugs.
+title: Burning Fat Without Starving? Inside the New Experimental Drug That Releases a Hidden Brake on
+  Cellular Metabolism
+description: Scientists at UT Health San Antonio have developed an experimental compound that limits magnesium
+  transport into mitochondria—keeping mice slim and protecting their livers even on a high-fat, high-sugar
+  diet. Here is how it differs from GLP-1 drugs.
 pubDate: '2026-12-02T14:48:00+09:00'
 category: Science & Tech
 tags:
@@ -16,24 +15,13 @@ tags:
 - Biotech
 translationSlug: mitochondria-magnesium-fat-burning-drug-obesity-study-2026
 heroImage: /images/fat-mitochondria-cell.jpg
-heroAlt: 'Fluorescence microscopy view of mitochondria networks powering a living
-  cell (Photo: Institute of Molecular Medicine I, University of Düsseldorf, CC BY
-  4.0, Wikimedia Commons)'
-sourceNote: Based on ScienceDaily's December 1, 2026 report and cross-checked against
-  research led by Dr. Madesh Muniswamy at the Center for Mitochondrial Medicine, UT
-  Health San Antonio.
-affiliateItems:
-- badge: Recommended Reading
-  title: Books on Mitochondrial Biology, Metabolism & Metabolic Health
-  subtitle: Explore how cellular powerhouses process fats and sugars and why metabolic
-    medicine is entering a new era.
-  url: https://www.amazon.com/s?k=mitochondria+metabolism+obesity+science+medical+books
-  buttonText: Explore Books →
-affiliateDisclosure: 'Note: This article reports early-stage preclinical science for
-  informational purposes only and is not medical advice. Further reading links may
-  include affiliate links at no extra cost to you.'
+heroAlt: 'Fluorescence microscopy view of mitochondria networks powering a living cell (Photo: Institute
+  of Molecular Medicine I, University of Düsseldorf, CC BY 4.0, Wikimedia Commons)'
+sourceNote: Based on ScienceDaily's December 1, 2026 report and cross-checked against research led by
+  Dr. Madesh Muniswamy at the Center for Mitochondrial Medicine, UT Health San Antonio.
 draft: false
-recommendedTool: "calerie-diet"
+recommendedTool: calerie-diet
+noindex: true
 ---
 
 Over the past few years, blockbuster GLP-1 drugs like Ozempic and Wegovy revolutionized weight management with a simple core strategy: signaling the brain and gut to **suppress appetite** so patients eat far less.

@@ -1,10 +1,9 @@
 ---
 lang: en
-title: Why the 'Take a Punch for Settlement Money' Myth Fails in Both Medicine and
-  Law
-description: A common urban myth claims getting hit in a street altercation guarantees
-  an easy legal payout. Drawing on South Korean criminal-civil practice and facial
-  trauma medicine, here is why that assumption is dangerously wrong.
+title: Why the 'Take a Punch for Settlement Money' Myth Fails in Both Medicine and Law
+description: A common urban myth claims getting hit in a street altercation guarantees an easy legal payout.
+  Drawing on South Korean criminal-civil practice and facial trauma medicine, here is why that assumption
+  is dangerously wrong.
 pubDate: '2026-12-01T16:10:00+09:00'
 category: Knowledge
 tags:
@@ -15,21 +14,12 @@ tags:
 - KoreaInsights
 translationSlug: assault-settlement-myth-medical-legal-reality
 heroImage: /images/assault-settlement-reality-hero.jpg
-heroAlt: Minimalist editorial illustration of a brass balance scale tilted heavily
-  by a cracked porcelain shield and medical cross against fading coins
-sourceNote: Written for general educational and public-safety awareness based on South
-  Korean criminal settlement practice, civil damages procedure, and clinical facial
-  trauma realities.
-affiliateItems:
-- badge: Recommended Reading
-  title: Everyday Legal Literacy & Situational Safety Guides
-  subtitle: Practical books on conflict de-escalation, personal safety, and understanding
-    civil liability.
-  url: https://www.amazon.com/s?k=conflict+de-escalation+personal+safety+guide
-  buttonText: Browse Guides →
-affiliateDisclosure: 'Note: Further reading links may include affiliate links at no
-  extra cost to you.'
+heroAlt: Minimalist editorial illustration of a brass balance scale tilted heavily by a cracked porcelain
+  shield and medical cross against fading coins
+sourceNote: Written for general educational and public-safety awareness based on South Korean criminal
+  settlement practice, civil damages procedure, and clinical facial trauma realities.
 draft: false
+noindex: true
 ---
 
 In late-night conversations—and frequently across online forums—people sometimes joke that if an argument escalates, the smartest financial move is to <strong>'let the other person throw the first punch and collect a big settlement.'</strong> Yet ask any emergency-room physician or litigation attorney, and they will tell you the exact same thing: in the real world, that calculation almost always ends in a devastating net loss.

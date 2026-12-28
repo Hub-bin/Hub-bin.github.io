@@ -1,11 +1,10 @@
 ---
 lang: en
-title: 'Making Cement in 20 Seconds With a Giant Microwave: How Stanford and UC Berkeley''s
-  Plasma Tech Could Slash Emissions by 90%'
-description: Traditional cement kilns burn fossil fuels for hours and produce roughly
-  8% of global CO₂. Stanford and UC Berkeley scientists used carbon fibers and microwave
-  plasma to hit 2,400°C—producing spec-compliant cement in 20 seconds and even recycling
-  old concrete.
+title: 'Making Cement in 20 Seconds With a Giant Microwave: How Stanford and UC Berkeley''s Plasma Tech
+  Could Slash Emissions by 90%'
+description: Traditional cement kilns burn fossil fuels for hours and produce roughly 8% of global CO₂.
+  Stanford and UC Berkeley scientists used carbon fibers and microwave plasma to hit 2,400°C—producing
+  spec-compliant cement in 20 seconds and even recycling old concrete.
 pubDate: '2026-12-02T14:42:00+09:00'
 category: Science & Tech
 tags:
@@ -16,21 +15,12 @@ tags:
 - MaterialsScience
 translationSlug: making-cement-in-20-seconds-microwave-plasma-stanford-berkeley-2026
 heroImage: /images/cement-kiln-plant.jpg
-heroAlt: 'Large-scale traditional Portland cement manufacturing plant and kilns (Photo:
-  Kotivalo, CC BY-SA 4.0, Wikimedia Commons)'
-sourceNote: Prompted by Ars Technica's December 1, 2026 coverage and cross-checked
-  against the joint Stanford University (Yi Cui) and UC Berkeley (Paolo Monteiro)
-  research on microwave-plasma cement synthesis.
-affiliateItems:
-- badge: Recommended Reading
-  title: Books on Climate Tech, Green Infrastructure & Industrial Decarbonization
-  subtitle: Explore how emerging electrification and materials science are transforming
-    cement, steel, and global construction.
-  url: https://www.amazon.com/s?k=decarbonizing+cement+steel+climate+tech+materials+science+books
-  buttonText: Explore Books →
-affiliateDisclosure: 'Note: Further reading links may include affiliate links at no
-  extra cost to you.'
+heroAlt: 'Large-scale traditional Portland cement manufacturing plant and kilns (Photo: Kotivalo, CC BY-SA
+  4.0, Wikimedia Commons)'
+sourceNote: Prompted by Ars Technica's December 1, 2026 coverage and cross-checked against the joint Stanford
+  University (Yi Cui) and UC Berkeley (Paolo Monteiro) research on microwave-plasma cement synthesis.
 draft: false
+noindex: true
 ---
 
 After water, concrete is the most consumed material on Earth—and **Portland cement** is the glue holding modern cities, bridges, and highways together. Yet the way humanity makes cement has barely changed in <strong>200 years</strong>: roasting limestone and clay inside colossal fossil-fuel-burning rotary kilns at roughly <strong>1,450°C for hours</strong>. Because of its extreme heat demands and chemical calcination, cement alone generates roughly <strong>8% of global CO₂ emissions</strong>.

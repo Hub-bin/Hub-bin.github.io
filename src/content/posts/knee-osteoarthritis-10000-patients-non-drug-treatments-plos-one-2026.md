@@ -1,8 +1,8 @@
 ---
 lang: ko
 title: 무릎 관절염 환자 약 1만 명 대규모 연구 결과 — 비싼 첨단 시술보다 '무릎 보호대·수중 운동·근력 운동'이 압도적 1위였다
-description: 국제 학술지 PLOS One에 발표된 무릎 퇴행성 관절염 환자 약 1만 명(임상시험 139건) 네트워크 메타분석 결과, 비약물
-  치료 중 무릎 보호대·수중 치료·규칙적 운동이 통증 완화와 기능 회복에서 최상위권에 올랐습니다.
+description: 국제 학술지 PLOS One에 발표된 무릎 퇴행성 관절염 환자 약 1만 명(임상시험 139건) 네트워크 메타분석 결과, 비약물 치료 중 무릎 보호대·수중 치료·규칙적
+  운동이 통증 완화와 기능 회복에서 최상위권에 올랐습니다.
 pubDate: '2026-12-07T07:20:00+09:00'
 category: 지식·상식
 tags:
@@ -15,21 +15,19 @@ tags:
 - 건강상식
 translationSlug: knee-osteoarthritis-10000-patients-non-drug-treatments-plos-one-2026
 heroImage: /images/mon-knee-physio.jpg
-heroAlt: '물리치료사의 안내에 따라 무릎과 하지 근력 재활 운동을 수행하는 모습 (사진: U.S. Air Force / Chanceler Nardone,
-  Public Domain)'
-sourceNote: 국제 학술지 PLOS One에 게재된 139건 임상시험(환자 약 1만 명) 네트워크 메타분석 논문 및 사이언스데일리·뉴스메디컬
-  보도를 교차 확인해 재구성했습니다.
+heroAlt: '물리치료사의 안내에 따라 무릎과 하지 근력 재활 운동을 수행하는 모습 (사진: U.S. Air Force / Chanceler Nardone, Public Domain)'
+sourceNote: 국제 학술지 PLOS One에 게재된 139건 임상시험(환자 약 1만 명) 네트워크 메타분석 논문 및 사이언스데일리·뉴스메디컬 보도를 교차 확인해 재구성했습니다.
 affiliateItems:
 - badge: 추천 도서 · 무릎·관절 재활
   title: 무릎 관절염 예방과 올바른 하체 근력·재활 운동 도서 살펴보기
   subtitle: 약물 의존을 줄이고 관절 수명을 지키는 과학적 무릎 운동법과 생활 관리서 검색
   url: https://www.yes24.com/Product/Search?domain=ALL&query=%EB%AC%B4%EB%A6%8E+%EA%B4%80%EC%A0%88%EC%97%BC+%EC%9E%AC%ED%99%9C+%EC%9A%B4%EB%8F%99
   buttonText: 관련 도서 보기 →
-affiliateDisclosure: '안내: 본 글은 학술지 PLOS One에 발표된 대규모 메타분석 연구를 바탕으로 작성된 건강 교양 정보이며,
-  개인의 의학적 진단이나 전문 치료를 대체하지 않습니다. 추천 링크는 추가 독서를 돕기 위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할
-  수 있습니다.'
+affiliateDisclosure: '안내: 본 글은 학술지 PLOS One에 발표된 대규모 메타분석 연구를 바탕으로 작성된 건강 교양 정보이며, 개인의 의학적 진단이나 전문 치료를
+  대체하지 않습니다. 추천 링크는 추가 독서를 돕기 위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
 xShare: true
 draft: false
+noindex: true
 ---
 
 계단을 오르내릴 때마다 무릎이 시큰거리는 <strong>퇴행성 무릎 관절염(Knee Osteoarthritis)</strong>은 중장년층뿐 아니라 스포츠 손상을 겪은 젊은 층까지 전 세계 수억 명을 괴롭히는 대표 만성 질환입니다. 통증이 심해지면 흔히 진통소염제(NSAIDs)를 복용하거나 병원에서 고가의 첨단 물리치료 장비를 찾곤 합니다.

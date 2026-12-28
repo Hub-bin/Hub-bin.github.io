@@ -1,10 +1,10 @@
 ---
 lang: en
-title: Living Brain Cells as Computer Chips? Inside Princeton's Biocomputing Breakthrough
-  and the Future of Low-Power AI
-description: Princeton scientists have woven microscopic 3D electronics directly inside
-  tens of thousands of living neurons—creating a biological computing device that
-  learns signal patterns and points toward vastly more energy-efficient AI.
+title: Living Brain Cells as Computer Chips? Inside Princeton's Biocomputing Breakthrough and the Future
+  of Low-Power AI
+description: Princeton scientists have woven microscopic 3D electronics directly inside tens of thousands
+  of living neurons—creating a biological computing device that learns signal patterns and points toward
+  vastly more energy-efficient AI.
 pubDate: '2026-12-02T08:30:00+09:00'
 category: Science & Tech
 tags:
@@ -15,21 +15,12 @@ tags:
 - Neuroengineering
 translationSlug: princeton-living-brain-cell-biocomputer-ai-energy-2026
 heroImage: /images/bio-neurons-microscope.jpg
-heroAlt: 'Star-shaped network of living neurons captured via fluorescence microscopy
-  (Photo: Madalena Simões-Abade, CC BY-SA 4.0, Wikimedia Commons)'
-sourceNote: Based on ScienceDaily's November 30, 2026 report and cross-checked against
-  Princeton University's study published in Nature Electronics on 3D micro-instrumented
-  living neural networks.
-affiliateItems:
-- badge: Recommended Reading
-  title: Books on Neuroscience, Neuromorphic Chips & Biological Intelligence
-  subtitle: Explore how the human brain achieves extraordinary intelligence on 20
-    watts—and how engineers are trying to copy it.
-  url: https://www.amazon.com/s?k=neuromorphic+computing+neuroscience+artificial+intelligence+books
-  buttonText: Explore Books →
-affiliateDisclosure: 'Note: Further reading links may include affiliate links at no
-  extra cost to you.'
+heroAlt: 'Star-shaped network of living neurons captured via fluorescence microscopy (Photo: Madalena
+  Simões-Abade, CC BY-SA 4.0, Wikimedia Commons)'
+sourceNote: Based on ScienceDaily's November 30, 2026 report and cross-checked against Princeton University's
+  study published in Nature Electronics on 3D micro-instrumented living neural networks.
 draft: false
+noindex: true
 ---
 
 Training and running today's frontier AI models requires megawatt-scale data centers that consume as much electricity as small cities. Yet the human brain effortlessly handles vision, language, reasoning, and motor control on <strong>roughly 20 watts of power</strong>—less than a dim household lightbulb.

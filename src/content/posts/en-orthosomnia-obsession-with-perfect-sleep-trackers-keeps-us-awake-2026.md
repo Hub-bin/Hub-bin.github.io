@@ -1,10 +1,10 @@
 ---
 lang: en
-title: 'Why Chasing a ''Perfect Sleep Score'' Keeps You Awake: Inside Orthosomnia
-  and the Limits of Sleep Trackers'
-description: Smartwatches and smart rings promised better rest—yet obsessing over
-  nightly sleep scores can trigger performance anxiety and worsen insomnia. Here is
-  the science behind orthosomnia and how to break the cycle.
+title: 'Why Chasing a ''Perfect Sleep Score'' Keeps You Awake: Inside Orthosomnia and the Limits of Sleep
+  Trackers'
+description: Smartwatches and smart rings promised better rest—yet obsessing over nightly sleep scores
+  can trigger performance anxiety and worsen insomnia. Here is the science behind orthosomnia and how
+  to break the cycle.
 pubDate: '2026-12-11T09:20:00+09:00'
 category: Knowledge
 tags:
@@ -17,13 +17,14 @@ tags:
 - Wellness
 translationSlug: orthosomnia-obsession-with-perfect-sleep-trackers-keeps-us-awake-2026
 heroImage: /images/fri-slp-watch.jpg
-heroAlt: 'Optical heart-rate and motion sensors on the back of a consumer smartwatch
-  (Photo: Mliu92, CC BY-SA 3.0)'
-sourceNote: Cross-checked from sleep-medicine reviews in Sleep Medicine Reviews, American
-  Academy of Sleep Medicine (AASM) guidance, and December 2026 ScienceDaily coverage.
-affiliateDisclosure: 'Note: This article is an educational overview of sleep psychology
-  and consumer wearable research and is not medical advice.'
+heroAlt: 'Optical heart-rate and motion sensors on the back of a consumer smartwatch (Photo: Mliu92, CC
+  BY-SA 3.0)'
+sourceNote: Cross-checked from sleep-medicine reviews in Sleep Medicine Reviews, American Academy of Sleep
+  Medicine (AASM) guidance, and December 2026 ScienceDaily coverage.
+affiliateDisclosure: 'Note: This article is an educational overview of sleep psychology and consumer wearable
+  research and is not medical advice.'
 draft: false
+noindex: true
 ---
 
 Before even noticing how rested they actually feel, millions of people wake up and immediately check their phone for a verdict: <strong>last night's sleep score</strong>. Seeing a red warning that you fell 20 minutes short on "deep sleep" can instantly drain your mood—and quietly sabotage tonight's bedtime, too.

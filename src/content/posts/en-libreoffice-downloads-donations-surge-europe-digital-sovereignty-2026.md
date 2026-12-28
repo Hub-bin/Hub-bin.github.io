@@ -1,10 +1,10 @@
 ---
 lang: en
-title: 'Why LibreOffice Downloads Hit 6 Million a Month: Europe''s Digital Sovereignty
-  Push and the Backlash Against Forced AI Bloat'
-description: The Document Foundation reported a 61.6% YoY surge in LibreOffice downloads—approaching
-  6 million in November 2026—alongside a 71.4% jump in donations as European agencies
-  and everyday users seek independent alternatives to U.S. tech.
+title: 'Why LibreOffice Downloads Hit 6 Million a Month: Europe''s Digital Sovereignty Push and the Backlash
+  Against Forced AI Bloat'
+description: The Document Foundation reported a 61.6% YoY surge in LibreOffice downloads—approaching 6
+  million in November 2026—alongside a 71.4% jump in donations as European agencies and everyday users
+  seek independent alternatives to U.S. tech.
 pubDate: '2026-12-12T18:00:00+09:00'
 category: World & Culture
 tags:
@@ -17,13 +17,14 @@ tags:
 - TechTrends
 translationSlug: libreoffice-downloads-donations-surge-europe-digital-sovereignty-2026
 heroImage: /images/wk2-lib-logo.png
-heroAlt: 'LibreOffice Writer open-source word processor desktop interface (Photo:
-  Hérisson grognon, CC BY-SA 4.0)'
-sourceNote: Cross-checked from December 2026 statistics released by The Document Foundation
-  and coverage across Slashdot, Hacker News, and European tech outlets.
-affiliateDisclosure: 'Note: This article is an independent technology and digital-policy
-  report prepared for general informational purposes.'
+heroAlt: 'LibreOffice Writer open-source word processor desktop interface (Photo: Hérisson grognon, CC
+  BY-SA 4.0)'
+sourceNote: Cross-checked from December 2026 statistics released by The Document Foundation and coverage
+  across Slashdot, Hacker News, and European tech outlets.
+affiliateDisclosure: 'Note: This article is an independent technology and digital-policy report prepared
+  for general informational purposes.'
 draft: false
+noindex: true
 ---
 
 In a software market dominated by recurring cloud subscriptions and mandatory AI sidebars, one of open-source computing's oldest flagships is experiencing a dramatic renaissance. In <strong>December 2026</strong>, **The Document Foundation** revealed that both downloads and grassroots donations for **LibreOffice** surged to historic highs throughout the autumn—propelled largely by a wave of European public agencies and individuals rethinking their dependence on U.S. Big Tech.

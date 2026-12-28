@@ -36,18 +36,26 @@ function readFrontmatterField(frontmatter, key) {
   return match ? unquoteYamlScalar(match[1]) : '';
 }
 
-function buildSitemapLastmodMap() {
-  const map = new Map();
+function normalizeRelPath(urlStr) {
+  const decodedPath = decodeURIComponent(new URL(urlStr).pathname);
+  return cleanBase && decodedPath.startsWith(cleanBase)
+    ? decodedPath.slice(cleanBase.length) || '/'
+    : decodedPath;
+}
+
+function buildSitemapMetadata() {
+  const lastmodMap = new Map();
+  const noindexPaths = new Set();
   const postsDir = path.resolve(process.cwd(), 'src/content/posts');
-  if (!fs.existsSync(postsDir)) return map;
+  if (!fs.existsSync(postsDir)) return { lastmodMap, noindexPaths };
 
   const nowMs = Date.now();
   const includeFuture = process.env.INCLUDE_FUTURE_POSTS === 'true';
 
   const setLatest = (routePath, isoDate) => {
-    const prev = map.get(routePath);
+    const prev = lastmodMap.get(routePath);
     if (!prev || isoDate > prev) {
-      map.set(routePath, isoDate);
+      lastmodMap.set(routePath, isoDate);
     }
   };
 
@@ -59,6 +67,15 @@ function buildSitemapLastmodMap() {
     const fm = fmMatch[1];
 
     if (readFrontmatterField(fm, 'draft') === 'true') continue;
+
+    const lang = readFrontmatterField(fm, 'lang') || 'ko';
+    const id = filename.slice(0, -3);
+    const postPath = lang === 'en' ? `/en/posts/${id.replace(/^en-/, '')}/` : `/posts/${id}/`;
+
+    if (readFrontmatterField(fm, 'noindex') === 'true') {
+      noindexPaths.add(postPath);
+      continue;
+    }
 
     const pubRaw = readFrontmatterField(fm, 'pubDate');
     const pubDate = pubRaw ? new Date(pubRaw) : null;
@@ -72,21 +89,16 @@ function buildSitemapLastmodMap() {
         ? updatedDate
         : pubDate;
     const iso = effectiveDate.toISOString();
-
-    const lang = readFrontmatterField(fm, 'lang') || 'ko';
     const category = readFrontmatterField(fm, 'category');
-    const id = filename.slice(0, -3);
 
+    setLatest(postPath, iso);
     if (lang === 'en') {
-      const cleanSlug = id.replace(/^en-/, '');
-      setLatest(`/en/posts/${cleanSlug}/`, iso);
       setLatest('/en/', iso);
       setLatest('/en/archive/', iso);
       if (category) {
         setLatest(`/en/category/${toUrlSlug(category)}/`, iso);
       }
     } else {
-      setLatest(`/posts/${id}/`, iso);
       setLatest('/', iso);
       setLatest('/archive/', iso);
       if (category) {
@@ -95,10 +107,10 @@ function buildSitemapLastmodMap() {
     }
   }
 
-  return map;
+  return { lastmodMap, noindexPaths };
 }
 
-const sitemapLastmodMap = buildSitemapLastmodMap();
+const { lastmodMap: sitemapLastmodMap, noindexPaths: sitemapNoindexPaths } = buildSitemapMetadata();
 
 function rehypeBaseImages(basePath) {
   const normalizedBase = basePath.endsWith('/') ? basePath.slice(0, -1) : basePath;
@@ -125,7 +137,14 @@ export default defineConfig({
   trailingSlash: 'always',
   integrations: [
     sitemap({
-      filter: (page) => !page.includes('/tags/'),
+      filter: (page) => {
+        if (page.includes('/tags/')) return false;
+        try {
+          return !sitemapNoindexPaths.has(normalizeRelPath(page));
+        } catch {
+          return true;
+        }
+      },
       i18n: {
         defaultLocale: 'ko',
         locales: {
@@ -135,12 +154,7 @@ export default defineConfig({
       },
       serialize(item) {
         try {
-          const decodedPath = decodeURIComponent(new URL(item.url).pathname);
-          const relPath =
-            cleanBase && decodedPath.startsWith(cleanBase)
-              ? decodedPath.slice(cleanBase.length) || '/'
-              : decodedPath;
-          const lastmod = sitemapLastmodMap.get(relPath);
+          const lastmod = sitemapLastmodMap.get(normalizeRelPath(item.url));
           if (lastmod) {
             item.lastmod = lastmod;
           }

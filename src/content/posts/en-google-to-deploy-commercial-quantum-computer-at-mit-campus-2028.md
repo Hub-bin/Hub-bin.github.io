@@ -1,11 +1,10 @@
 ---
 lang: en
-title: 'Google''s First On-Premises Quantum Computer Is Heading to MIT in 2028: Why
-  Physical Proximity Still Matters'
-description: Google Quantum AI and MIT announced a landmark multi-year deal on December
-  9, 2026 to install a commercial superconducting quantum computer directly inside
-  MIT's new Quantum Systems Laboratory—beginning installation in 2027 and going live
-  in 2028.
+title: 'Google''s First On-Premises Quantum Computer Is Heading to MIT in 2028: Why Physical Proximity
+  Still Matters'
+description: Google Quantum AI and MIT announced a landmark multi-year deal on December 9, 2026 to install
+  a commercial superconducting quantum computer directly inside MIT's new Quantum Systems Laboratory—beginning
+  installation in 2027 and going live in 2028.
 pubDate: '2026-12-10T07:15:00+09:00'
 category: Science & Tech
 tags:
@@ -18,13 +17,14 @@ tags:
 - ScienceNews
 translationSlug: google-to-deploy-commercial-quantum-computer-at-mit-campus-2028
 heroImage: /images/thu-qtm-mit.jpg
-heroAlt: 'The Great Dome at the Massachusetts Institute of Technology in Cambridge,
-  Massachusetts (Photo: Peacearth, CC BY-SA 4.0)'
-sourceNote: Cross-checked from the December 9, 2026 joint announcement by Google Quantum
-  AI and MIT, plus coverage by Ars Technica and The Quantum Insider/Quantum Zeitgeist.
-affiliateDisclosure: 'Note: This article is an independent technology and scientific
-  infrastructure report prepared for general informational purposes.'
+heroAlt: 'The Great Dome at the Massachusetts Institute of Technology in Cambridge, Massachusetts (Photo:
+  Peacearth, CC BY-SA 4.0)'
+sourceNote: Cross-checked from the December 9, 2026 joint announcement by Google Quantum AI and MIT, plus
+  coverage by Ars Technica and The Quantum Insider/Quantum Zeitgeist.
+affiliateDisclosure: 'Note: This article is an independent technology and scientific infrastructure report
+  prepared for general informational purposes.'
 draft: false
+noindex: true
 ---
 
 Until now, Google's cutting-edge superconducting quantum processors have lived exclusively behind the locked doors of Google's own private laboratories, accessible to outsiders only through tightly gated collaborations or remote cloud interfaces. That era is about to shift.

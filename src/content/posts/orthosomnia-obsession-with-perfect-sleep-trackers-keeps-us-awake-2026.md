@@ -1,8 +1,8 @@
 ---
 lang: ko
 title: '''수면 점수 90점''을 노릴수록 잠이 달아난다 — 스마트워치 시대의 역설 ''오르소솜니아(Orthosomnia)'''
-description: 스마트워치와 스마트링으로 깊은 수면·렘수면 점수를 매일 채점하는 습관이 오히려 불면증을 키울 수 있습니다. 수면의학이 경고하는
-  '오르소솜니아(완벽한 수면 집착증)'의 심리 메커니즘과 소비자 웨어러블의 한계, 건강한 수면 회복법을 정리했습니다.
+description: 스마트워치와 스마트링으로 깊은 수면·렘수면 점수를 매일 채점하는 습관이 오히려 불면증을 키울 수 있습니다. 수면의학이 경고하는 '오르소솜니아(완벽한 수면 집착증)'의
+  심리 메커니즘과 소비자 웨어러블의 한계, 건강한 수면 회복법을 정리했습니다.
 pubDate: '2026-12-11T09:20:00+09:00'
 category: 지식·상식
 tags:
@@ -16,18 +16,19 @@ tags:
 translationSlug: orthosomnia-obsession-with-perfect-sleep-trackers-keeps-us-awake-2026
 heroImage: /images/fri-slp-watch.jpg
 heroAlt: '심박수와 움직임을 측정해 수면 지표를 추정하는 스마트워치 후면 광학 센서 (사진: Mliu92, CC BY-SA 3.0)'
-sourceNote: 국제 수면의학 학술지 Sleep Medicine Reviews 및 미국수면의학회(AASM)·사이언스데일리(ScienceDaily,
-  2026년 12월) 보도를 교차 확인해 재구성했습니다.
+sourceNote: 국제 수면의학 학술지 Sleep Medicine Reviews 및 미국수면의학회(AASM)·사이언스데일리(ScienceDaily, 2026년 12월) 보도를 교차
+  확인해 재구성했습니다.
 affiliateItems:
 - badge: 추천 도서 · 수면의학·인지행동치료
   title: 불면증 극복과 수면 과학의 원리를 다룬 교양서 살펴보기
   subtitle: 완벽한 수면 강박에서 벗어나 자연스러운 생체 리듬을 되찾는 수면 의학 도서 검색
   url: https://www.yes24.com/Product/Search?domain=ALL&query=%EC%88%98%EB%A9%B4+%EA%B3%BC%ED%95%99+%EB%B6%88%EB%A9%B4%EC%A6%9D+%EC%9D%B8%EC%A7%80%ED%96%89%EB%8F%99%EC%B9%98%EB%A3%8C
   buttonText: 관련 도서 보기 →
-affiliateDisclosure: '안내: 본 글은 수면의학 학술 리뷰와 과학 외신 보도를 바탕으로 작성된 건강 교양 콘텐츠이며 개인의 의학적
-  진단을 대체하지 않습니다. 추천 링크는 추가 독서를 돕기 위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
+affiliateDisclosure: '안내: 본 글은 수면의학 학술 리뷰와 과학 외신 보도를 바탕으로 작성된 건강 교양 콘텐츠이며 개인의 의학적 진단을 대체하지 않습니다. 추천 링크는
+  추가 독서를 돕기 위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
 xShare: true
 draft: false
+noindex: true
 ---
 
 아침에 눈을 뜨자마자 몸이 개운한지 느껴보기도 전에 스마트폰 앱부터 열어 <strong>'어젯밤 수면 점수'</strong>를 확인하는 사람이 부쩍 늘었습니다. "깊은 수면이 18분 부족합니다", "회복 점수가 68점에 그쳤습니다"라는 빨간 경고 문구를 보는 순간, 멀쩡하던 아침 컨디션까지 단숨에 무거워지곤 하죠.

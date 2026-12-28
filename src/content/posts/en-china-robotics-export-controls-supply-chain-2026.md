@@ -1,11 +1,10 @@
 ---
 lang: en
-title: 'China''s New Robotics Export Controls Explained: Why Integrated Joints and
-  Software Put US Humanoid Plans on Alert'
-description: Starting December 29, 2026, China's expanded dual-use export controls
-  will require licenses for high-spec legged robots, integrated joint actuators, and
-  specialized robotics software. Here is what it means for Tesla Optimus and the global
-  physical AI supply chain.
+title: 'China''s New Robotics Export Controls Explained: Why Integrated Joints and Software Put US Humanoid
+  Plans on Alert'
+description: Starting December 29, 2026, China's expanded dual-use export controls will require licenses
+  for high-spec legged robots, integrated joint actuators, and specialized robotics software. Here is
+  what it means for Tesla Optimus and the global physical AI supply chain.
 pubDate: '2026-12-02T07:20:00+09:00'
 category: Science & Tech
 tags:
@@ -16,21 +15,13 @@ tags:
 - Robotics
 translationSlug: china-robotics-export-controls-supply-chain-2026
 heroImage: /images/robot-shanghai-port.jpg
-heroAlt: 'Container cranes and global shipping vessels at Shanghai Yangshan Deep-Water
-  Port (Photo: Bruno Corpet (Quoique), CC BY-SA 3.0, Wikimedia Commons)'
-sourceNote: Prompted by Ars Technica's reporting on China's robotics export rules
-  and cross-checked against public summaries of the Ministry of Commerce and General
-  Administration of Customs dual-use export control framework.
-affiliateItems:
-- badge: Recommended Reading
-  title: Books on Robotics Engineering & Global Tech Supply Chains
-  subtitle: Explore how actuator mechanics, embodied AI, and international trade policy
-    are reshaping modern manufacturing.
-  url: https://www.amazon.com/s?k=humanoid+robotics+engineering+global+supply+chain
-  buttonText: Explore Books →
-affiliateDisclosure: 'Note: Further reading links may include affiliate links at no
-  extra cost to you.'
+heroAlt: 'Container cranes and global shipping vessels at Shanghai Yangshan Deep-Water Port (Photo: Bruno
+  Corpet (Quoique), CC BY-SA 3.0, Wikimedia Commons)'
+sourceNote: Prompted by Ars Technica's reporting on China's robotics export rules and cross-checked against
+  public summaries of the Ministry of Commerce and General Administration of Customs dual-use export control
+  framework.
 draft: false
+noindex: true
 ---
 
 For the past several years, the US-China technology rivalry has revolved mostly around advanced AI semiconductors and critical minerals. Now the strategic frontier is expanding directly into <strong>embodied AI</strong>—the physical machines designed to walk, lift, and operate autonomously in factories and public spaces.

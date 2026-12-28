@@ -1,10 +1,10 @@
 ---
 lang: en
-title: 'China Moves to Regulate Human-Robot Relationships: Inside the Proposed ''Emotion
-  Kill Switch'' for Humanoid Companions'
-description: China's MIIT has proposed sweeping draft rules to curb excessive emotional
-  dependency on humanoid robots—requiring periodic machine reminders, explicit physical-contact
-  consent, and a one-click emotion kill switch as household deployment accelerates.
+title: 'China Moves to Regulate Human-Robot Relationships: Inside the Proposed ''Emotion Kill Switch''
+  for Humanoid Companions'
+description: China's MIIT has proposed sweeping draft rules to curb excessive emotional dependency on
+  humanoid robots—requiring periodic machine reminders, explicit physical-contact consent, and a one-click
+  emotion kill switch as household deployment accelerates.
 pubDate: '2026-12-04T10:20:00+09:00'
 category: World & Culture
 tags:
@@ -16,14 +16,13 @@ tags:
 - TechnologyPolicy
 translationSlug: china-humanoid-robot-emotional-companionship-regulation-2026
 heroImage: /images/rob-humanoid-front.jpg
-heroAlt: 'A modern humanoid robot designed for human-facing interaction (Photo: Syced,
-  CC0)'
-sourceNote: Cross-checked from BBC World coverage (December 2026) and reporting on
-  draft humanoid-robot governance rules issued by China's Ministry of Industry and
-  Information Technology (MIIT).
-affiliateDisclosure: 'Note: This article is an independent technology and society
-  analysis for informational purposes only.'
+heroAlt: 'A modern humanoid robot designed for human-facing interaction (Photo: Syced, CC0)'
+sourceNote: Cross-checked from BBC World coverage (December 2026) and reporting on draft humanoid-robot
+  governance rules issued by China's Ministry of Industry and Information Technology (MIIT).
+affiliateDisclosure: 'Note: This article is an independent technology and society analysis for informational
+  purposes only.'
 draft: false
+noindex: true
 ---
 
 For decades, the question of whether humans should form romantic or deeply emotional bonds with lifelike machines belonged squarely to science fiction. Now, as humanoid robots prepare to enter ordinary living rooms at commercial scale, China is moving to draw that boundary in law.

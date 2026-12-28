@@ -1,8 +1,8 @@
 ---
 lang: ko
 title: 마릴린 먼로마저 넘었다 — 다이애나 왕세자비 '복수의 드레스', 뉴욕 소더비 경매서 역대 의상 최고가 720만 달러 기록
-description: 1994년 6월 29일 찰스 왕세자의 TV 불륜 고백 당일 밤 다이애나 왕세자비가 입었던 전설적 블랙 실크 '복수의 드레스'가
-  2026년 12월 9일 뉴욕 소더비 경매에서 낙찰가 580만 달러(수수료 포함 약 720만 달러)로 세계 의상 경매 사상 최고가를 경신했습니다.
+description: 1994년 6월 29일 찰스 왕세자의 TV 불륜 고백 당일 밤 다이애나 왕세자비가 입었던 전설적 블랙 실크 '복수의 드레스'가 2026년 12월 9일 뉴욕 소더비
+  경매에서 낙찰가 580만 달러(수수료 포함 약 720만 달러)로 세계 의상 경매 사상 최고가를 경신했습니다.
 pubDate: '2026-12-10T07:20:00+09:00'
 category: 세계·문화
 tags:
@@ -15,20 +15,19 @@ tags:
 - 세계문화
 translationSlug: princess-diana-revenge-dress-sells-for-5-8m-world-record-sothebys-2026
 heroImage: /images/thu-dia-portrait.jpg
-heroAlt: '전 세계의 사랑을 받았던 고(故) 다이애나 웨일스 공비의 생전 공식 행사 모습 (사진: John Mathew Smith, CC BY-SA
-  2.0)'
-sourceNote: BBC World, CNN, 가디언, 소더비(Sotheby's) 뉴욕 경매 공식 발표(2026년 12월 9일)를 교차 확인해
-  재구성했습니다.
+heroAlt: '전 세계의 사랑을 받았던 고(故) 다이애나 웨일스 공비의 생전 공식 행사 모습 (사진: John Mathew Smith, CC BY-SA 2.0)'
+sourceNote: BBC World, CNN, 가디언, 소더비(Sotheby's) 뉴욕 경매 공식 발표(2026년 12월 9일)를 교차 확인해 재구성했습니다.
 affiliateItems:
 - badge: 추천 도서 · 패션사·현대 문화사
   title: 다이애나 왕세자비와 20세기 패션·왕실 문화사 도서 살펴보기
   subtitle: 한 벌의 의상이 시대의 메시지가 된 패션 외교와 현대 대중문화사 교양서 검색
   url: https://www.yes24.com/Product/Search?domain=ALL&query=%EB%8B%A4%EC%9D%B4%EC%95%A0%EB%82%98+%EC%98%81%EA%B5%AD+%EC%99%95%EC%8B%A4+%ED%8C%A8%EC%85%98+%EC%97%AD%EC%82%AC
   buttonText: 관련 도서 보기 →
-affiliateDisclosure: '안내: 본 글은 공개된 해외 언론 보도와 소더비 경매 기록을 바탕으로 작성된 세계 문화 교양 콘텐츠입니다.
-  추천 링크는 추가 독서를 돕기 위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
+affiliateDisclosure: '안내: 본 글은 공개된 해외 언론 보도와 소더비 경매 기록을 바탕으로 작성된 세계 문화 교양 콘텐츠입니다. 추천 링크는 추가 독서를 돕기 위한
+  링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
 xShare: true
 draft: false
+noindex: true
 ---
 
 단 한 마디의 성명도, 단 한 번의 인터뷰도 없이 오직 <strong>검은 실크 드레스 한 벌</strong>로 전 세계 1면 헤드라인을 통째로 뒤집었던 밤이 있습니다. 32년이 흐른 <strong>2026년 12월 9일</strong>, 미국 뉴욕 소더비(Sotheby's) 경매장에서 그 전설적인 의상이 다시 한번 역사를 새로 썼습니다.

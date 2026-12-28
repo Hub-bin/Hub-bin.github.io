@@ -1,8 +1,8 @@
 ---
 lang: ko
 title: 2차 대전 '얼음 항공모함' 비밀 프로젝트에서 탄생한 '슈퍼 아이스' — 콘크리트만큼 단단한 얼음의 과학
-description: 제2차 세계대전 당시 영국이 철강 부족을 해결하려 추진했던 얼음 항공모함(하박국 프로젝트)과 파이크리트(Pykrete)에서
-  영감을 얻어, 예루살렘 히브리대 연구진이 콘크리트급 강도의 '바이오파이크리트' 슈퍼 얼음을 개발했습니다.
+description: 제2차 세계대전 당시 영국이 철강 부족을 해결하려 추진했던 얼음 항공모함(하박국 프로젝트)과 파이크리트(Pykrete)에서 영감을 얻어, 예루살렘 히브리대 연구진이
+  콘크리트급 강도의 '바이오파이크리트' 슈퍼 얼음을 개발했습니다.
 pubDate: '2026-12-02T08:10:00+09:00'
 category: 지식·상식
 tags:
@@ -14,9 +14,8 @@ tags:
 translationSlug: ww2-ice-aircraft-carrier-biopykrete-super-ice-2026
 heroImage: /images/ice-glacier-wall.jpg
 heroAlt: '북극 해역에 펼쳐진 거대한 빙하와 유빙 지대 (사진: NASA ICE, Public Domain, Wikimedia Commons)'
-sourceNote: 'ScienceDaily의 2026년 12월 보도를 바탕으로, 예루살렘 히브리대 이도 브라슬라브스키 교수팀의 BioPykrete
-  논문(Colloids and Surfaces B: Biointerfaces)과 제2차 세계대전 하박국 프로젝트(Project Habakkuk)
-  사료를 교차 확인해 정리했습니다.'
+sourceNote: 'ScienceDaily의 2026년 12월 보도를 바탕으로, 예루살렘 히브리대 이도 브라슬라브스키 교수팀의 BioPykrete 논문(Colloids and Surfaces
+  B: Biointerfaces)과 제2차 세계대전 하박국 프로젝트(Project Habakkuk) 사료를 교차 확인해 정리했습니다.'
 affiliateItems:
 - badge: 추천 도서 · 신소재·과학사
   title: 세상을 바꾼 신소재와 흥미로운 과학사 도서 살펴보기
@@ -25,6 +24,7 @@ affiliateItems:
   buttonText: 관련 도서 보기 →
 affiliateDisclosure: '안내: 추천 링크는 추가 독서를 돕기 위한 링크이며, 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
 draft: false
+noindex: true
 ---
 
 얼음은 차갑고 투명하지만 망치로 한 번만 내리쳐도 산산조각 나는 연약한 물질입니다. 그런데 만약 <strong>얼음을 콘크리트처럼 단단하고 충격에 쉽게 깨지지 않는 건축 자재</strong>로 바꿀 수 있다면 어떨까요? 믿기 어려운 이 아이디어가 80여 년 전 제2차 세계대전의 기상천외한 비밀 무기 계획에서 출발해, 2026년 최첨단 바이오 신소재로 화려하게 부활했습니다.

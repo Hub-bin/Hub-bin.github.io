@@ -1,8 +1,8 @@
 ---
 lang: ko
 title: 외계 생명체 흔적을 스스로 농축해 우주로 쏴 올린다? — 토성 얼음 위성 '엔셀라두스'의 천연 필터 비밀
-description: 국제 학술지 Science Advances에 발표된 연구에서 토성 얼음 위성 엔셀라두스의 남극 간헐천이 지하 바다의 유기 분자와
-  염분을 개별 얼음 알갱이마다 자연 분리·농축해 분출한다는 사실이 밝혀졌습니다. 외계 생명 탐사의 판도를 바꿀 발견을 정리했습니다.
+description: 국제 학술지 Science Advances에 발표된 연구에서 토성 얼음 위성 엔셀라두스의 남극 간헐천이 지하 바다의 유기 분자와 염분을 개별 얼음 알갱이마다 자연
+  분리·농축해 분출한다는 사실이 밝혀졌습니다. 외계 생명 탐사의 판도를 바꿀 발견을 정리했습니다.
 pubDate: '2026-12-13T09:00:00+09:00'
 category: 과학·테크
 tags:
@@ -15,20 +15,19 @@ tags:
 - 우주탐사
 translationSlug: saturn-icy-moon-enceladus-concentrates-alien-life-signatures-ice-grains-2026
 heroImage: /images/wk2-enc-moon.png
-heroAlt: 'NASA 카시니 탐사선이 근접 촬영한 토성의 얼음 위성 엔셀라두스 전경 (사진: Kevin M. Gill / NASA, CC BY
-  2.0)'
-sourceNote: 국제 학술지 Science Advances 게재 논문 및 사이언스데일리(ScienceDaily, 2026년 12월) 보도를 교차
-  확인해 재구성했습니다.
+heroAlt: 'NASA 카시니 탐사선이 근접 촬영한 토성의 얼음 위성 엔셀라두스 전경 (사진: Kevin M. Gill / NASA, CC BY 2.0)'
+sourceNote: 국제 학술지 Science Advances 게재 논문 및 사이언스데일리(ScienceDaily, 2026년 12월) 보도를 교차 확인해 재구성했습니다.
 affiliateItems:
 - badge: 추천 도서 · 우주생물학·태양계 탐사
   title: 엔셀라두스·유로파와 외계 생명체 탐사 교양서 살펴보기
   subtitle: 얼음 위성의 지하 바다와 태양계 생명 흔적 탐색을 다룬 천문학·우주생물학 도서 검색
   url: https://www.yes24.com/Product/Search?domain=ALL&query=%EC%97%94%EC%85%80%EB%9D%BC%EB%91%90%EC%8A%A4+%EC%99%B8%EA%B3%84+%EC%83%9D%EB%AA%85%EC%B2%B4+%EC%9A%B0%EC%A3%BC%EC%83%9D%EB%AC%BC%ED%95%99
   buttonText: 관련 도서 보기 →
-affiliateDisclosure: '안내: 본 글은 학술지 Science Advances 발표 연구와 과학 외신 보도를 바탕으로 작성된 우주 과학
-  교양 콘텐츠입니다. 추천 링크는 추가 독서를 돕기 위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
+affiliateDisclosure: '안내: 본 글은 학술지 Science Advances 발표 연구와 과학 외신 보도를 바탕으로 작성된 우주 과학 교양 콘텐츠입니다. 추천 링크는
+  추가 독서를 돕기 위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
 xShare: true
 draft: false
+noindex: true
 ---
 
 태양계 안에서 지구 밖 미생물 생명체가 살아 숨 쉴 가능성이 가장 높은 천체를 꼽으라면 천문학자들은 주저 없이 토성의 작은 얼음 위성 <strong>엔셀라두스(Enceladus)</strong>를 지목합니다. 두꺼운 얼음 지각 아래 거대한 액체 바다가 출렁이고 있고, 남극 균열에서 바닷물을 우주 공간으로 뿜어 올려 탐사선이 착륙하지 않고도 바다 성분을 맛볼 수 있기 때문이죠.

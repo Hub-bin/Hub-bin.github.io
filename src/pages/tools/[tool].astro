@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import AdSlot from '../../components/AdSlot.astro';
 import ToolsHub from '../../components/ToolsHub.astro';
 import { getPublishedPosts } from '../../lib/posts';
 import { SITE_TITLE } from '../../lib/site';
@@ -71,7 +72,13 @@ const toolJsonLd = {
 
     <ToolsHub posts={posts} lang="ko" initialTool={tool.id} standalone={true} />
 
-    <section class="article-surface" style="margin-top: 2rem; padding: 1.5rem 1.75rem;">
+    <div style="margin-top: 1rem; display: flex; justify-content: flex-end;">
+      <button type="button" id="tool-share-btn" class="pill" style="cursor: pointer;">
+        🔗 현재 계산 조건 링크 복사
+      </button>
+    </div>
+
+    <section class="article-surface" style="margin-top: 1.5rem; padding: 1.5rem 1.75rem;">
       <h2 style="margin-top: 0; font-size: 1.2rem;">계산 원리 및 활용 가이드</h2>
       <ul style="margin: 0.75rem 0 0; padding-left: 1.2rem; display: grid; gap: 0.6rem; line-height: 1.7;">
         {tool.guidePointsKo.map((point) => (
@@ -82,6 +89,8 @@ const toolJsonLd = {
         모든 입력값은 브라우저 내부에서만 즉시 계산되며 서버로 저장·전송되지 않습니다. 본 도구는 정보 제공 및 시뮬레이션 목적이며 개별 투자·금융·의학적 자문을 대체하지 않습니다.
       </p>
     </section>
+
+    <AdSlot lang="ko" slot={import.meta.env.PUBLIC_ADSENSE_SLOT_TOOL || ''} />
 
     <nav aria-label="다른 인터랙티브 도구" style="margin-top: 1.75rem;">
       <h2 style="font-size: 1.05rem; margin: 0 0 0.75rem;">다른 계산기·시뮬레이터 바로가기</h2>

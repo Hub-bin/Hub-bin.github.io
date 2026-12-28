@@ -1,8 +1,8 @@
 ---
 lang: ko
 title: 클라우드 넘어 대학 캠퍼스로 — 구글, 2028년 MIT에 사상 첫 상업용 온프레미스 양자컴퓨터 직접 설치한다
-description: 2026년 12월 9일 구글 퀀텀 AI와 MIT가 2027년 설치 착수·2028년 가동을 목표로 MIT 케임브리지 캠퍼스 39동(QSL)에
-  구글 최초의 상업용 온프레미스 양자컴퓨터를 배치하는 다년 계약을 발표했습니다. 양자 생태계의 판도 변화를 분석합니다.
+description: 2026년 12월 9일 구글 퀀텀 AI와 MIT가 2027년 설치 착수·2028년 가동을 목표로 MIT 케임브리지 캠퍼스 39동(QSL)에 구글 최초의 상업용
+  온프레미스 양자컴퓨터를 배치하는 다년 계약을 발표했습니다. 양자 생태계의 판도 변화를 분석합니다.
 pubDate: '2026-12-10T07:15:00+09:00'
 category: 과학·테크
 tags:
@@ -16,17 +16,17 @@ tags:
 translationSlug: google-to-deploy-commercial-quantum-computer-at-mit-campus-2028
 heroImage: /images/thu-qtm-mit.jpg
 heroAlt: '미국 매사추세츠주 케임브리지 MIT 캠퍼스의 상징인 그레이트 돔 전경 (사진: Peacearth, CC BY-SA 4.0)'
-sourceNote: 구글 퀀텀 AI(Google Quantum AI)·MIT 공식 발표(2026년 12월 9일) 및 아스테크니카·퀀텀자이트가이스트
-  보도를 교차 확인해 재구성했습니다.
+sourceNote: 구글 퀀텀 AI(Google Quantum AI)·MIT 공식 발표(2026년 12월 9일) 및 아스테크니카·퀀텀자이트가이스트 보도를 교차 확인해 재구성했습니다.
 affiliateItems:
 - badge: 추천 도서 · 양자컴퓨팅·미래 과학
   title: 양자컴퓨터 원리와 차세대 초전도 큐비트 교양서 살펴보기
   subtitle: 양자역학 기초부터 오류 정정, 신소재·신약 시뮬레이션 응용까지 다루는 과학 도서 검색
   url: https://www.yes24.com/Product/Search?domain=ALL&query=%EC%96%91%EC%9E%90%EC%BB%B4%ED%93%A8%ED%84%B0+%ED%81%90%EB%B9%84%ED%8A%B8+%EC%96%91%EC%9E%90%EC%97%AD%ED%95%99
   buttonText: 관련 도서 보기 →
-affiliateDisclosure: '안내: 본 글은 구글과 MIT의 공식 발표 및 과학·테크 외신 보도를 바탕으로 작성된 정보 제공용 콘텐츠입니다.
-  추천 링크는 추가 독서를 돕기 위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
+affiliateDisclosure: '안내: 본 글은 구글과 MIT의 공식 발표 및 과학·테크 외신 보도를 바탕으로 작성된 정보 제공용 콘텐츠입니다. 추천 링크는 추가 독서를 돕기
+  위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
 draft: false
+noindex: true
 ---
 
 그동안 빅테크 기업이 만든 최첨단 양자컴퓨터는 캘리포니아나 뉴욕의 보안 연구소 깊숙한 곳에 갇혀 있었고, 외부 과학자들은 원격 클라우드를 통해서만 제한적으로 접속할 수 있었습니다. 그런데 이 폐쇄적인 양자컴퓨팅의 문이 마침내 세계 최고 공과대학의 실험실 한복판으로 열립니다.

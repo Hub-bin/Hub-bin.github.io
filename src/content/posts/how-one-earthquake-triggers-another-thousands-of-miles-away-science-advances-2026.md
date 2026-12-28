@@ -1,8 +1,8 @@
 ---
 lang: ko
 title: 지구 반대편 대지진이 수천 km 떨어진 곳의 지진을 깨우는 이유 — 단층 속 '유체 압력'과 레일리파의 비밀
-description: 국제 학술지 Science Advances에 발표된 홍콩대 연구팀의 시뮬레이션으로, 대지진 발생 후 수천 km 떨어진 단층에서
-  지진파가 지나간 한참 뒤에 지진이 유발되는 '원거리 동적 유발'의 원인이 단층 파쇄대 속 유체 압력 축적임이 규명됐습니다.
+description: 국제 학술지 Science Advances에 발표된 홍콩대 연구팀의 시뮬레이션으로, 대지진 발생 후 수천 km 떨어진 단층에서 지진파가 지나간 한참 뒤에 지진이
+  유발되는 '원거리 동적 유발'의 원인이 단층 파쇄대 속 유체 압력 축적임이 규명됐습니다.
 pubDate: '2026-12-13T17:50:00+09:00'
 category: 지식·상식
 tags:
@@ -15,20 +15,19 @@ tags:
 - 자연재해상식
 translationSlug: how-one-earthquake-triggers-another-thousands-of-miles-away-science-advances-2026
 heroImage: /images/wk2-eq-fault.jpg
-heroAlt: '거대한 지각판 경계가 지표에 선명하게 드러난 미국 캘리포니아 샌안드레아스 단층 항공 사진 (사진: Ken Lund, CC BY-SA
-  2.0)'
-sourceNote: 국제 학술지 Science Advances 게재 논문(홍콩대학교 연구팀) 및 사이언스데일리·사이테크데일리 보도(2026년 12월)를
-  교차 확인해 재구성했습니다.
+heroAlt: '거대한 지각판 경계가 지표에 선명하게 드러난 미국 캘리포니아 샌안드레아스 단층 항공 사진 (사진: Ken Lund, CC BY-SA 2.0)'
+sourceNote: 국제 학술지 Science Advances 게재 논문(홍콩대학교 연구팀) 및 사이언스데일리·사이테크데일리 보도(2026년 12월)를 교차 확인해 재구성했습니다.
 affiliateItems:
 - badge: 추천 도서 · 지진학·지구물리학
   title: 단층과 지진파의 비밀을 풀어주는 지구과학 교양서 살펴보기
   subtitle: 판구조론, 지진파 전파 원리, 단층 역학과 지진 방재를 쉽게 설명하는 과학 도서 검색
   url: https://www.yes24.com/Product/Search?domain=ALL&query=%EC%A7%80%EC%A7%84%ED%95%99+%EB%8B%A8%EC%B8%B5+%EC%A7%80%EC%A7%84%ED%8C%8C+%ED%8C%90%EA%B5%AC%EC%A1%B0%EB%A1%A0
   buttonText: 관련 도서 보기 →
-affiliateDisclosure: '안내: 본 글은 학술지 Science Advances 발표 지구물리학 연구와 과학 외신 보도를 바탕으로 작성된
-  과학 교양 콘텐츠입니다. 추천 링크는 추가 독서를 돕기 위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
+affiliateDisclosure: '안내: 본 글은 학술지 Science Advances 발표 지구물리학 연구와 과학 외신 보도를 바탕으로 작성된 과학 교양 콘텐츠입니다. 추천 링크는
+  추가 독서를 돕기 위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
 xShare: true
 draft: false
+noindex: true
 ---
 
 지구 어느 한쪽에서 거대한 대지진이 발생하면, 그로부터 수천 킬로미터나 떨어진 완전히 다른 대륙의 단층에서 연쇄적으로 지진이 깨어나는 기이한 현상이 종종 관측됩니다. 지진학에서는 이를 <strong>'원거리 동적 유발(Remote Dynamic Triggering)'</strong>이라고 부릅니다.

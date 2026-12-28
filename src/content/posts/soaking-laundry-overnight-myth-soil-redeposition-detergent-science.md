@@ -1,8 +1,8 @@
 ---
 lang: ko
 title: 세제 푼 물에 빨래를 하루 종일 불리면 정말 깨끗해질까 — '빨래 오래 불리기 괴담'을 세탁 화학으로 따져봤다
-description: 온라인 커뮤니티에서 논쟁이 붙은 '빨래 하루 종일·일주일 불리기' 습관, 과연 세척력이 올라갈까요? 계면활성제 미셀의 재오염(역오염)
-  원리와 쉰내 원인균 모락셀라균의 증식 메커니즘, 올바른 불림 시간을 과학적으로 정리했습니다.
+description: 온라인 커뮤니티에서 논쟁이 붙은 '빨래 하루 종일·일주일 불리기' 습관, 과연 세척력이 올라갈까요? 계면활성제 미셀의 재오염(역오염) 원리와 쉰내 원인균 모락셀라균의
+  증식 메커니즘, 올바른 불림 시간을 과학적으로 정리했습니다.
 pubDate: '2026-12-08T07:25:00+09:00'
 category: 지식·상식
 tags:
@@ -16,18 +16,19 @@ tags:
 translationSlug: soaking-laundry-overnight-myth-soil-redeposition-detergent-science
 heroImage: /images/tue-wash-machine.jpg
 heroAlt: '스테인리스 스틸 드럼이 보이는 현대식 가정용 세탁기 내부 모습 (사진: Petar Milošević, CC BY-SA 4.0)'
-sourceNote: 국내 온라인 커뮤니티의 장시간 빨래 불림 논쟁과 MBC 생활과학 보도, 계면활성제 재부착(Soil Redeposition) 및
-  모락셀라 오슬로엔시스(Moraxella osloensis) 관련 미생물학 학술 문헌을 교차 확인해 재구성했습니다.
+sourceNote: 국내 온라인 커뮤니티의 장시간 빨래 불림 논쟁과 MBC 생활과학 보도, 계면활성제 재부착(Soil Redeposition) 및 모락셀라 오슬로엔시스(Moraxella
+  osloensis) 관련 미생물학 학술 문헌을 교차 확인해 재구성했습니다.
 affiliateItems:
 - badge: 추천 도서 · 생활 화학·살림 과학
   title: 세탁·청소 속에 숨은 일상 화학 교양서 살펴보기
   subtitle: 계면활성제, 효소 세제, 미생물 악취 원리를 쉽게 풀어낸 생활 과학 도서 검색
   url: https://www.yes24.com/Product/Search?domain=ALL&query=%EC%83%9D%ED%99%9C+%ED%99%94%ED%95%99+%EC%84%B8%ED%83%81+%EA%B3%84%EB%A9%B4%ED%99%9C%EC%84%B1%EC%A0%9C
   buttonText: 관련 도서 보기 →
-affiliateDisclosure: '안내: 본 글은 세탁 화학 및 미생물학 자료와 생활과학 보도를 바탕으로 정리한 교양·정보 콘텐츠입니다. 추천
-  링크는 추가 독서를 돕기 위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
+affiliateDisclosure: '안내: 본 글은 세탁 화학 및 미생물학 자료와 생활과학 보도를 바탕으로 정리한 교양·정보 콘텐츠입니다. 추천 링크는 추가 독서를 돕기 위한 링크이며
+  추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
 xShare: true
 draft: false
+noindex: true
 ---
 
 누구나 한 번쯤 집안 어르신이나 가족과 "찌든 때가 잘 빠지게 빨래를 밤새 세제 물에 담가두자"는 말로 실랑이를 벌여본 경험이 있을 것입니다. 최근 국내 온라인 커뮤니티에서도 부모님이 빨래를 하루 종일, 심지어 며칠씩 세제 물에 불려두는 습관 때문에 고민이라는 사연과 함께 "세제 푼 물에 오래 담가두기만 해도 때가 저절로 녹는다"는 속설이 도마 위에 오르며 뜨거운 논쟁이 벌어졌습니다.

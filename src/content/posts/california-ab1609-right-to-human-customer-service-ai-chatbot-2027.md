@@ -1,8 +1,8 @@
 ---
 lang: ko
 title: '"AI 챗봇 말고 사람 상담원 바꿔주세요!" — 캘리포니아, 2027년부터 ''인간 상담원 요구권(AB 1609)'' 전격 시행'
-description: 미국 캘리포니아주가 2027년 1월 1일부터 연 매출 5억 달러 이상 대기업을 대상으로 '인간 고객서비스 권리법(AB 1609)'을
-  시행합니다. 15분 내 사람 상담원 연결 의무, AI 고지 의무, 위반 시 최대 1만 달러 과태료와 글로벌 기업 파장을 정리했습니다.
+description: 미국 캘리포니아주가 2027년 1월 1일부터 연 매출 5억 달러 이상 대기업을 대상으로 '인간 고객서비스 권리법(AB 1609)'을 시행합니다. 15분 내 사람
+  상담원 연결 의무, AI 고지 의무, 위반 시 최대 1만 달러 과태료와 글로벌 기업 파장을 정리했습니다.
 pubDate: '2026-12-07T07:25:00+09:00'
 category: 과학·테크
 tags:
@@ -15,20 +15,20 @@ tags:
 - 소비자권리
 translationSlug: california-ab1609-right-to-human-customer-service-ai-chatbot-2027
 heroImage: /images/mon-bot-capitol.jpg
-heroAlt: '인간 고객서비스 권리법(AB 1609)을 제정한 미국 캘리포니아주 새크라멘토 주의회 의사당 (사진: Radomianin, Public
-  Domain)'
-sourceNote: 아스테크니카(Ars Technica)·SBS 보도 및 미국 캘리포니아주 의회 법안 AB 1609(Right to Human Customer
-  Service Act) 공개 조항을 교차 확인해 재구성했습니다.
+heroAlt: '인간 고객서비스 권리법(AB 1609)을 제정한 미국 캘리포니아주 새크라멘토 주의회 의사당 (사진: Radomianin, Public Domain)'
+sourceNote: 아스테크니카(Ars Technica)·SBS 보도 및 미국 캘리포니아주 의회 법안 AB 1609(Right to Human Customer Service Act)
+  공개 조항을 교차 확인해 재구성했습니다.
 affiliateItems:
 - badge: 추천 도서 · AI 규제·디지털 소비자
   title: AI 시대 소비자 보호와 서비스 자동화 전략 도서 살펴보기
   subtitle: 생성형 AI 고객 경험(CX) 혁신과 글로벌 AI 규제 법안 동향을 다룬 책 검색
   url: https://www.yes24.com/Product/Search?domain=ALL&query=AI+%EC%B1%97%EB%B4%87+%EA%B3%A0%EA%B0%9D+%EA%B2%BD%ED%97%98+AI+%EA%B7%9C%EC%A0%9C
   buttonText: 관련 도서 보기 →
-affiliateDisclosure: '안내: 본 글은 미국 캘리포니아주 입법 공고와 외신 보도를 바탕으로 작성된 IT·정책 해설 콘텐츠입니다. 추천
-  링크는 추가 독서를 돕기 위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
+affiliateDisclosure: '안내: 본 글은 미국 캘리포니아주 입법 공고와 외신 보도를 바탕으로 작성된 IT·정책 해설 콘텐츠입니다. 추천 링크는 추가 독서를 돕기 위한 링크이며
+  추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
 xShare: true
 draft: false
+noindex: true
 ---
 
 환불이나 계좌 오류처럼 급한 문제가 터져 고객센터에 연락했는데, AI 챗봇이 엉뚱한 FAQ 링크만 무한 반복하며 사람 상담원 연결 버튼조차 숨겨 둔 경험—아마 누구나 한 번쯤 겪어 보셨을 것입니다.

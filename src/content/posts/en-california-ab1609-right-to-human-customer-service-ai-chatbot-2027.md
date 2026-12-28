@@ -1,10 +1,10 @@
 ---
 lang: en
-title: California's New 2027 Law Lets Chatbot-Weary Customers Demand a Real Human
-  Within 15 Minutes (AB 1609)
-description: Taking effect January 1, 2027, California's Right to Human Customer Service
-  Act (AB 1609) requires companies earning $500M+ to clearly disclose AI bots and
-  connect customers to live human agents within 15 minutes—or face fines up to $10,000.
+title: California's New 2027 Law Lets Chatbot-Weary Customers Demand a Real Human Within 15 Minutes (AB
+  1609)
+description: Taking effect January 1, 2027, California's Right to Human Customer Service Act (AB 1609)
+  requires companies earning $500M+ to clearly disclose AI bots and connect customers to live human agents
+  within 15 minutes—or face fines up to $10,000.
 pubDate: '2026-12-07T07:25:00+09:00'
 category: Science & Tech
 tags:
@@ -17,13 +17,14 @@ tags:
 - TechPolicy
 translationSlug: california-ab1609-right-to-human-customer-service-ai-chatbot-2027
 heroImage: /images/mon-bot-capitol.jpg
-heroAlt: 'California State Capitol building in Sacramento, where Assembly Bill 1609
-  was enacted (Photo: Radomianin, Public Domain)'
-sourceNote: Cross-checked from Ars Technica reporting and the enacted text of California's
-  Right to Human Customer Service Act (Assembly Bill 1609).
-affiliateDisclosure: 'Note: This article is an independent technology and consumer-policy
-  explainer for informational purposes only.'
+heroAlt: 'California State Capitol building in Sacramento, where Assembly Bill 1609 was enacted (Photo:
+  Radomianin, Public Domain)'
+sourceNote: Cross-checked from Ars Technica reporting and the enacted text of California's Right to Human
+  Customer Service Act (Assembly Bill 1609).
+affiliateDisclosure: 'Note: This article is an independent technology and consumer-policy explainer for
+  informational purposes only.'
 draft: false
+noindex: true
 ---
 
 Few modern frustrations feel as universal as getting trapped in an endless <strong>AI customer-service chatbot loop</strong>—repeating "talk to an agent" while an automated widget cheerfully links back to the exact FAQ page you already read.

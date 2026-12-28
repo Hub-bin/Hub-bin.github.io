@@ -1,8 +1,8 @@
 ---
 lang: ko
 title: 중국, 12월 말부터 휴머노이드 로봇·핵심 관절 수출 통제… 테슬라 옵티머스와 미국 로봇 업계의 공급망 비상은?
-description: 중국 상무부와 해관총서가 2026년 12월 29일부터 고성능 보행 로봇, 통합 관절 액추에이터, 로봇 제어 소프트웨어에 대한
-  수출 통제를 시행합니다. 글로벌 피지컬 AI 경쟁과 미국·한국 로봇 공급망에 미칠 파장을 정리했습니다.
+description: 중국 상무부와 해관총서가 2026년 12월 29일부터 고성능 보행 로봇, 통합 관절 액추에이터, 로봇 제어 소프트웨어에 대한 수출 통제를 시행합니다. 글로벌 피지컬
+  AI 경쟁과 미국·한국 로봇 공급망에 미칠 파장을 정리했습니다.
 pubDate: '2026-12-02T07:20:00+09:00'
 category: 과학·테크
 tags:
@@ -13,10 +13,10 @@ tags:
 - 피지컬AI
 translationSlug: china-robotics-export-controls-supply-chain-2026
 heroImage: /images/robot-shanghai-port.jpg
-heroAlt: '글로벌 제조·부품 물류의 핵심 거점인 상하이 양산항 컨테이너 터미널 전경 (사진: Bruno Corpet (Quoique), CC
-  BY-SA 3.0, Wikimedia Commons)'
-sourceNote: Ars Technica의 중국 로봇 하드웨어 수출 통제 보도를 계기로, 중국 상무부·해관총서의 이중용도(dual-use) 수출
-  통제 발표 내용과 글로벌 로보틱스 공급망 분석 자료를 교차 확인해 정리했습니다.
+heroAlt: '글로벌 제조·부품 물류의 핵심 거점인 상하이 양산항 컨테이너 터미널 전경 (사진: Bruno Corpet (Quoique), CC BY-SA 3.0, Wikimedia
+  Commons)'
+sourceNote: Ars Technica의 중국 로봇 하드웨어 수출 통제 보도를 계기로, 중국 상무부·해관총서의 이중용도(dual-use) 수출 통제 발표 내용과 글로벌 로보틱스
+  공급망 분석 자료를 교차 확인해 정리했습니다.
 affiliateItems:
 - badge: 추천 도서 · 로보틱스·공급망
   title: 휴머노이드 로봇과 피지컬 AI 산업 트렌드 도서 살펴보기
@@ -25,6 +25,7 @@ affiliateItems:
   buttonText: 관련 도서 보기 →
 affiliateDisclosure: '안내: 추천 링크는 추가 독서를 돕기 위한 링크이며, 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
 draft: false
+noindex: true
 ---
 
 그동안 미·중 기술 패권 경쟁의 무대가 주로 첨단 AI 반도체와 희토류였다면, 이제 전선이 <strong>'움직이는 AI'</strong>, 즉 휴머노이드와 보행 로봇 하드웨어로 본격 확장되고 있습니다. 중국 상무부와 해관총서가 국가 안보와 군사적 전용 가능성을 이유로 첨단 로봇 하드웨어와 핵심 부품, 전용 소프트웨어를 이중용도(dual-use) 수출 통제 품목에 포함하기로 발표했기 때문입니다.

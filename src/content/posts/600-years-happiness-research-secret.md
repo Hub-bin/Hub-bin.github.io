@@ -1,8 +1,8 @@
 ---
 lang: ko
 title: 600년 연구 경력이 모인 세계 행복 학자들이 결론 내린 단 하나의 비밀
-description: 마틴 셀리그만·리처드 레이어드·소냐 류보머스키 등 세계 최고 행복 과학자들이 합산 600년의 연구 경험을 모아 Journal
-  of Happiness Studies에 발표한 행복한 삶의 핵심 조건과 실천 습관을 정리했습니다.
+description: 마틴 셀리그만·리처드 레이어드·소냐 류보머스키 등 세계 최고 행복 과학자들이 합산 600년의 연구 경험을 모아 Journal of Happiness Studies에
+  발표한 행복한 삶의 핵심 조건과 실천 습관을 정리했습니다.
 pubDate: '2026-12-01T17:25:00+09:00'
 category: 지식·상식
 tags:
@@ -13,19 +13,19 @@ tags:
 - 라이프스타일
 translationSlug: 600-years-happiness-research-secret
 heroImage: /images/happiness-family-dinner.jpg
-heroAlt: '식탁에 둘러앉아 따뜻한 대화를 나누며 함께 식사하는 가족의 모습 (사진: National Cancer Institute, Public
-  Domain, Wikimedia Commons)'
-sourceNote: 리처드 레이어드, 소냐 류보머스키, 마틴 셀리그만, 라라 아크닌 등 세계적인 행복 연구자들이 Journal of Happiness
-  Studies에 공동 발표한 논문과 ScienceDaily 보도를 바탕으로 정리했습니다.
+heroAlt: '식탁에 둘러앉아 따뜻한 대화를 나누며 함께 식사하는 가족의 모습 (사진: National Cancer Institute, Public Domain, Wikimedia
+  Commons)'
+sourceNote: 리처드 레이어드, 소냐 류보머스키, 마틴 셀리그만, 라라 아크닌 등 세계적인 행복 연구자들이 Journal of Happiness Studies에 공동 발표한 논문과
+  ScienceDaily 보도를 바탕으로 정리했습니다.
 affiliateItems:
 - badge: 추천 도서 · 긍정심리학
   title: 마틴 셀리그만 · 소냐 류보머스키 행복 심리학 대표 저서 모음
   subtitle: 행복을 과학적으로 증명한 긍정심리학 거장들의 핵심 저서를 만나보세요.
   url: https://www.yes24.com/Product/Search?domain=ALL&query=%EC%86%8C%EB%83%90+%EB%A5%98%EB%B3%B4%EB%A8%B8%EC%8A%A4%ED%82%A4+%ED%96%89%EB%B3%B5
   buttonText: 관련 도서 보기 →
-affiliateDisclosure: '안내: 위 링크는 관련 도서 탐색을 돕기 위한 링크이며, 추후 제휴 파트너스 링크 적용 시 일정액의 수수료를
-  제공받을 수 있습니다.'
+affiliateDisclosure: '안내: 위 링크는 관련 도서 탐색을 돕기 위한 링크이며, 추후 제휴 파트너스 링크 적용 시 일정액의 수수료를 제공받을 수 있습니다.'
 draft: false
+noindex: true
 ---
 
 우리는 흔히 '연봉이 조금만 더 오르면', '더 넓은 집으로 이사하면', '남들보다 성공하면' 비로소 행복해질 것이라고 믿습니다. 하지만 수십 년간 수십만 명의 삶을 추적해 온 세계 최고의 행복 과학자들은 전혀 다른 곳을 가리킵니다.

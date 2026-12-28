@@ -1,11 +1,10 @@
 ---
 lang: en
-title: Could AI Finally Fix Weather Forecasts? Inside DeepMind's GraphCast, GenCast,
-  and the Limits of Meteorology
-description: Whenever a surprise rainstorm ruins plans, people joke that AI should
-  replace meteorologists. Here is how Google DeepMind's GraphCast and GenCast actually
-  compare to traditional supercomputer weather models—and why microclimates remain
-  hard.
+title: Could AI Finally Fix Weather Forecasts? Inside DeepMind's GraphCast, GenCast, and the Limits of
+  Meteorology
+description: Whenever a surprise rainstorm ruins plans, people joke that AI should replace meteorologists.
+  Here is how Google DeepMind's GraphCast and GenCast actually compare to traditional supercomputer weather
+  models—and why microclimates remain hard.
 pubDate: '2026-12-01T18:30:00+09:00'
 category: Science & Tech
 tags:
@@ -16,21 +15,12 @@ tags:
 - ClimateTech
 translationSlug: ai-weather-forecast-vs-traditional-meteorology
 heroImage: /images/weather-typhoon-satellite.png
-heroAlt: 'High-resolution satellite view of Typhoon Krathon''s central eye in East
-  Asia (Photo: CSU/CIRA & NOAA/NESDIS, Public Domain, Wikimedia Commons)'
-sourceNote: Inspired by widespread online debates over weather forecast accuracy and
-  cross-checked against research from Google DeepMind (GraphCast, GenCast), ECMWF
-  (AIFS), and East Asian meteorological evaluations.
-affiliateItems:
-- badge: Recommended Reading
-  title: Books on Atmospheric Science & AI Forecasting
-  subtitle: Explore how chaos theory, fluid dynamics, and machine learning are transforming
-    how humanity predicts weather.
-  url: https://www.amazon.com/s?k=weather+forecasting+chaos+theory+AI+meteorology
-  buttonText: Explore Books →
-affiliateDisclosure: 'Note: Further reading links may include affiliate links at no
-  extra cost to you.'
+heroAlt: 'High-resolution satellite view of Typhoon Krathon''s central eye in East Asia (Photo: CSU/CIRA
+  & NOAA/NESDIS, Public Domain, Wikimedia Commons)'
+sourceNote: Inspired by widespread online debates over weather forecast accuracy and cross-checked against
+  research from Google DeepMind (GraphCast, GenCast), ECMWF (AIFS), and East Asian meteorological evaluations.
 draft: false
+noindex: true
 ---
 
 Almost everyone has been burned by a forecast that promised clear skies right before a sudden downpour—or carried an umbrella all day under blazing sun despite a 60% chance of rain. On internet forums from Seoul to London, a recurring joke sums up public frustration: <strong>'If AI is going to replace any institution first, start with the weather agency.'</strong>

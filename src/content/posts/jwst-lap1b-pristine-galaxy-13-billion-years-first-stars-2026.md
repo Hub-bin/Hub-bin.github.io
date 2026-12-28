@@ -1,8 +1,8 @@
 ---
 lang: ko
 title: 제임스 웹(JWST), 130억 년 전 '거의 순수한 원시 은하(LAP1-B)' 포착 — 우주 최초 별의 지문을 찾았나
-description: 제임스 웹 우주망원경이 중력렌즈로 빛을 100배 확대해 빅뱅 후 8억 년 시점의 원시 은하 'LAP1-B'를 관측했습니다.
-  산소 함량이 태양의 240분의 1에 불과한 가장 원시적인 별 탄생 은하가 우주 초기 비밀을 어떻게 푸는지 정리했습니다.
+description: 제임스 웹 우주망원경이 중력렌즈로 빛을 100배 확대해 빅뱅 후 8억 년 시점의 원시 은하 'LAP1-B'를 관측했습니다. 산소 함량이 태양의 240분의 1에
+  불과한 가장 원시적인 별 탄생 은하가 우주 초기 비밀을 어떻게 푸는지 정리했습니다.
 pubDate: '2026-12-06T08:50:00+09:00'
 category: 과학·테크
 tags:
@@ -15,20 +15,19 @@ tags:
 - 우주최초의별
 translationSlug: jwst-lap1b-pristine-galaxy-13-billion-years-first-stars-2026
 heroImage: /images/wk-jwst-macs.png
-heroAlt: '제임스 웹과 허블 망원경이 포착한 거대 은하단 MACS J0416의 중력렌즈 관측 이미지 (사진: NASA, ESA, CSA, STScI,
-  Public Domain)'
-sourceNote: 가나자와대학 나카지마 기미히코 부교수 등이 참여한 국제 천문학 연구팀 발표 및 사이언스데일리·데일리갤럭시 보도를 교차 확인해
-  재구성했습니다.
+heroAlt: '제임스 웹과 허블 망원경이 포착한 거대 은하단 MACS J0416의 중력렌즈 관측 이미지 (사진: NASA, ESA, CSA, STScI, Public Domain)'
+sourceNote: 가나자와대학 나카지마 기미히코 부교수 등이 참여한 국제 천문학 연구팀 발표 및 사이언스데일리·데일리갤럭시 보도를 교차 확인해 재구성했습니다.
 affiliateItems:
 - badge: 추천 도서 · 천문학·제임스웹
   title: 제임스 웹 우주망원경과 초기 우주 천문학 도서 살펴보기
   subtitle: 빅뱅 직후 최초의 별(종족 III)과 심우주 적외선 관측의 세계를 다룬 과학서 검색
   url: https://www.yes24.com/Product/Search?domain=ALL&query=%EC%A0%9C%EC%9E%84%EC%8A%A4+%EC%9B%B9+%EC%9A%B0%EC%A3%BC%EB%A7%9D%EC%9B%90%EA%B2%BD+%EC%B2%9C%EB%AC%B8%ED%95%99
   buttonText: 관련 도서 보기 →
-affiliateDisclosure: '안내: 본 글은 공개된 천문학 관측 연구 발표를 바탕으로 작성된 교양 과학 콘텐츠입니다. 추천 링크는 추가
-  독서를 돕기 위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
+affiliateDisclosure: '안내: 본 글은 공개된 천문학 관측 연구 발표를 바탕으로 작성된 교양 과학 콘텐츠입니다. 추천 링크는 추가 독서를 돕기 위한 링크이며 추후 제휴
+  링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
 xShare: true
 draft: false
+noindex: true
 ---
 
 빅뱅(대폭발) 직후 우주에는 오늘날 우리 몸과 지구를 이루는 산소·탄소·철 같은 무거운 원소가 전혀 존재하지 않았습니다. 오직 수소와 헬륨뿐이던 태초의 우주에서 <strong>최초의 별(천문학에서 '종족 III 별'이라 부르는 원시별)</strong>이 탄생해 핵융합으로 첫 무거운 원소들을 빚어내면서 지금의 우주가 시작됐죠.

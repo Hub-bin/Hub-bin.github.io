@@ -1,11 +1,10 @@
 ---
 lang: en
-title: 'Beyond HBM: Why Enterprise ''AI NAND'' (eSSD) Is Emerging as the Next Battlefield
-  for Samsung and SK Hynix'
-description: As AI infrastructure shifts from training to real-time inference and
-  multimodal workloads, tight HBM4 supply is now joined by surging demand for high-capacity
-  enterprise SSDs (AI NAND). Here is how memory tiering is reshaping the semiconductor
-  race.
+title: 'Beyond HBM: Why Enterprise ''AI NAND'' (eSSD) Is Emerging as the Next Battlefield for Samsung
+  and SK Hynix'
+description: As AI infrastructure shifts from training to real-time inference and multimodal workloads,
+  tight HBM4 supply is now joined by surging demand for high-capacity enterprise SSDs (AI NAND). Here
+  is how memory tiering is reshaping the semiconductor race.
 pubDate: '2026-12-03T07:10:00+09:00'
 category: Science & Tech
 tags:
@@ -16,22 +15,12 @@ tags:
 - SKHynix
 translationSlug: beyond-hbm-ai-nand-essd-memory-supercycle-samsung-sk-hynix-2026
 heroImage: /images/nand-ssd-drive.jpg
-heroAlt: 'High-capacity PCIe NVMe solid-state drive illustrating modern flash storage
-  hardware (Photo: 4300streetcar, CC BY 4.0, Wikimedia Commons)'
-sourceNote: Inspired by South Korean semiconductor industry reporting and cross-checked
-  against 2026–2027 HBM4, enterprise SSD (eSSD), and Samsung Electronics / SK Hynix
-  strategic roadmaps.
-affiliateItems:
-- badge: Recommended Reading
-  title: Books on the Global Semiconductor Industry & AI Hardware
-  subtitle: Understand how DRAM, HBM, NAND flash, and foundry supply chains power
-    modern artificial intelligence.
-  url: https://www.amazon.com/s?k=semiconductor+industry+AI+hardware+memory+chips+books
-  buttonText: Explore Books →
-affiliateDisclosure: 'Disclaimer: This article summarizes public semiconductor industry
-  trends for informational purposes only and is not investment advice. Reading links
-  may include affiliate links at no extra cost to you.'
+heroAlt: 'High-capacity PCIe NVMe solid-state drive illustrating modern flash storage hardware (Photo:
+  4300streetcar, CC BY 4.0, Wikimedia Commons)'
+sourceNote: Inspired by South Korean semiconductor industry reporting and cross-checked against 2026–2027
+  HBM4, enterprise SSD (eSSD), and Samsung Electronics / SK Hynix strategic roadmaps.
 draft: false
+noindex: true
 ---
 
 Over the past two years, <strong>High Bandwidth Memory (HBM)</strong> became the undisputed star of the artificial intelligence boom—feeding data-hungry GPUs fast enough to train frontier language models. Yet heading from late 2026 into 2027, semiconductor strategists are watching a second high-margin front open right beside HBM: <strong>enterprise-grade "AI NAND" (eSSD)</strong>.

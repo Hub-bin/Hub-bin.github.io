@@ -1,8 +1,8 @@
 ---
 lang: ko
 title: '대만 로켓배송 돌풍 vs 국내 규제·외부 AI 차단: 2026년 쿠팡이 마주한 두 개의 전선'
-description: 대만 인구의 절반 이상을 커버하는 로켓배송·와우 멤버십 100% 급성장으로 해외 확장에 속도를 내는 한편, 국내에서는 공정위
-  끼워팔기 심의·한미 통상 마찰·외부 AI 에이전트 전면 차단 등 복합 변곡점에 선 2026년 쿠팡의 핵심 이슈를 정리했습니다.
+description: 대만 인구의 절반 이상을 커버하는 로켓배송·와우 멤버십 100% 급성장으로 해외 확장에 속도를 내는 한편, 국내에서는 공정위 끼워팔기 심의·한미 통상 마찰·외부
+  AI 에이전트 전면 차단 등 복합 변곡점에 선 2026년 쿠팡의 핵심 이슈를 정리했습니다.
 pubDate: '2026-12-01T19:20:00+09:00'
 category: 이슈·트렌드
 tags:
@@ -14,17 +14,16 @@ tags:
 translationSlug: coupang-taiwan-rocket-delivery-vs-domestic-regulation-2026
 heroImage: /images/coupang-seoul-jamsil.jpg
 heroAlt: '쿠팡 본사가 자리한 서울 송파구 잠실 일대 스카이라인 전경 (사진: Ox1997cow, CC BY 3.0, Wikimedia Commons)'
-sourceNote: 2026년 국내외 주요 경제·IT 언론 보도(연합뉴스, 전자신문, 디지털데일리 등)를 교차 확인해 객관적인 산업·정책 관점에서
-  정리했습니다.
+sourceNote: 2026년 국내외 주요 경제·IT 언론 보도(연합뉴스, 전자신문, 디지털데일리 등)를 교차 확인해 객관적인 산업·정책 관점에서 정리했습니다.
 affiliateItems:
 - badge: 추천 도서 · 유통·물류 전략
   title: 이커머스 물류 혁신과 플랫폼 비즈니스 전략 도서 살펴보기
   subtitle: 직매입 풀필먼트와 구독 멤버십이 유통 산업을 어떻게 재편했는지 분석한 경영·경제서 검색
   url: https://www.yes24.com/Product/Search?domain=ALL&query=%EC%9D%B4%EC%BB%A4%EB%A8%B8%EC%8A%A4+%EB%AC%BC%EB%A5%98+%ED%94%8C%EB%9E%AB%ED%8F%BC
   buttonText: 관련 도서 보기 →
-affiliateDisclosure: '안내: 위 링크는 관련 경영·경제 도서 탐색을 돕기 위한 링크이며, 추후 제휴 링크 적용 시 소정의 수수료가
-  발생할 수 있습니다.'
+affiliateDisclosure: '안내: 위 링크는 관련 경영·경제 도서 탐색을 돕기 위한 링크이며, 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
 draft: false
+noindex: true
 ---
 
 대한민국 소비자들의 일상을 바꾼 <strong>'로켓배송'</strong>의 주인공 쿠팡(Coupang)이 2026년 연말, 창사 이래 가장 극적인 대비가 교차하는 시기를 지나고 있습니다. 바다 건너 대만에서는 한국식 새벽배송 성공 공식을 이식하며 폭발적인 성장세를 기록하는 반면, 안방인 한국에서는 공정거래 규제와 사법·세무 리스크, 그리고 플랫폼 데이터 보안이라는 굵직한 시험대에 올라 있기 때문입니다.

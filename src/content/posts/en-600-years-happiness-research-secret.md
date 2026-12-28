@@ -1,10 +1,9 @@
 ---
 lang: en
-title: 600 Years of Collective Happiness Research Points to One Surprisingly Simple
-  Truth
-description: Leading well-being scientists including Martin Seligman, Richard Layard,
-  Sonja Lyubomirsky, and Lara Aknin combined 600 years of academic experience in the
-  Journal of Happiness Studies. Here is what truly drives lasting fulfillment.
+title: 600 Years of Collective Happiness Research Points to One Surprisingly Simple Truth
+description: Leading well-being scientists including Martin Seligman, Richard Layard, Sonja Lyubomirsky,
+  and Lara Aknin combined 600 years of academic experience in the Journal of Happiness Studies. Here is
+  what truly drives lasting fulfillment.
 pubDate: '2026-12-01T17:25:00+09:00'
 category: Knowledge
 tags:
@@ -15,21 +14,13 @@ tags:
 - MentalHealth
 translationSlug: 600-years-happiness-research-secret
 heroImage: /images/happiness-family-dinner.jpg
-heroAlt: 'A family gathered warmly around a dinner table sharing a meal and conversation
-  (Photo: National Cancer Institute, Public Domain, Wikimedia Commons)'
-sourceNote: Synthesized from the collaborative study published in the Journal of Happiness
-  Studies by leading well-being researchers (Richard Layard, Sonja Lyubomirsky, Martin
-  Seligman, Lara Aknin, and colleagues) and reported via ScienceDaily.
-affiliateItems:
-- badge: Recommended Reading
-  title: Foundational Books on Positive Psychology & Human Flourishing
-  subtitle: Explore bestselling works by Sonja Lyubomirsky, Martin Seligman, and modern
-    well-being researchers.
-  url: https://www.amazon.com/s?k=The+How+of+Happiness+Sonja+Lyubomirsky+Martin+Seligman
-  buttonText: Explore Books →
-affiliateDisclosure: 'Disclosure: Resource links above are curated for readers and
-  may include affiliate links at no extra cost to you.'
+heroAlt: 'A family gathered warmly around a dinner table sharing a meal and conversation (Photo: National
+  Cancer Institute, Public Domain, Wikimedia Commons)'
+sourceNote: Synthesized from the collaborative study published in the Journal of Happiness Studies by
+  leading well-being researchers (Richard Layard, Sonja Lyubomirsky, Martin Seligman, Lara Aknin, and
+  colleagues) and reported via ScienceDaily.
 draft: false
+noindex: true
 ---
 
 Modern culture constantly nudges us toward the next milestone—a bigger paycheck, a nicer zip code, a shinier title—promising that lasting fulfillment sits just on the other side. Yet when the world's foremost scientists of human well-being pooled their life's work, they arrived at a far simpler and more human conclusion.

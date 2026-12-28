@@ -1,11 +1,10 @@
 ---
 lang: en
-title: 'Why Damaged Nerves Struggle to Heal: Mount Sinai Scientists Find a Single
-  Protein ''Brake'' Blocking Regeneration'
-description: A Nature study from the Icahn School of Medicine at Mount Sinai reveals
-  that a single protein—aryl hydrocarbon receptor (AHR)—acts as a molecular brake
-  preventing injured nerves from regenerating, and blocking it restores movement in
-  mice.
+title: 'Why Damaged Nerves Struggle to Heal: Mount Sinai Scientists Find a Single Protein ''Brake'' Blocking
+  Regeneration'
+description: A Nature study from the Icahn School of Medicine at Mount Sinai reveals that a single protein—aryl
+  hydrocarbon receptor (AHR)—acts as a molecular brake preventing injured nerves from regenerating, and
+  blocking it restores movement in mice.
 pubDate: '2026-12-05T18:00:00+09:00'
 category: Science & Tech
 tags:
@@ -18,13 +17,14 @@ tags:
 - MedicalResearch
 translationSlug: mount-sinai-ahr-protein-brake-damaged-nerve-healing-2026
 heroImage: /images/wk-nerve-lab.jpg
-heroAlt: 'Fluorescent microscopy image of cultured neurons forming complex cellular
-  networks (Photo: CatBS, CC BY-SA 4.0)'
-sourceNote: Cross-checked from Nature publication coverage, Icahn School of Medicine
-  at Mount Sinai announcements, and ScienceDaily reports.
-affiliateDisclosure: 'Note: This article is an educational science summary of preclinical
-  research and does not constitute medical advice.'
+heroAlt: 'Fluorescent microscopy image of cultured neurons forming complex cellular networks (Photo: CatBS,
+  CC BY-SA 4.0)'
+sourceNote: Cross-checked from Nature publication coverage, Icahn School of Medicine at Mount Sinai announcements,
+  and ScienceDaily reports.
+affiliateDisclosure: 'Note: This article is an educational science summary of preclinical research and
+  does not constitute medical advice.'
 draft: false
+noindex: true
 ---
 
 Cut your skin or fracture a bone, and the human body launches an astonishing repair cascade within days. Damage the <strong>spinal cord or major nerve fibers</strong>, however, and recovery often stalls permanently—leaving millions worldwide coping with paralysis or chronic sensory loss.

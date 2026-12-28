@@ -1,10 +1,10 @@
 ---
 lang: en
-title: 'Your Brain''s ''Fear Center'' Is Actually an Everyday Memory Filter: What
-  112 Patients'' Single-Neuron Recordings Revealed'
-description: Published in Nature Neuroscience by Cedars-Sinai researchers, single-neuron
-  recordings from 112 patients reveal that the amygdala—long famed as a fear alarm—actively
-  sorts ordinary, non-emotional moments to decide which memories endure.
+title: 'Your Brain''s ''Fear Center'' Is Actually an Everyday Memory Filter: What 112 Patients'' Single-Neuron
+  Recordings Revealed'
+description: Published in Nature Neuroscience by Cedars-Sinai researchers, single-neuron recordings from
+  112 patients reveal that the amygdala—long famed as a fear alarm—actively sorts ordinary, non-emotional
+  moments to decide which memories endure.
 pubDate: '2026-12-12T17:50:00+09:00'
 category: Knowledge
 tags:
@@ -17,18 +17,19 @@ tags:
 - BrainScience
 translationSlug: amygdala-hidden-memory-filter-everyday-experiences-nature-neuroscience-2026
 heroImage: /images/wk2-amy-brain.jpg
-heroAlt: 'Anatomical diagram highlighting the amygdala and hippocampus involved in
-  human memory formation (Photo: Bernstein0275, CC BY-SA 4.0)'
-sourceNote: Cross-checked from the Nature Neuroscience study by Cedars-Sinai Medical
-  Center and coverage in ScienceDaily and The Independent.
-affiliateDisclosure: 'Note: This article summarizes peer-reviewed neuroscience research
-  for general informational purposes and is not medical advice.'
+heroAlt: 'Anatomical diagram highlighting the amygdala and hippocampus involved in human memory formation
+  (Photo: Bernstein0275, CC BY-SA 4.0)'
+sourceNote: Cross-checked from the Nature Neuroscience study by Cedars-Sinai Medical Center and coverage
+  in ScienceDaily and The Independent.
+affiliateDisclosure: 'Note: This article summarizes peer-reviewed neuroscience research for general informational
+  purposes and is not medical advice.'
 draft: false
+noindex: true
 ---
 
 Why do you effortlessly forget hundreds of faces you pass on a Tuesday commute, yet vividly remember a quiet street corner you glimpsed once years ago? Every waking second, the human brain has to triage an avalanche of sensory details—deciding what gets archived into long-term memory and what quietly dissolves.
 
-A landmark study published in <strong>*Nature Neuroscience</strong>* by researchers at **Cedars-Sinai Medical Center** reveals a surprising gatekeeper behind that everyday sorting process: the <strong>amygdala</strong>, a tiny almond-shaped structure long pigeonholed as the brain's "fear center."
+A landmark study published in <strong><em>Nature Neuroscience</em></strong> by researchers at **Cedars-Sinai Medical Center** reveals a surprising gatekeeper behind that everyday sorting process: the <strong>amygdala</strong>, a tiny almond-shaped structure long pigeonholed as the brain's "fear center."
 
 ## 1. Beyond Fear: Single Neurons Sorting Ordinary Moments
 

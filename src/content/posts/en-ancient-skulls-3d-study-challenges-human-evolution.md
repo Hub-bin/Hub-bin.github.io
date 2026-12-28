@@ -1,11 +1,9 @@
 ---
 lang: en
-title: How 3D Analysis of 87 Ancient Skulls Challenges Decades of Textbook Thinking
-  on Human Evolution
-description: A Nature Communications study analyzing 87 fossil and modern skulls finds
-  that expanding human brains and shrinking faces did not follow a simple upward march
-  of natural selection—instead, long stasis and cultural breakthroughs played a decisive
-  role.
+title: How 3D Analysis of 87 Ancient Skulls Challenges Decades of Textbook Thinking on Human Evolution
+description: A Nature Communications study analyzing 87 fossil and modern skulls finds that expanding
+  human brains and shrinking faces did not follow a simple upward march of natural selection—instead,
+  long stasis and cultural breakthroughs played a decisive role.
 pubDate: '2026-12-01T18:45:00+09:00'
 category: Science & Tech
 tags:
@@ -16,26 +14,18 @@ tags:
 - Science
 translationSlug: ancient-skulls-3d-study-challenges-human-evolution
 heroImage: /images/skull-neanderthal.jpg
-heroAlt: 'Le Moustier Neanderthal fossil skull displayed at the Neues Museum in Berlin
-  (Photo: Gary Todd, CC0, Wikimedia Commons)'
-sourceNote: Based on the Nature Communications study led by researchers from the University
-  of Tennessee, Knoxville, and the Senckenberg Centre for Human Evolution and Palaeoenvironment
-  at the University of Tübingen, as reported via ScienceDaily.
-affiliateItems:
-- badge: Recommended Reading
-  title: Modern Classics on Human Origins & Paleoanthropology
-  subtitle: Explore how fossil discoveries, ancient DNA, and stone-tool culture rewrote
-    the story of Homo sapiens.
-  url: https://www.amazon.com/s?k=human+evolution+paleoanthropology+fossils+book
-  buttonText: Explore Books →
-affiliateDisclosure: 'Note: Further reading links may include affiliate links at no
-  extra cost to you.'
+heroAlt: 'Le Moustier Neanderthal fossil skull displayed at the Neues Museum in Berlin (Photo: Gary Todd,
+  CC0, Wikimedia Commons)'
+sourceNote: Based on the Nature Communications study led by researchers from the University of Tennessee,
+  Knoxville, and the Senckenberg Centre for Human Evolution and Palaeoenvironment at the University of
+  Tübingen, as reported via ScienceDaily.
 draft: false
+noindex: true
 ---
 
 Open almost any classic biology textbook and the visual story of human evolution looks reassuringly tidy: over millions of years, jutting jaws steadily shrink, faces flatten, and braincases expand along a smooth upward staircase toward modern *Homo sapiens*.
 
-A sweeping new study published in <strong>*Nature Communications</strong>* suggests reality was far messier—and far more fascinating. Researchers from the **University of Tennessee, Knoxville** and the **Senckenberg Centre for Human Evolution and Palaeoenvironment at the University of Tübingen** analyzed detailed 3D measurements from 87 ancient and modern human skulls, overturning decades of assumptions about what drove the reshaping of the human head.
+A sweeping new study published in <strong><em>Nature Communications</em></strong> suggests reality was far messier—and far more fascinating. Researchers from the **University of Tennessee, Knoxville** and the **Senckenberg Centre for Human Evolution and Palaeoenvironment at the University of Tübingen** analyzed detailed 3D measurements from 87 ancient and modern human skulls, overturning decades of assumptions about what drove the reshaping of the human head.
 
 ## 1. Testing 87 Skulls Against Six Evolutionary Models
 

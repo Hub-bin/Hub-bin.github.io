@@ -2,8 +2,8 @@
 lang: ko
 translationSlug: steam-next-fest-ai-slop-atari-shock
 title: 스팀 넥스트 페스트 전격 개편과 '제2의 아타리 쇼크' 논란, 인디게임 시장에 무슨 일이 벌어졌나
-description: 생성형 AI 기반 저품질 게임(AI 슬롭)의 범람으로 2027년 2월 스팀 넥스트 페스트가 취소·개편에 들어갔습니다. 이번
-  사태가 1983년 아타리 쇼크와 비교되는 이유와 인디게임 생태계의 과제를 정리했습니다.
+description: 생성형 AI 기반 저품질 게임(AI 슬롭)의 범람으로 2027년 2월 스팀 넥스트 페스트가 취소·개편에 들어갔습니다. 이번 사태가 1983년 아타리 쇼크와 비교되는
+  이유와 인디게임 생태계의 과제를 정리했습니다.
 pubDate: '2026-12-01T14:50:00+09:00'
 category: 이슈·트렌드
 tags:
@@ -14,9 +14,10 @@ tags:
 - 게임업계트렌드
 heroImage: /images/steam-next-fest-ai-slop-atari-shock.jpg
 heroAlt: 수많은 양산형 게임 상자 물결 속에서 빛나는 하나의 수제 인디게임 카트리지를 표현한 에디토리얼 일러스트
-sourceNote: 해외 게임 커뮤니티와 글로벌 게임 매체(IGN, PC Gamer, GamesRadar 등)에서 화제가 된 2026년 스팀 넥스트
-  페스트 개편 소식을 사실 확인 후 역사적 배경과 함께 재구성했습니다.
+sourceNote: 해외 게임 커뮤니티와 글로벌 게임 매체(IGN, PC Gamer, GamesRadar 등)에서 화제가 된 2026년 스팀 넥스트 페스트 개편 소식을 사실 확인 후
+  역사적 배경과 함께 재구성했습니다.
 draft: false
+noindex: true
 ---
 
 최근 글로벌 게임 커뮤니티와 개발자들 사이에서 <strong>'제2의 아타리 쇼크(Atari Shock)'</strong>라는 묵직한 표현이 자주 오르내리고 있습니다. 세계 최대 PC 게임 플랫폼 스팀(Steam)을 운영하는 밸브(Valve)가 인디게임의 가장 중요한 등용문 중 하나인 <strong>2027년 2월 '스팀 넥스트 페스트(Steam Next Fest)'를 전격 취소하고 대대적인 개편에 들어가기로 결정</strong>했기 때문입니다.

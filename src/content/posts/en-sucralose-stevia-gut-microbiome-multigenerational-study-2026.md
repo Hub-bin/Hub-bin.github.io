@@ -1,11 +1,10 @@
 ---
 lang: en
-title: Can Zero-Calorie Sweeteners Leave Marks Across Generations? Inside the Sucralose
-  & Stevia Mouse Study—and Its Key Caveats
-description: A Frontiers in Nutrition study from the University of Chile found that
-  sucralose and stevia altered gut bacteria, short-chain fatty acids, and metabolic
-  gene markers in mice for two unexposed generations. Here is what the findings—and
-  their caveats—really mean.
+title: Can Zero-Calorie Sweeteners Leave Marks Across Generations? Inside the Sucralose & Stevia Mouse
+  Study—and Its Key Caveats
+description: A Frontiers in Nutrition study from the University of Chile found that sucralose and stevia
+  altered gut bacteria, short-chain fatty acids, and metabolic gene markers in mice for two unexposed
+  generations. Here is what the findings—and their caveats—really mean.
 pubDate: '2026-12-09T07:20:00+09:00'
 category: Knowledge
 tags:
@@ -18,20 +17,19 @@ tags:
 - Metabolism
 translationSlug: sucralose-stevia-gut-microbiome-multigenerational-study-2026
 heroImage: /images/wed-swt-soda.jpg
-heroAlt: 'Chilled glass of dark cola beverage with ice cubes (Photo: pic_p_ter, Public
-  domain)'
-sourceNote: Cross-checked from the Frontiers in Nutrition study by Dr. Francisca Concha
-  Celume's team at the Universidad de Chile and science coverage by ScienceDaily,
-  The Scientist, and Nutrition Insight.
-affiliateDisclosure: 'Note: This article summarizes peer-reviewed animal nutrition
-  research for general educational purposes and is not medical or dietary advice.'
+heroAlt: 'Chilled glass of dark cola beverage with ice cubes (Photo: pic_p_ter, Public domain)'
+sourceNote: Cross-checked from the Frontiers in Nutrition study by Dr. Francisca Concha Celume's team
+  at the Universidad de Chile and science coverage by ScienceDaily, The Scientist, and Nutrition Insight.
+affiliateDisclosure: 'Note: This article summarizes peer-reviewed animal nutrition research for general
+  educational purposes and is not medical or dietary advice.'
 recommendedTool: calerie-diet
 draft: false
+noindex: true
 ---
 
 For millions of people cutting back on added sugar, zero-calorie sweeteners like **sucralose** and **stevia** feel like a free lunch: full sweetness, zero calories, and no immediate blood-sugar spike. For decades, the reassuring assumption was that non-nutritive sweeteners pass through the digestive tract essentially inert.
 
-New animal research published in <strong>*Frontiers in Nutrition</strong>* and highlighted by *ScienceDaily* adds fresh nuance to that assumption. Led by **Dr. Francisca Concha Celume** at the <strong>Universidad de Chile</strong>, the study found that feeding human-equivalent doses of sucralose or stevia to mice disrupted gut bacteria and metabolic gene activity—and that <strong>several of those shifts persisted across two subsequent generations that never tasted the sweeteners themselves</strong>.
+New animal research published in <strong><em>Frontiers in Nutrition</em></strong> and highlighted by *ScienceDaily* adds fresh nuance to that assumption. Led by **Dr. Francisca Concha Celume** at the <strong>Universidad de Chile</strong>, the study found that feeding human-equivalent doses of sucralose or stevia to mice disrupted gut bacteria and metabolic gene activity—and that <strong>several of those shifts persisted across two subsequent generations that never tasted the sweeteners themselves</strong>.
 
 ## 1. Two Generations Later: What the Chilean Team Observed
 

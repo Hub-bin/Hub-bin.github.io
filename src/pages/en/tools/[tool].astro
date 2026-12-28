@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
+import AdSlot from '../../../components/AdSlot.astro';
 import ToolsHub from '../../../components/ToolsHub.astro';
 import { getPublishedPosts } from '../../../lib/posts';
 import { EN_SITE_TITLE } from '../../../lib/site';
@@ -72,7 +73,13 @@ const toolJsonLd = {
 
     <ToolsHub posts={posts} lang="en" initialTool={tool.id} standalone={true} />
 
-    <section class="article-surface" style="margin-top: 2rem; padding: 1.5rem 1.75rem;">
+    <div style="margin-top: 1rem; display: flex; justify-content: flex-end;">
+      <button type="button" id="tool-share-btn" class="pill" style="cursor: pointer;">
+        🔗 Copy Scenario Link
+      </button>
+    </div>
+
+    <section class="article-surface" style="margin-top: 1.5rem; padding: 1.5rem 1.75rem;">
       <h2 style="margin-top: 0; font-size: 1.2rem;">Methodology & How to Use This Calculator</h2>
       <ul style="margin: 0.75rem 0 0; padding-left: 1.2rem; display: grid; gap: 0.6rem; line-height: 1.7;">
         {tool.guidePointsEn.map((point) => (
@@ -83,6 +90,8 @@ const toolJsonLd = {
         All calculations run 100% locally inside your browser—no inputs are sent to any server. Results are for educational simulation only and do not constitute financial, legal, or medical advice.
       </p>
     </section>
+
+    <AdSlot lang="en" slot={import.meta.env.PUBLIC_ADSENSE_SLOT_TOOL || ''} />
 
     <nav aria-label="More Interactive Calculators" style="margin-top: 1.75rem;">
       <h2 style="font-size: 1.05rem; margin: 0 0 0.75rem;">Explore More Calculators</h2>

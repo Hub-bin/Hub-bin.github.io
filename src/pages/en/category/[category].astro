@@ -32,12 +32,22 @@ interface Props {
 
 const { categoryName, posts } = Astro.props;
 const categoryDesc = EN_CATEGORY_DESCRIPTIONS[categoryName];
+const enToKoCategory: Record<string, string> = {
+  'Science & Tech': '과학·테크',
+  'World & Culture': '세계·문화',
+  'Trends & Economy': '이슈·트렌드',
+  'Human Stories': '사람·사연',
+  'Knowledge': '지식·상식',
+};
+const koCounterpart = enToKoCategory[categoryName];
+const alternatePath = koCounterpart ? `/category/${toUrlSlug(koCounterpart)}/` : '/';
 ---
 
 <BaseLayout
   lang="en"
   title={`${categoryName} Articles`}
   description={categoryDesc ? `${categoryName}: ${categoryDesc} (${posts.length} articles)` : `Explore ${posts.length} curated ${categoryName} deep dives on Earth Archive.`}
+  alternatePath={alternatePath}
 >
   <div class="container">
     <div style="margin-bottom: 1.5rem;">

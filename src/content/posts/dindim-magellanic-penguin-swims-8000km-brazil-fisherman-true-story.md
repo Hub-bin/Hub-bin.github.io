@@ -1,8 +1,8 @@
 ---
 lang: ko
 title: 기름 범벅으로 구조된 뒤 매년 8,000km를 헤엄쳐 브라질 어부를 찾아온 펭귄 '딘딤' — 실화와 동물행동학의 시선
-description: 2011년 브라질 리우데자네이루 앞바다 섬에서 은퇴한 어부 주앙이 기름에 뒤덮인 마젤란 펭귄 '딘딤'을 구조하자, 딘딤은 해마다
-  수천 킬로미터의 바다를 건너 그를 찾아왔습니다. 영화로도 제작된 이 놀라운 실화와 과학적 배경을 정리했습니다.
+description: 2011년 브라질 리우데자네이루 앞바다 섬에서 은퇴한 어부 주앙이 기름에 뒤덮인 마젤란 펭귄 '딘딤'을 구조하자, 딘딤은 해마다 수천 킬로미터의 바다를 건너 그를
+  찾아왔습니다. 영화로도 제작된 이 놀라운 실화와 과학적 배경을 정리했습니다.
 pubDate: '2026-12-03T07:00:00+09:00'
 category: 사람·사연
 tags:
@@ -13,10 +13,10 @@ tags:
 - 동물행동학
 translationSlug: dindim-magellanic-penguin-swims-8000km-brazil-fisherman-true-story
 heroImage: /images/dindim-magellanic-penguin.jpg
-heroAlt: '남미 해안가에 서 있는 야생 마젤란 펭귄(Spheniscus magellanicus) (사진: Charles J. Sharp, CC
-  BY-SA 4.0, Wikimedia Commons)'
-sourceNote: 온라인 커뮤니티에서 회자된 펭귄 딘딤 실화를 계기로, 브라질 일랴그란지(Ilha Grande) 현지 보도·CBC·CNN 인터뷰
-  및 생물학자 주앙 파울루 크라제프스키(João Paulo Krajewski)의 현장 관찰 기록을 교차 확인해 정리했습니다.
+heroAlt: '남미 해안가에 서 있는 야생 마젤란 펭귄(Spheniscus magellanicus) (사진: Charles J. Sharp, CC BY-SA 4.0, Wikimedia
+  Commons)'
+sourceNote: 온라인 커뮤니티에서 회자된 펭귄 딘딤 실화를 계기로, 브라질 일랴그란지(Ilha Grande) 현지 보도·CBC·CNN 인터뷰 및 생물학자 주앙 파울루 크라제프스키(João
+  Paulo Krajewski)의 현장 관찰 기록을 교차 확인해 정리했습니다.
 affiliateItems:
 - badge: 추천 도서 · 동물행동학·에세이
   title: 인간과 야생동물의 교감·동물행동학 관련 도서 살펴보기
@@ -25,6 +25,7 @@ affiliateItems:
   buttonText: 관련 도서 보기 →
 affiliateDisclosure: '안내: 추천 링크는 추가 독서를 돕기 위한 링크이며, 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
 draft: false
+noindex: true
 ---
 
 바다 한가운데서 죽어가던 작은 야생동물 한 마리를 정성껏 씻기고 먹여 돌려보냈는데, 그 동물이 이듬해부터 **매년 수천 킬로미터의 거친 대서양을 헤엄쳐 다시 내 집 앞 해변으로 찾아온다면** 믿으실 수 있을까요? 동화 속 이야기처럼 들리지만, 실제로 브라질 해안 마을에서 수년간 전 세계를 울린 <strong>은퇴한 어부 주앙 페레이라 데 소자(João Pereira de Souza)</strong>와 <strong>마젤란 펭귄 '딘딤(Dindim)'</strong>의 실화입니다.

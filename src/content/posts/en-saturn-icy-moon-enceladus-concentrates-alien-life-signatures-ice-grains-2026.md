@@ -1,11 +1,9 @@
 ---
 lang: en
-title: Saturn's Moon Enceladus May Naturally 'Pre-Filter' Signs of Alien Life Into
-  Individual Ice Grains
-description: Research in Science Advances reveals that freezing and fragmentation
-  inside Enceladus's south-pole geysers concentrate salts and organic molecules into
-  distinct single ice grains—dramatically boosting future spacecraft odds of spotting
-  extraterrestrial biology.
+title: Saturn's Moon Enceladus May Naturally 'Pre-Filter' Signs of Alien Life Into Individual Ice Grains
+description: Research in Science Advances reveals that freezing and fragmentation inside Enceladus's south-pole
+  geysers concentrate salts and organic molecules into distinct single ice grains—dramatically boosting
+  future spacecraft odds of spotting extraterrestrial biology.
 pubDate: '2026-12-13T09:00:00+09:00'
 category: Science & Tech
 tags:
@@ -18,18 +16,18 @@ tags:
 - SpaceExploration
 translationSlug: saturn-icy-moon-enceladus-concentrates-alien-life-signatures-ice-grains-2026
 heroImage: /images/wk2-enc-moon.png
-heroAlt: 'Saturn''s icy moon Enceladus captured by NASA''s Cassini spacecraft (Photo:
-  Kevin M. Gill / NASA, CC BY 2.0)'
-sourceNote: Cross-checked from December 2026 research published in Science Advances
-  and coverage by ScienceDaily.
-affiliateDisclosure: 'Note: This article is an independent planetary-science and astrobiology
-  report prepared for general informational purposes.'
+heroAlt: 'Saturn''s icy moon Enceladus captured by NASA''s Cassini spacecraft (Photo: Kevin M. Gill /
+  NASA, CC BY 2.0)'
+sourceNote: Cross-checked from December 2026 research published in Science Advances and coverage by ScienceDaily.
+affiliateDisclosure: 'Note: This article is an independent planetary-science and astrobiology report prepared
+  for general informational purposes.'
 draft: false
+noindex: true
 ---
 
 Among every world in our solar system beyond Earth, Saturn's petite icy moon **Enceladus** ranks near the very top of astrobiologists' wish lists. Beneath its bright white ice shell lies a global, liquid salty ocean warmed by tidal forces—and best of all, towering geysers near its south pole blast samples of that hidden ocean straight into space.
 
-Still, mission planners faced a nagging hurdle: even if microscopic life thrives in Enceladus's abyssal ocean, wouldn't biological molecules be diluted to undetectable traces across cubic kilometers of water? A new study published in <strong>*Science Advances</strong>* and highlighted by *ScienceDaily* delivers an encouraging twist: <strong>Enceladus itself acts like a natural laboratory pre-filter</strong>, concentrating chemical signatures into select individual ice grains.
+Still, mission planners faced a nagging hurdle: even if microscopic life thrives in Enceladus's abyssal ocean, wouldn't biological molecules be diluted to undetectable traces across cubic kilometers of water? A new study published in <strong><em>Science Advances</em></strong> and highlighted by *ScienceDaily* delivers an encouraging twist: <strong>Enceladus itself acts like a natural laboratory pre-filter</strong>, concentrating chemical signatures into select individual ice grains.
 
 ## 1. Freezing and Fragmentation: Nature's Sorting Engine
 

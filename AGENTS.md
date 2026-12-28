@@ -39,38 +39,23 @@
 
 ---
 
-## 2. 현재 운영 상태 스냅샷 (2026-12-28 기준)
+## 2. 현재 운영 상태 스냅샷 (2026-12-29 기준)
 
-- **총 발행 글**: **170편** (한국어 85편 + 영어 85편, 예약 대기 0편, 누락 이미지 0건, 단위 테스트 `14/14 PASS`)
-- **애드센스 Phase B 재심사 준비 현황**:
-  - 초기 '가치가 별로 없는 콘텐츠' 거절 이후 Phase A(사이트 구조·쿠팡 배너 비활성·태그 noindex) 및 Phase B(하루 1쌍 고품질 플래그십 원고 집중 발행)로 전환.
-  - **기존 글 158편 전수 감사 완료 (`8cd37ab`)**: 4개 병렬 `flash` 서브에이전트 감사 후 YMYL 면책 문구 14건 추가, 누락된 `recommendedTool` 16건 보강, 전역 `AFFILIATE_CARDS_ENABLED=false` 적용.
-  - **Phase B 고품질 플래그십 누적 14쌍 발행 완료** *(중복 주제 방지를 위한 최근 목록)*:
-    1. (12/14) Phase A 전환 첫 플래그십 쌍
-    2. (12/15) 한국은행 13년 만의 실물 금 350kg 매입 (`compound-snowball`)
-    3. (12/16) AI 스크래퍼·데이터센터 붐과 위키백과 서버 비용 3배 급등
-    4. (12/18) 일본은행(BOJ) 기준금리 1.5% 돌파 31년 최고치 (`loan-stress`)
-    5. (12/19) 라이스대·휴스턴대 박테리아 셀룰로오스 초강력 신소재(436~553 MPa)
-    6. (12/20) EU 틱톡 DSA 19.1억 유로(약 20억 달러) 과징금
-    7. (12/21) 솔리드파워(Solid Power) 한국 전고체 배터리 허브 8,000억 원 투자 (`ev-tco`)
-    8. (12/22) MIT·MS 5,000개 기업 AI 코딩 채용 연구(테크 -29%, 주니어 -40%)
-    9. (12/23) 스페이스X 스타십 16차 비행 인류 최초 1·2단 동시 포획(더블 캐치)
-    10. (12/24) EU 집행위 체코 두코바니 원전 5·6호기(한수원 APR1000) 국가보조금 `SA.117794` 최종 승인
-    11. (12/25) 1972년 아폴로 17호 50년 밀봉 월석 개봉 & 황-33(³³S) 동위원소 이상 (NASA ANGSA·브라운대)
-    12. (12/26) 한국은행 2026년 12월 소비자동향조사 — CCSI 102.0·주택가격전망CSI 106(-12p) (`loan-stress`)
-    13. (12/27) 과학 논문 수백 편 속 '난수 시드 42' & AI 학술 감사 논쟁 (Blacklight·Metascience Observatory)
-    14. (12/28) Epoch AI 분석: 엔비디아 AI 칩이 전 세계 EUV 노광 용량의 6~9% 소비, 그중 58%가 HBM 메모리
+- **총 발행 글**: **172편** (한국어 86편 + 영어 86편, 누락 이미지 0건, 단위 테스트 `14/14 PASS`)
+  - **색인 대상 핵심 글**: **54편 (27쌍)** — Phase B 플래그십 15쌍(30편) + 초기 계산기 연동 금융·전기차·투자 12쌍(24편)
+  - **`noindex: true` 정리 글**: **118편 (59쌍)** — 12/1~13 초기 무출처 단신·잡글에 `noindex: true` 적용 및 `sitemap-0.xml` 자동 제외(URL은 정상 유지, 404 없음)
+- **2026-12-29 다중 에이전트 감사 기반 코드 결함 일괄 수정 완료**:
+  - `ToolsHub.astro`: `standalone={true}` 중복 DOM 버그 수정(12개 계산기 단독 페이지에서 자기 패널 1개만 렌더링) + GA4 커스텀 이벤트(`tool_interact`, `tool_share_copy`) + `URLSearchParams` 결과 공유 링크 장착
+  - `AdSlot.astro` / `global.css`: 영문 `aria-label="Advertisement"` 분리, `data-ad-status="unfilled"` 자동 접힘 및 모바일 CLS 방지 + 계산기 페이지 하단 안전 슬롯(`PUBLIC_ADSENSE_SLOT_TOOL`) 추가
+  - `AffiliateCard.astro` / `PostLayout.astro`: 구 글 28편의 `amazon.com` 제휴 링크 전량 제거, 공정위 2024.12 개정 상단 명확 고지 구조 반영, `Person` 저자 스키마 및 `noindex` 전파, 15편 `<strong>*` 볼드 깨짐 100% 복구
+  - `Footer.astro`: `hits.sh` 카운터 제거; `category/[category].astro` 한영 `hreflang` 대칭 보완; `deploy.yml` 환경변수(`PUBLIC_AFFILIATE_ENABLED`, `PUBLIC_COUPANG_ENABLED`, `PUBLIC_ADSENSE_SLOT_TOOL`) 및 동적 IndexNow `--site` 배선 완료
+- **애드센스 Phase B 플래그십 누적 15쌍 달성 (12/14~12/29)**:
+  - 최근 15번째(12/29): 동그린란드 수염고래 1만 6,000마리 북방화 연구(*Frontiers in Marine Science* Table 1 원논문 정밀 대조)
+- **콘텐츠 전략 전환 (2026-12-29 확정)**:
+  - 단발성 시사/뉴스 요약 대신 **1년 내내 검색되는 「에버그린 가이드 + 계산기 연동」** 중심으로 국·영문 동시 발행!
+  - 핵심 기둥: **가계금융·대출·금리 / ETF·복리·세제 / 전기차 TCO·생활경제 / 한국 1차 데이터 기반 산업 해설**
 - **현재 핵심 체크포인트 (GSC 색인 & 애드센스 재검토 타이밍)**:
-  - `*.github.io` 무료 서브도메인의 고질적 크롤링 지연으로 GSC에서 `사이트맵을 읽을 수 없음`이 2주간 지속되고 세부 글 자동 색인이 지연됨.
-  - **2026-12-28 조치 완료**:
-    - `astro.config.mjs`에 포스트·허브별 정확한 `<lastmod>` 184개 자동 삽입 배포(`acc3f2d`, 라이브 `200 OK` 검증 완료).
-    - 사용자가 GSC에서 `sitemap-0.xml?v=2` 제출 + 4개 허브(`/`, `/en/`, `/archive/`, `/en/archive/`) 및 최신 플래그십 글 수동 색인 요청 완료.
-  - **다음 액션 (12/29~12/31 확인)**:
-    - 24~72시간 뒤 GSC **Sitemaps(`성공` 전환 여부)** 및 **색인 생성됨** 증가·`site:hub-bin.github.io` 노출 확인.
-    - 최근 Phase B 플래그십 글들이 `색인 생성됨`으로 안착하면 → **애드센스 재검토 요청** 진행!
-    - 3~4일 뒤에도 `*.github.io` 색인이 계속 막혀 있으면 → 개인 커스텀 도메인(`.com` 등, `CNAME` 연결) 전환 검토.
-- **선택적 기술 부채(여유 있을 때 정리 가능)**:
-  - 과거 구 포스트 15편에 `***...***` 문법이 `fix_korean_markdown_bold`를 거치며 생긴 `<strong>*...</strong>*` 중첩 잔재가 남아 있음(최근 Phase B 12/25~28 포스트들은 모두 깨끗함).
+  - 12/31~1/2 전후 GSC **Sitemaps(`sitemap-0.xml?v=2`)** 및 **색인 생성됨** 증가 확인 → 색인 안착 시 애드센스 재검토 신청, `*.github.io` 정체 지속 시 개인 `.com` 도메인(`CNAME`) 전환 검토.
 
 ---
 
@@ -99,7 +84,7 @@ python3 pipeline/exporter.py export --limit 40
 ### Step 3. 국·영문 1쌍 작성 및 파이프라인 발행
 - `pipeline/work/<prefix>.json`에 `ko` + `en` 2개 객체 배열 작성:
   - **100% 국·영문 대칭**: 동일 `slug`/`translationSlug`, 동일 `pubDate`, 1:1 매칭 태그 5개, `xShare: true`는 **KO에만** 설정, **`affiliateItems` 생략**.
-  - **적합한 내장 계산기가 있을 때만** `recommendedTool` 연결 (`compound-snowball`, `loan-stress`, `ev-tco`, `salary-net`, `inflation-power`, `micromort` 중 선택, KO/EN 양쪽 동일).
+  - **적합한 내장 계산기 연결 (`src/lib/toolsRegistry.ts` 실제 6종)**: `leverage-etf`, `compound-snowball`, `loan-stress`, `ev-tco`, `micromort`, `calerie-diet` 중 선택(KO/EN 양쪽 동일). 에버그린 가이드 작성 시 가급적 계산기와 자연스럽게 연동!
   - **고품질 구조**: 핵심 요약 도입부 → 데이터 비교 Markdown 표 → 4장 본문 이미지(원작자·라이선스 캡션) → **클릭 가능한 1차 출처 섹션**(`## 참고 자료 및 1차 출처` / `## Primary Sources & References`) → 금융·부동산·건강·연구윤리·상장사 언급 시 **객관적 비자문 면책 문구**.
   - **문법 주의**:
     - JSON 본문 문자열 안에서 `***...***`(삼중 별표) 사용 금지 → `<strong><em>...</em></strong>` 또는 `*...*` 사용 (`publish_post.py`의 볼드 정규화와 충돌 방지).

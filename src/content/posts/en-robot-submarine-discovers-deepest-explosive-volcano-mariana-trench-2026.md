@@ -1,10 +1,10 @@
 ---
 lang: en
-title: 'Explosive Volcanism 6,148 Meters Down: Robot Submarine Uncovers Record-Breaking
-  Deep-Sea Eruptions in the Mariana Trench'
-description: Using the remotely operated vehicle Jason/Medea, marine geologists discovered
-  pyroclastic volcanic rocks at 6,148 meters deep in the Mariana Trench—the deepest
-  explosive submarine eruptions ever recorded, rewriting subduction-zone textbooks.
+title: 'Explosive Volcanism 6,148 Meters Down: Robot Submarine Uncovers Record-Breaking Deep-Sea Eruptions
+  in the Mariana Trench'
+description: Using the remotely operated vehicle Jason/Medea, marine geologists discovered pyroclastic
+  volcanic rocks at 6,148 meters deep in the Mariana Trench—the deepest explosive submarine eruptions
+  ever recorded, rewriting subduction-zone textbooks.
 pubDate: '2026-12-12T09:00:00+09:00'
 category: Science & Tech
 tags:
@@ -17,13 +17,14 @@ tags:
 - EarthScience
 translationSlug: robot-submarine-discovers-deepest-explosive-volcano-mariana-trench-2026
 heroImage: /images/wk2-mar-rov.jpg
-heroAlt: 'Operations control unit for the deep-sea remotely operated vehicle ROV Jason
-  (Photo: Wünderbrot, CC BY-SA 4.0)'
-sourceNote: Cross-checked from Frontiers in Earth Science research findings and coverage
-  by ScienceDaily and SciTechDaily.
-affiliateDisclosure: 'Note: This article is an independent earth-science and oceanography
-  report prepared for general informational purposes.'
+heroAlt: 'Operations control unit for the deep-sea remotely operated vehicle ROV Jason (Photo: Wünderbrot,
+  CC BY-SA 4.0)'
+sourceNote: Cross-checked from Frontiers in Earth Science research findings and coverage by ScienceDaily
+  and SciTechDaily.
+affiliateDisclosure: 'Note: This article is an independent earth-science and oceanography report prepared
+  for general informational purposes.'
 draft: false
+noindex: true
 ---
 
 More than six kilometers beneath the Pacific surface, ocean pressure exceeds <strong>600 atmospheres</strong>—a crushing weight long assumed to smother explosive volcanism. While lava can ooze quietly onto the abyssal seafloor, geologists broadly thought gas bubbles simply couldn't expand violently enough at such depths to blast molten rock apart.
@@ -32,7 +33,7 @@ A robotic expedition to Earth's deepest ocean trench just shattered that textboo
 
 ## 1. Pyroclastic Rock at 6,148 Meters—in a 'Forbidden' Geological Zone
 
-Detailed in <strong>*Frontiers in Earth Science</strong>* and highlighted by *ScienceDaily*, the expedition recovered and imaged unmistakable <strong>pyroclastic rocks</strong>—shattered volcanic debris forged by violent, fragmenting eruptions—resting at a depth of <strong>6,148 meters (more than 20,000 feet)</strong> below sea level.
+Detailed in <strong><em>Frontiers in Earth Science</em></strong> and highlighted by *ScienceDaily*, the expedition recovered and imaged unmistakable <strong>pyroclastic rocks</strong>—shattered volcanic debris forged by violent, fragmenting eruptions—resting at a depth of <strong>6,148 meters (more than 20,000 feet)</strong> below sea level.
 
 What stunned marine geologists wasn't just the record-breaking depth, but **where** the eruptions occurred:
 

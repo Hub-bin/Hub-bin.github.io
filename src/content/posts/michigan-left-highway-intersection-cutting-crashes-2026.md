@@ -1,8 +1,8 @@
 ---
 lang: ko
 title: '"좌회전을 아예 없앴더니 사망·부상 사고가 반 토막 났다?" — 미국 미시간주가 60년째 쓰는 기발한 도로 설계 ''미시간 레프트'''
-description: 교차로에서 직접 좌회전을 금지하고 '우회전(또는 직진) 후 중앙분리대 유턴'으로 대체하는 미국 미시간주의 '미시간 레프트(Michigan
-  Left)'. 중대 사고를 최대 54% 줄이고 통행 시간을 20% 앞당긴 교통공학의 비밀을 알아봅니다.
+description: 교차로에서 직접 좌회전을 금지하고 '우회전(또는 직진) 후 중앙분리대 유턴'으로 대체하는 미국 미시간주의 '미시간 레프트(Michigan Left)'. 중대 사고를
+  최대 54% 줄이고 통행 시간을 20% 앞당긴 교통공학의 비밀을 알아봅니다.
 pubDate: '2026-12-06T09:00:00+09:00'
 category: 지식·상식
 tags:
@@ -16,18 +16,18 @@ tags:
 translationSlug: michigan-left-highway-intersection-cutting-crashes-2026
 heroImage: /images/wk-mich-inter.jpg
 heroAlt: '복잡한 다차로 교차로와 회전 동선을 하늘에서 내려다본 항공 사진 (사진: Philip Mallis, CC BY-SA 2.0)'
-sourceNote: 미국 연방고속도로청(FHWA), 미시간주 교통부(MDOT), 노스캐롤라이나 주립대 교통공학 연구 및 해커뉴스 토론 자료를 교차
-  확인해 재구성했습니다.
+sourceNote: 미국 연방고속도로청(FHWA), 미시간주 교통부(MDOT), 노스캐롤라이나 주립대 교통공학 연구 및 해커뉴스 토론 자료를 교차 확인해 재구성했습니다.
 affiliateItems:
 - badge: 추천 도서 · 도시계획·교통공학
   title: 도시의 도로 설계와 교통공학·생활 속 디자인 도서 살펴보기
   subtitle: 교차로와 신호 체계, 안전한 도시 인프라가 일상을 바꾸는 원리를 다룬 교양서 검색
   url: https://www.yes24.com/Product/Search?domain=ALL&query=%EB%8F%84%EC%8B%9C+%EB%8F%84%EB%A1%9C+%EC%84%A4%EA%B3%84+%EA%B5%90%ED%86%B5%EA%B3%B5%ED%95%99
   buttonText: 관련 도서 보기 →
-affiliateDisclosure: '안내: 본 글은 미국 연방고속도로청(FHWA) 등 공개 교통공학 데이터를 바탕으로 작성된 교양 정보 콘텐츠입니다.
-  추천 링크는 추가 독서를 돕기 위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
+affiliateDisclosure: '안내: 본 글은 미국 연방고속도로청(FHWA) 등 공개 교통공학 데이터를 바탕으로 작성된 교양 정보 콘텐츠입니다. 추천 링크는 추가 독서를 돕기
+  위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
 xShare: true
 draft: false
+noindex: true
 ---
 
 자동차의 도시 디트로이트가 있는 미국 미시간주를 처음 운전해 본 외지인들은 교차로 앞에서 종종 당황합니다. 분명 왼쪽으로 가고 싶은데 교차로마다 <strong>'좌회전 금지'</strong> 표지판이 서 있고, 내비게이션은 대뜸 <strong>"교차로를 지나친 뒤 중앙분리대에서 유턴해 우회전하세요"</strong>라고 안내하기 때문입니다.

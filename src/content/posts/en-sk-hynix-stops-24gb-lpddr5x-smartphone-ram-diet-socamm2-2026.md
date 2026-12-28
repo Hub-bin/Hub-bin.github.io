@@ -1,10 +1,10 @@
 ---
 lang: en
-title: 'SK Hynix Halts 24GB Mobile DRAM Production: Why Smartphones Are Going on a
-  ''RAM Diet'' While AI Servers Absorb LPDDR5X'
-description: SK Hynix is discontinuing its pioneering 24GB LPDDR5X mobile DRAM in
-  2027 as rising memory costs push phone makers back to 12GB–16GB—while Nvidia AI
-  server modules like SOCAMM2 soak up low-power wafer capacity.
+title: 'SK Hynix Halts 24GB Mobile DRAM Production: Why Smartphones Are Going on a ''RAM Diet'' While
+  AI Servers Absorb LPDDR5X'
+description: SK Hynix is discontinuing its pioneering 24GB LPDDR5X mobile DRAM in 2027 as rising memory
+  costs push phone makers back to 12GB–16GB—while Nvidia AI server modules like SOCAMM2 soak up low-power
+  wafer capacity.
 pubDate: '2026-12-07T07:30:00+09:00'
 category: Trends & Economy
 tags:
@@ -17,13 +17,14 @@ tags:
 - Semiconductors
 translationSlug: sk-hynix-stops-24gb-lpddr5x-smartphone-ram-diet-socamm2-2026
 heroImage: /images/mon-ram-hynix.jpg
-heroAlt: 'SK Hynix high-capacity next-generation DDR5 server memory module (Photo:
-  4300streetcar, CC BY 4.0)'
-sourceNote: Cross-checked from December 2026 Maeil Business Newspaper industry reporting
-  on SK Hynix's mobile LPDDR5X lineup adjustment and AI server memory demand.
-affiliateDisclosure: 'Note: This article is an independent semiconductor industry
-  analysis for informational purposes only and is not investment advice.'
+heroAlt: 'SK Hynix high-capacity next-generation DDR5 server memory module (Photo: 4300streetcar, CC BY
+  4.0)'
+sourceNote: Cross-checked from December 2026 Maeil Business Newspaper industry reporting on SK Hynix's
+  mobile LPDDR5X lineup adjustment and AI server memory demand.
+affiliateDisclosure: 'Note: This article is an independent semiconductor industry analysis for informational
+  purposes only and is not investment advice.'
 draft: false
+noindex: true
 ---
 
 Just a couple of years ago, smartphone makers raced to boast about laptop-sized **24GB RAM** configurations as the badge of on-device AI readiness. Now, rising memory costs and explosive AI data center appetite are reversing that trend.

@@ -1,10 +1,10 @@
 ---
 lang: en
-title: Notre-Dame Unveils Vivid New Contemporary Stained Glass—And Sparks a Heritage
-  Storm Over Undamaged 1860s Windows
-description: On December 7, 2026—two years after Notre-Dame's reopening—France unveiled
-  six luminous modern stained-glass windows by Claire Tabouret. Why replacing Eugène
-  Viollet-le-Duc's fire-spared 1860s panes drew 350,000+ petition signatures.
+title: Notre-Dame Unveils Vivid New Contemporary Stained Glass—And Sparks a Heritage Storm Over Undamaged
+  1860s Windows
+description: On December 7, 2026—two years after Notre-Dame's reopening—France unveiled six luminous modern
+  stained-glass windows by Claire Tabouret. Why replacing Eugène Viollet-le-Duc's fire-spared 1860s panes
+  drew 350,000+ petition signatures.
 pubDate: '2026-12-08T07:15:00+09:00'
 category: World & Culture
 tags:
@@ -17,13 +17,14 @@ tags:
 - Architecture
 translationSlug: notre-dame-cathedral-new-contemporary-stained-glass-controversy-2026
 heroImage: /images/tue-nd-exterior.jpg
-heroAlt: 'Southeast exterior view of Notre-Dame de Paris cathedral along the Seine
-  (Photo: Uoaei1, CC BY-SA 4.0)'
-sourceNote: Cross-checked from December 7, 2026 reporting by BBC World, The Guardian,
-  The Washington Post, and official releases from Rebâtir Notre-Dame de Paris.
-affiliateDisclosure: 'Note: This article is an independent cultural heritage and architecture
-  report prepared for general informational purposes.'
+heroAlt: 'Southeast exterior view of Notre-Dame de Paris cathedral along the Seine (Photo: Uoaei1, CC
+  BY-SA 4.0)'
+sourceNote: Cross-checked from December 7, 2026 reporting by BBC World, The Guardian, The Washington Post,
+  and official releases from Rebâtir Notre-Dame de Paris.
+affiliateDisclosure: 'Note: This article is an independent cultural heritage and architecture report prepared
+  for general informational purposes.'
 draft: false
+noindex: true
 ---
 
 Exactly two years after Notre-Dame Cathedral reopened from the ashes of its devastating 2019 fire, bright ribbons of electric blue, luminous pink, gold, and crimson washed across the south aisle on <strong>December 7, 2026</strong>. French President Emmanuel Macron and Paris Archbishop Laurent Ulrich officially unveiled **six monumental contemporary stained-glass windows** designed by French painter <strong>Claire Tabouret</strong>.

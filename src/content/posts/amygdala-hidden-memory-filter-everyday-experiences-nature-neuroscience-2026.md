@@ -1,8 +1,8 @@
 ---
 lang: ko
 title: 뇌 속 '공포 중추' 편도체가 사실은 일상 기억을 고르는 '숨겨진 필터'였다 — 112명 단일 뉴런 기록이 밝힌 기억의 비밀
-description: 국제 학술지 Nature Neuroscience에 실린 시더스-시나이 메디컬 센터 연구에서, 공포·감정 중추로만 알려졌던 편도체가
-  평범한 일상 경험 중 무엇을 장기 기억으로 남기고 지울지 결정하는 '기억 필터' 역할을 한다는 사실이 112명 단일 뉴런 분석으로 밝혀졌습니다.
+description: 국제 학술지 Nature Neuroscience에 실린 시더스-시나이 메디컬 센터 연구에서, 공포·감정 중추로만 알려졌던 편도체가 평범한 일상 경험 중 무엇을
+  장기 기억으로 남기고 지울지 결정하는 '기억 필터' 역할을 한다는 사실이 112명 단일 뉴런 분석으로 밝혀졌습니다.
 pubDate: '2026-12-12T17:50:00+09:00'
 category: 지식·상식
 tags:
@@ -16,18 +16,18 @@ tags:
 translationSlug: amygdala-hidden-memory-filter-everyday-experiences-nature-neuroscience-2026
 heroImage: /images/wk2-amy-brain.jpg
 heroAlt: '기억 형성과 저장에 관여하는 편도체·해마 등 인간 뇌의 핵심 영역 구조도 (사진: Bernstein0275, CC BY-SA 4.0)'
-sourceNote: 국제 신경과학 학술지 Nature Neuroscience 게재 논문(시더스-시나이 메디컬 센터) 및 사이언스데일리·인디펜던트
-  보도를 교차 확인해 재구성했습니다.
+sourceNote: 국제 신경과학 학술지 Nature Neuroscience 게재 논문(시더스-시나이 메디컬 센터) 및 사이언스데일리·인디펜던트 보도를 교차 확인해 재구성했습니다.
 affiliateItems:
 - badge: 추천 도서 · 뇌과학·기억의 원리
   title: 기억은 어떻게 저장되고 잊히는가 — 뇌과학 교양서 살펴보기
   subtitle: 편도체·해마의 작동 원리와 알츠하이머·기억력 향상을 다루는 신경과학 도서 검색
   url: https://www.yes24.com/Product/Search?domain=ALL&query=%EB%87%8C%EA%B3%BC%ED%95%99+%EA%B8%B0%EC%96%B5+%ED%95%B4%EB%A7%88+%ED%8E%B8%EB%8F%84%EC%B2%B4
   buttonText: 관련 도서 보기 →
-affiliateDisclosure: '안내: 본 글은 학술지 Nature Neuroscience 발표 연구를 바탕으로 정리한 과학 교양 콘텐츠이며
-  의학적 진단이나 치료를 대체하지 않습니다. 추천 링크는 추가 독서를 돕기 위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
+affiliateDisclosure: '안내: 본 글은 학술지 Nature Neuroscience 발표 연구를 바탕으로 정리한 과학 교양 콘텐츠이며 의학적 진단이나 치료를 대체하지 않습니다.
+  추천 링크는 추가 독서를 돕기 위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
 xShare: true
 draft: false
+noindex: true
 ---
 
 어제 점심에 스쳐 지나간 수많은 사람 얼굴은 까맣게 잊어버리는데, 몇 년 전 여행길에서 잠깐 본 평범한 골목 풍경은 신기할 만큼 선명하게 떠오를 때가 있습니다. 우리 뇌는 매 순간 쏟아지는 방대한 정보 가운데 **무엇을 장기 기억 창고에 보관하고 무엇을 휴지통에 버릴지** 대체 어떤 기준으로 고르는 걸까요?

@@ -1,8 +1,8 @@
 ---
 lang: ko
 title: '''영원한 화학물질'' PFAS를 90% 이상 부숴버렸다 — 수소와 팔라듐 나노입자로 난분해성 불소 결합을 깬 수처리 혁신'
-description: 자연에서 거의 분해되지 않아 '영원한 화학물질'로 불리는 PFAS를 단순 여과가 아닌 화학적 분해로 제거하는 기술이 공개됐습니다.
-  애리조나주립대 국제 연구팀이 58일 연속 실험에서 6종 PFAS 90% 이상 제거와 83% 탈불소화를 달성한 원리를 정리했습니다.
+description: 자연에서 거의 분해되지 않아 '영원한 화학물질'로 불리는 PFAS를 단순 여과가 아닌 화학적 분해로 제거하는 기술이 공개됐습니다. 애리조나주립대 국제 연구팀이
+  58일 연속 실험에서 6종 PFAS 90% 이상 제거와 83% 탈불소화를 달성한 원리를 정리했습니다.
 pubDate: '2026-12-09T07:15:00+09:00'
 category: 과학·테크
 tags:
@@ -16,17 +16,17 @@ tags:
 translationSlug: hydrogen-palladium-nanoparticles-destroy-pfas-forever-chemicals-2026
 heroImage: /images/wed-pfas-water.jpg
 heroAlt: '대규모 정수 및 오염 물질 여과 공정이 가동되는 수처리 정수장 시설 (사진: Nbierma, CC BY-SA 4.0)'
-sourceNote: 애리조나주립대(ASU) 국제 연구팀 발표 및 사이언스데일리(ScienceDaily)·사이테크데일리·랩컴페어 보도(2026년 12월)를
-  교차 확인해 재구성했습니다.
+sourceNote: 애리조나주립대(ASU) 국제 연구팀 발표 및 사이언스데일리(ScienceDaily)·사이테크데일리·랩컴페어 보도(2026년 12월)를 교차 확인해 재구성했습니다.
 affiliateItems:
 - badge: 추천 도서 · 환경화학·기후 테크
   title: 환경오염 물질과 첨단 수처리·촉매 화학 교양서 살펴보기
   subtitle: PFAS·미세플라스틱 등 현대 환경 난제와 친환경 촉매 공학의 해법을 다룬 과학 도서 검색
   url: https://www.yes24.com/Product/Search?domain=ALL&query=PFAS+%ED%99%98%EA%B2%BD%ED%99%94%ED%95%99+%EC%88%98%EC%B2%98%EB%A6%AC+%EC%B4%89%EB%A7%A4
   buttonText: 관련 도서 보기 →
-affiliateDisclosure: '안내: 본 글은 공개된 대학 연구 성과와 과학 외신 보도를 바탕으로 작성된 과학·환경 교양 콘텐츠입니다. 추천
-  링크는 추가 독서를 돕기 위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
+affiliateDisclosure: '안내: 본 글은 공개된 대학 연구 성과와 과학 외신 보도를 바탕으로 작성된 과학·환경 교양 콘텐츠입니다. 추천 링크는 추가 독서를 돕기 위한 링크이며
+  추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
 draft: false
+noindex: true
 ---
 
 눌어붙지 않는 프라이팬 코팅, 방수 아웃도어 의류, 기름이 배지 않는 패스트푸드 포장지, 그리고 화재 진압용 거품까지. 현대 생활을 편리하게 만든 <strong>과불화화합물(PFAS)</strong>은 인류가 마주한 가장 끈질긴 환경 난제 가운데 하나입니다. 자연 상태에서 수백 년이 지나도 좀처럼 분해되지 않아 <strong>'영원한 화학물질(Forever Chemicals)'</strong>이라는 악명을 얻었죠.

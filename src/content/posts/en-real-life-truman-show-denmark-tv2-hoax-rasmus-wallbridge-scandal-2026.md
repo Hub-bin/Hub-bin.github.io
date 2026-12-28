@@ -1,11 +1,10 @@
 ---
 lang: en
-title: 'The ''Real-Life Truman Show'' Scandal: How a 4-Month Danish TV Hoax Involving
-  150 People Backfired Spectacularly'
-description: Danish comedian Rasmus Wallbridge believed he was making his dream movie
-  for four months—only to learn nearly 150 friends and colleagues were staging a hidden-camera
-  TV 2 reality hoax. Inside the fallout that forced the show off the air and toppled
-  executives.
+title: 'The ''Real-Life Truman Show'' Scandal: How a 4-Month Danish TV Hoax Involving 150 People Backfired
+  Spectacularly'
+description: Danish comedian Rasmus Wallbridge believed he was making his dream movie for four months—only
+  to learn nearly 150 friends and colleagues were staging a hidden-camera TV 2 reality hoax. Inside the
+  fallout that forced the show off the air and toppled executives.
 pubDate: '2026-12-11T09:15:00+09:00'
 category: Human Stories
 tags:
@@ -18,13 +17,13 @@ tags:
 - WorldNews
 translationSlug: real-life-truman-show-denmark-tv2-hoax-rasmus-wallbridge-scandal-2026
 heroImage: /images/fri-tru-copen.jpg
-heroAlt: 'Evening view along the Nyhavn canal in Copenhagen, Denmark (Photo: Moahim,
-  CC BY-SA 4.0)'
-sourceNote: Cross-checked from October–December 2026 reporting by BBC World, The Guardian,
-  and The Week on Denmark's TV 2 hidden-camera controversy.
-affiliateDisclosure: 'Note: This article is an independent media-ethics and culture
-  report prepared for general informational purposes.'
+heroAlt: 'Evening view along the Nyhavn canal in Copenhagen, Denmark (Photo: Moahim, CC BY-SA 4.0)'
+sourceNote: Cross-checked from October–December 2026 reporting by BBC World, The Guardian, and The Week
+  on Denmark's TV 2 hidden-camera controversy.
+affiliateDisclosure: 'Note: This article is an independent media-ethics and culture report prepared for
+  general informational purposes.'
 draft: false
+noindex: true
 ---
 
 Nearly three decades after *The Truman Show* turned unwitting surveillance into dystopian satire, a real-world European broadcaster attempted something eerily close—and ignited one of Scandinavia's biggest television ethics scandals in years.
@@ -33,7 +32,7 @@ Speaking publicly to the BBC and international press, Danish comedian **Rasmus W
 
 ## 1. A Dream Film That Never Existed—Staged by 150 People
 
-At the center of the uproar was <strong>*Everybody Loves Rasmus* (*Alle elsker Rasmus*)</strong>, a reality series commissioned by major Danish broadcaster <strong>TV 2</strong>.
+At the center of the uproar was <strong><em>Everybody Loves Rasmus</em> (<em>Alle elsker Rasmus</em>)</strong>, a reality series commissioned by major Danish broadcaster <strong>TV 2</strong>.
 
 - <strong>Four Months of False Hope</strong>: Producers convinced Wallbridge that he had finally landed financing to create his dream project—a feature-length comedy-horror parody in the vein of *Scary Movie*. Believing his career breakthrough had arrived, Wallbridge poured four months of intense work into the phantom film, even spending crucial time away from his <strong>newborn child</strong>.
 - <strong>A Web of 150 Confidants</strong>: Roughly **150 people** quietly participated in the elaborate deception—including actors, production crew, everyday acquaintances, and even Wallbridge's close real-life friends and comedy collaborator <strong>Martin Johannes Larsen</strong>—all while hidden cameras captured every earnest meeting and rehearsal.

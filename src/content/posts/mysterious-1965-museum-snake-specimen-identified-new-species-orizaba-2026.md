@@ -1,9 +1,8 @@
 ---
 lang: ko
 title: 박물관 병 속에 60년 잠들어 있던 1965년 뱀 표본 — 대학 학부생의 눈썰미로 '완전한 신종'으로 깨어나다
-description: 1965년 멕시코에서 채집돼 박물관 수장고에 근 60년간 잠들어 있던 미스터리 뱀 표본이 일리노이대 학부생 네이선 쿠톡의 관찰을
-  계기로 완전한 신종(Thamnophis citlaltepetl·오리사바 가터스네이크)으로 공식 등재됐습니다. 수장고에서 멕시코 운무림까지 이어진
-  발견 스토리를 전합니다.
+description: 1965년 멕시코에서 채집돼 박물관 수장고에 근 60년간 잠들어 있던 미스터리 뱀 표본이 일리노이대 학부생 네이선 쿠톡의 관찰을 계기로 완전한 신종(Thamnophis
+  citlaltepetl·오리사바 가터스네이크)으로 공식 등재됐습니다. 수장고에서 멕시코 운무림까지 이어진 발견 스토리를 전합니다.
 pubDate: '2026-12-13T18:00:00+09:00'
 category: 사람·사연
 tags:
@@ -17,17 +16,18 @@ tags:
 translationSlug: mysterious-1965-museum-snake-specimen-identified-new-species-orizaba-2026
 heroImage: /images/wk2-snk-garter.jpg
 heroAlt: '줄무늬가 선명한 북중미 가터스네이크(Thamnophis) 속 뱀의 근접 사진 (사진: Jaden Clark, CC BY 4.0)'
-sourceNote: 국제 분류학 학술지 ZooKeys 게재 논문(일리노이대 어바나-샴페인·INHS 및 멕시코 공동 연구팀)과 사이언스데일리·디스커버
-  매거진 보도(2026년 12월)를 교차 확인해 재구성했습니다.
+sourceNote: 국제 분류학 학술지 ZooKeys 게재 논문(일리노이대 어바나-샴페인·INHS 및 멕시코 공동 연구팀)과 사이언스데일리·디스커버 매거진 보도(2026년 12월)를
+  교차 확인해 재구성했습니다.
 affiliateItems:
 - badge: 추천 도서 · 자연사·생물 다양성
   title: 자연사 박물관 수장고와 신종 발견 과학 에세이 살펴보기
   subtitle: 숨겨진 생물종을 찾아내는 분류학자들의 여정과 기후변화 속 생물 다양성 보전 도서 검색
   url: https://www.yes24.com/Product/Search?domain=ALL&query=%EC%9E%90%EC%97%B0%EC%82%AC+%EB%B0%95%EB%AC%BC%EA%B4%80+%EC%8B%A0%EC%A2%85+%EB%B0%9C%EA%B2%AC+%EC%83%9D%EB%AC%BC+%EB%8B%A4%EC%96%91%EC%84%B1
   buttonText: 관련 도서 보기 →
-affiliateDisclosure: '안내: 본 글은 학술지 ZooKeys 발표 논문과 대학 공식 발표·과학 외신 보도를 바탕으로 작성된 자연사
-  교양 콘텐츠입니다. 추천 링크는 추가 독서를 돕기 위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
+affiliateDisclosure: '안내: 본 글은 학술지 ZooKeys 발표 논문과 대학 공식 발표·과학 외신 보도를 바탕으로 작성된 자연사 교양 콘텐츠입니다. 추천 링크는 추가
+  독서를 돕기 위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
 draft: false
+noindex: true
 ---
 
 새로운 생물종을 발견하는 일은 언제나 인적 드문 아마존 정글이나 심해 탐사선에서만 일어날 것 같지만, 뜻밖에도 과학사의 많은 신종들은 이미 오래전 <strong>자연사 박물관 수장고의 먼지 쌓인 유리병 속</strong>에 조용히 잠들어 있곤 합니다.
@@ -49,7 +49,7 @@ draft: false
 
 ## 2. 멕시코 최고봉의 이름을 품은 신종 — '오리사바 가터스네이크'
 
-마침내 인류에게 처음 공식 보고된 이 신종 뱀에는 <strong>*Thamnophis citlaltepetl</strong>*(영명: <strong>오리사바 가터스네이크·Orizaba garter snake</strong>)이라는 아름다운 학명이 붙었습니다.
+마침내 인류에게 처음 공식 보고된 이 신종 뱀에는 <strong><em>Thamnophis citlaltepetl</em></strong>(영명: <strong>오리사바 가터스네이크·Orizaba garter snake</strong>)이라는 아름다운 학명이 붙었습니다.
 
 종소명 *citlaltepetl*은 뱀이 발견된 지역 인근에 솟아 있는 멕시코 최고봉 <strong>피코 데 오리사바(Pico de Orizaba)</strong>의 원주민(나와틀어) 이름인 <strong>'시틀랄테페틀(별의 산)'</strong>에서 따온 것입니다. 이 뱀은 멕시코 이달고(Hidalgo)주와 베라크루스(Veracruz)주의 안개 낀 고산 <strong>운무림(Cloud Forest)</strong> 일대에 숨어 살아가고 있었습니다.
 

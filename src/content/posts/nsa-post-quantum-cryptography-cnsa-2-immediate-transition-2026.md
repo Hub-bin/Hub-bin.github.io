@@ -1,8 +1,8 @@
 ---
 lang: ko
 title: 미 NSA, '양자내성암호(PQC) 즉시 전환' 긴급 권고 — 지금 훔쳐 나중에 푸는(HNDL) 양자 보안 위협이 현실로 다가왔나?
-description: 미국 국가안보국(NSA)이 국가안보시스템과 IT 기업들에 양자내성암호(CNSA 2.0)로의 즉각적인 전환 가속을 촉구했습니다.
-  2027년 1월 의무화 시한을 앞두고 '선(先)수집·후(後)해독' 위협과 ML-KEM·ML-DSA 표준, 기업 대응 과제를 정리했습니다.
+description: 미국 국가안보국(NSA)이 국가안보시스템과 IT 기업들에 양자내성암호(CNSA 2.0)로의 즉각적인 전환 가속을 촉구했습니다. 2027년 1월 의무화 시한을 앞두고
+  '선(先)수집·후(後)해독' 위협과 ML-KEM·ML-DSA 표준, 기업 대응 과제를 정리했습니다.
 pubDate: '2026-12-03T07:20:00+09:00'
 category: 과학·테크
 tags:
@@ -14,8 +14,8 @@ tags:
 translationSlug: nsa-post-quantum-cryptography-cnsa-2-immediate-transition-2026
 heroImage: /images/pqc-quantum-computer.jpg
 heroAlt: '초전도 양자컴퓨터의 극저온 냉각·배선 내부 구조 (사진: Ragsxl, CC BY-SA 4.0, Wikimedia Commons)'
-sourceNote: Hacker News에서 큰 화제를 모은 미 국가안보국(NSA) 사이버보안 권고문('Immediate Actions to Push
-  Toward Post-Quantum')과 CNSA 2.0·NIST FIPS 203/204 표준 문서를 교차 확인해 정리했습니다.
+sourceNote: Hacker News에서 큰 화제를 모은 미 국가안보국(NSA) 사이버보안 권고문('Immediate Actions to Push Toward Post-Quantum')과
+  CNSA 2.0·NIST FIPS 203/204 표준 문서를 교차 확인해 정리했습니다.
 affiliateItems:
 - badge: 추천 도서 · 양자컴퓨팅·암호학
   title: 양자컴퓨터와 현대 암호학·사이버보안 교양 도서 살펴보기
@@ -25,6 +25,7 @@ affiliateItems:
 affiliateDisclosure: '안내: 추천 링크는 추가 독서를 돕기 위한 링크이며, 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
 xShare: true
 draft: false
+noindex: true
 ---
 
 그동안 IT 업계에서 <strong>'양자컴퓨터가 오늘날의 인터넷 암호(RSA·ECC)를 뚫는 날'</strong>은 10년, 20년 뒤의 먼 미래 이야기로 여겨져 왔습니다. 그런데 최근 <strong>미국 국가안보국(NSA)</strong>이 이례적으로 강경한 사이버보안 권고문(<strong>'Immediate Actions to Push Toward Post-Quantum'</strong>)을 발표하며, 국가안보시스템(NSS) 운영 기관과 소프트웨어·하드웨어 벤더들에게 <strong>양자내성암호(PQC) 전환을 당장 가속하라</strong>고 경고해 글로벌 개발자 커뮤니티(Hacker News 등)가 크게 술렁이고 있습니다.

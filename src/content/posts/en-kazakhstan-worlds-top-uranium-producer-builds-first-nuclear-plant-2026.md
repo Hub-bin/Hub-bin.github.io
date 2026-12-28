@@ -1,10 +1,10 @@
 ---
 lang: en
-title: 'From Uranium Mine to Nuclear Grid: Why the World''s No. 1 Uranium Producer
-  Is Finally Building Its Own Giant Reactors'
-description: Backed by 71.12% voter approval in a national referendum, Kazakhstan—the
-  world's top uranium producer—is moving ahead with its first commercial nuclear plant
-  near Lake Balkhash alongside a 100-year strategic uranium reserve plan.
+title: 'From Uranium Mine to Nuclear Grid: Why the World''s No. 1 Uranium Producer Is Finally Building
+  Its Own Giant Reactors'
+description: Backed by 71.12% voter approval in a national referendum, Kazakhstan—the world's top uranium
+  producer—is moving ahead with its first commercial nuclear plant near Lake Balkhash alongside a 100-year
+  strategic uranium reserve plan.
 pubDate: '2026-12-13T08:50:00+09:00'
 category: Trends & Economy
 tags:
@@ -17,13 +17,13 @@ tags:
 - PowerGrid
 translationSlug: kazakhstan-worlds-top-uranium-producer-builds-first-nuclear-plant-2026
 heroImage: /images/wk2-kaz-astana.jpg
-heroAlt: 'Modern skyline of Astana, capital of Kazakhstan (Photo: Ben Dalton, CC BY
-  2.0)'
-sourceNote: Cross-checked from Kazakhstan government announcements, KIEP policy briefs,
-  and energy-industry reporting in Korean and international press.
-affiliateDisclosure: 'Note: This article is an independent global energy and infrastructure
-  analysis for informational purposes only and does not constitute investment advice.'
+heroAlt: 'Modern skyline of Astana, capital of Kazakhstan (Photo: Ben Dalton, CC BY 2.0)'
+sourceNote: Cross-checked from Kazakhstan government announcements, KIEP policy briefs, and energy-industry
+  reporting in Korean and international press.
+affiliateDisclosure: 'Note: This article is an independent global energy and infrastructure analysis for
+  informational purposes only and does not constitute investment advice.'
 draft: false
+noindex: true
 ---
 
 For decades, **Kazakhstan** sat at the center of a striking energy paradox: it mines more **uranium** than any other nation on Earth—fueling nuclear reactors across Europe, Asia, and North America—yet did not operate a single commercial nuclear power plant of its own.

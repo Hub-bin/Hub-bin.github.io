@@ -1,8 +1,8 @@
 ---
 lang: ko
 title: 중국, '인간과 휴머노이드 로봇의 연애·감정 의존' 법으로 막는다 — "기계임을 정기 알림·감정 킬 스위치" 규제안의 속내
-description: 중국 공업정보화부(MIIT)가 가정용 휴머노이드 로봇의 '과도한 정서적 동반'을 규제하는 초안을 내놓았습니다. 기계임을 주기적으로
-  알릴 의무, 신체 접촉 사전 동의, 감정 킬 스위치 도입 배경과 글로벌 AI 윤리 흐름을 짚어봅니다.
+description: 중국 공업정보화부(MIIT)가 가정용 휴머노이드 로봇의 '과도한 정서적 동반'을 규제하는 초안을 내놓았습니다. 기계임을 주기적으로 알릴 의무, 신체 접촉 사전
+  동의, 감정 킬 스위치 도입 배경과 글로벌 AI 윤리 흐름을 짚어봅니다.
 pubDate: '2026-12-04T10:20:00+09:00'
 category: 세계·문화
 tags:
@@ -16,18 +16,18 @@ tags:
 translationSlug: china-humanoid-robot-emotional-companionship-regulation-2026
 heroImage: /images/rob-humanoid-front.jpg
 heroAlt: '인간을 닮은 형태로 설계된 최신 휴머노이드 로봇 (사진: Syced, CC0)'
-sourceNote: BBC World 보도(2026년 12월), 중국 공업정보화부(MIIT) 휴머노이드 로봇 윤리·안전 규제 초안 관련 외신 자료를
-  교차 확인해 재구성했습니다.
+sourceNote: BBC World 보도(2026년 12월), 중국 공업정보화부(MIIT) 휴머노이드 로봇 윤리·안전 규제 초안 관련 외신 자료를 교차 확인해 재구성했습니다.
 affiliateItems:
 - badge: 추천 도서 · AI 윤리·휴머노이드
   title: 인간과 AI 로봇의 공존·윤리 도서 살펴보기
   subtitle: 휴머노이드 로봇 산업, 감성 AI 시대 인간의 관계 변화와 법적 윤리 기준 도서 검색
   url: https://www.yes24.com/Product/Search?domain=ALL&query=%ED%9C%B4%EB%A8%B8%EB%85%B8%EC%9D%B4%EB%93%9C+%EB%A1%9C%EB%B4%87+AI+%EC%9C%A4%EB%A6%AC
   buttonText: 관련 도서 보기 →
-affiliateDisclosure: '안내: 본 글은 공개된 해외 보도와 정책 초안 내용을 정리한 정보 제공용 콘텐츠입니다. 추천 링크는 추가 독서를
-  돕기 위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
+affiliateDisclosure: '안내: 본 글은 공개된 해외 보도와 정책 초안 내용을 정리한 정보 제공용 콘텐츠입니다. 추천 링크는 추가 독서를 돕기 위한 링크이며 추후 제휴
+  링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
 xShare: true
 draft: false
+noindex: true
 ---
 
 SF 영화 *〈그녀(Her)〉*나 *〈엑스 마키나〉* 속에서나 보던 '인간과 로봇 사이의 감정적 경계'가 이제 실제 국가 규제 법안의 조항으로 들어왔습니다.

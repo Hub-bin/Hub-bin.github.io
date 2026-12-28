@@ -1,8 +1,8 @@
 ---
 lang: ko
 title: HBM 다음 전장은 'AI 낸드(eSSD)'? — 추론 AI 시대가 여는 메모리 계층 재편과 삼성·SK하이닉스 승부수
-description: AI 인프라 투자가 학습에서 실시간 '추론(Inference)'과 멀티모달로 확장되면서, HBM4의 구조적 공급 부족과 함께
-  기업용 초고용량 eSSD(AI 낸드)가 차세대 반도체 핵심 격전지로 떠올랐습니다. 삼성전자와 SK하이닉스의 전략과 산업 리스크를 정리했습니다.
+description: AI 인프라 투자가 학습에서 실시간 '추론(Inference)'과 멀티모달로 확장되면서, HBM4의 구조적 공급 부족과 함께 기업용 초고용량 eSSD(AI 낸드)가
+  차세대 반도체 핵심 격전지로 떠올랐습니다. 삼성전자와 SK하이닉스의 전략과 산업 리스크를 정리했습니다.
 pubDate: '2026-12-03T07:10:00+09:00'
 category: 과학·테크
 tags:
@@ -13,19 +13,19 @@ tags:
 - SK하이닉스
 translationSlug: beyond-hbm-ai-nand-essd-memory-supercycle-samsung-sk-hynix-2026
 heroImage: /images/nand-ssd-drive.jpg
-heroAlt: '초고속 PCIe NVMe 기반 대용량 솔리드스테이트드라이브(SSD) 외관 (사진: 4300streetcar, CC BY 4.0,
-  Wikimedia Commons)'
-sourceNote: 국내 주요 경제지·반도체 산업 동향 보도를 계기로, 2026~2027년 글로벌 HBM4·eSSD(기업용 낸드) 수급 전망 및
-  삼성전자·SK하이닉스 공식 사업 전략을 교차 확인해 정리했습니다.
+heroAlt: '초고속 PCIe NVMe 기반 대용량 솔리드스테이트드라이브(SSD) 외관 (사진: 4300streetcar, CC BY 4.0, Wikimedia Commons)'
+sourceNote: 국내 주요 경제지·반도체 산업 동향 보도를 계기로, 2026~2027년 글로벌 HBM4·eSSD(기업용 낸드) 수급 전망 및 삼성전자·SK하이닉스 공식 사업 전략을
+  교차 확인해 정리했습니다.
 affiliateItems:
 - badge: 추천 도서 · 반도체·AI 산업
   title: HBM·낸드플래시와 글로벌 반도체 산업 이해 도서 살펴보기
   subtitle: 메모리 반도체 제조 공정부터 AI 데이터센터 인프라 밸류체인까지 쉽게 읽는 산업 입문서 검색
   url: https://www.yes24.com/Product/Search?domain=ALL&query=%EB%B0%98%EB%8F%84%EC%B2%B4+HBM+%EB%82%B8%EB%93%9C+AI+%EC%82%B0%EC%97%85
   buttonText: 관련 도서 보기 →
-affiliateDisclosure: '안내: 본 글은 공개된 반도체 산업 동향과 시장 전망을 정리한 정보 제공용 분석이며, 특정 종목에 대한 매수·매도
-  권유가 아닙니다. 추천 링크는 추가 독서를 돕기 위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
+affiliateDisclosure: '안내: 본 글은 공개된 반도체 산업 동향과 시장 전망을 정리한 정보 제공용 분석이며, 특정 종목에 대한 매수·매도 권유가 아닙니다. 추천 링크는
+  추가 독서를 돕기 위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
 draft: false
+noindex: true
 ---
 
 지난 2년 동안 글로벌 AI 반도체 시장을 지배한 단 하나의 키워드는 단연 <strong>고대역폭 메모리(HBM)</strong>였습니다. GPU 옆에 바짝 붙어 초고속으로 데이터를 퍼 올려주는 HBM 없이는 거대 언어모델(LLM)을 학습시킬 수 없었기 때문입니다.

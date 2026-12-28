@@ -1,8 +1,8 @@
 ---
 lang: ko
 title: 치즈스테이크 먹고 6시간 뒤 숨진 30대 남성 — 진드기에 물리면 고기 알레르기가 생기는 '알파갈 증후군'의 미스터리
-description: 뉴잉글랜드 의학저널(NEJM)에 보고된 미국 미주리주 30대 남성의 치명적 사례를 통해, 론스타 진드기 물림으로 발생하는 지연성
-  적색육 알레르기 '알파갈 증후군(AGS)'의 원인과 야간 증상 주의점을 정리했습니다.
+description: 뉴잉글랜드 의학저널(NEJM)에 보고된 미국 미주리주 30대 남성의 치명적 사례를 통해, 론스타 진드기 물림으로 발생하는 지연성 적색육 알레르기 '알파갈 증후군(AGS)'의
+  원인과 야간 증상 주의점을 정리했습니다.
 pubDate: '2026-12-06T17:50:00+09:00'
 category: 지식·상식
 tags:
@@ -15,20 +15,19 @@ tags:
 - 건강정보
 translationSlug: alpha-gal-syndrome-tick-red-meat-allergy-cheesesteak-nejm-2026
 heroImage: /images/wk-tick-lone.jpg
-heroAlt: '등에 흰 점 무늬가 특징인 알파갈 증후군의 주요 매개체 론스타 진드기(Amblyomma americanum) (사진: Benjamin
-  Smith, CC BY 2.0)'
-sourceNote: 국제 의학 학술지 뉴잉글랜드 의학저널(NEJM) 증례 보고 및 아스테크니카·메드페이지투데이·미네소타대 감염병연구센터(CIDRAP)
-  보도를 교차 확인해 재구성했습니다.
+heroAlt: '등에 흰 점 무늬가 특징인 알파갈 증후군의 주요 매개체 론스타 진드기(Amblyomma americanum) (사진: Benjamin Smith, CC BY 2.0)'
+sourceNote: 국제 의학 학술지 뉴잉글랜드 의학저널(NEJM) 증례 보고 및 아스테크니카·메드페이지투데이·미네소타대 감염병연구센터(CIDRAP) 보도를 교차 확인해 재구성했습니다.
 affiliateItems:
 - badge: 추천 도서 · 면역학·의학 상식
   title: 알레르기와 면역계의 비밀을 풀어주는 의학 교양서 살펴보기
   subtitle: 식품 알레르기·아나필락시스 대응과 인체 면역 반응의 원리를 다룬 건강서 검색
   url: https://www.yes24.com/Product/Search?domain=ALL&query=%EC%95%8C%EB%A0%88%EB%A5%B4%EA%B8%B0+%EB%A9%B4%EC%97%AD%ED%95%99+%EC%95%84%EB%82%98%ED%95%84%EB%9D%BD%EC%8B%9C%EC%8A%A4
   buttonText: 관련 도서 보기 →
-affiliateDisclosure: '안내: 본 글은 학술지 NEJM에 발표된 의학 증례 보도를 바탕으로 작성된 건강 교양 콘텐츠이며 개인의 의학적
-  진단이나 처방을 대체하지 않습니다. 추천 링크는 추가 독서를 돕기 위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
+affiliateDisclosure: '안내: 본 글은 학술지 NEJM에 발표된 의학 증례 보도를 바탕으로 작성된 건강 교양 콘텐츠이며 개인의 의학적 진단이나 처방을 대체하지 않습니다.
+  추천 링크는 추가 독서를 돕기 위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
 xShare: true
 draft: false
+noindex: true
 ---
 
 평소 소고기와 돼지고기를 아무 문제 없이 즐겨 먹던 건강한 사람이 어느 날 숲길에서 <strong>진드기</strong>에 물린 뒤, 하루아침에 치명적인 <strong>'붉은 고기 알레르기'</strong>를 얻게 된다면 믿으시겠습니까?

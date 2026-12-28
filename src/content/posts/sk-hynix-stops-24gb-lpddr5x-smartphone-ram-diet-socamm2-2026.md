@@ -1,8 +1,8 @@
 ---
 lang: ko
 title: SK하이닉스, 24GB 초고용량 모바일 D램 생산 중단 — '스마트폰 램 다이어트'와 엔비디아 AI 서버(SOCAMM2) 쏠림 현상
-description: SK하이닉스가 2023년 세계 최초로 양산했던 24GB LPDDR5X 모바일 D램 생산을 내년부터 중단합니다. 치솟은 메모리
-  원가에 스마트폰 주력이 12~16GB로 재편되는 가운데, 엔비디아 AI 서버용 SOCAMM2로 이동하는 반도체 공급 지형을 분석합니다.
+description: SK하이닉스가 2023년 세계 최초로 양산했던 24GB LPDDR5X 모바일 D램 생산을 내년부터 중단합니다. 치솟은 메모리 원가에 스마트폰 주력이 12~16GB로
+  재편되는 가운데, 엔비디아 AI 서버용 SOCAMM2로 이동하는 반도체 공급 지형을 분석합니다.
 pubDate: '2026-12-07T07:30:00+09:00'
 category: 이슈·트렌드
 tags:
@@ -16,18 +16,18 @@ tags:
 translationSlug: sk-hynix-stops-24gb-lpddr5x-smartphone-ram-diet-socamm2-2026
 heroImage: /images/mon-ram-hynix.jpg
 heroAlt: 'SK하이닉스의 고성능 차세대 서버용 DDR5 메모리 모듈 (사진: 4300streetcar, CC BY 4.0)'
-sourceNote: 매일경제 단독 보도(2026년 12월) 및 반도체 업계의 모바일 LPDDR5X·AI 서버용 SOCAMM2 수급 동향 자료를 교차
-  확인해 재구성했습니다.
+sourceNote: 매일경제 단독 보도(2026년 12월) 및 반도체 업계의 모바일 LPDDR5X·AI 서버용 SOCAMM2 수급 동향 자료를 교차 확인해 재구성했습니다.
 affiliateItems:
 - badge: 추천 도서 · 반도체·모바일 산업
   title: AI 반도체와 차세대 메모리 아키텍처 도서 살펴보기
   subtitle: HBM·LPDDR·서버 메모리 공급망 재편과 스마트폰 부품 전략 분석서 검색
   url: https://www.yes24.com/Product/Search?domain=ALL&query=%EB%B0%98%EB%8F%84%EC%B2%B4+SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4+LPDDR+HBM
   buttonText: 관련 도서 보기 →
-affiliateDisclosure: '안내: 본 글은 공개된 산업 언론 보도와 메모리 시장 동향을 바탕으로 작성된 정보 제공용 분석이며 특정 종목
-  매수·매도를 권유하지 않습니다. 추천 링크는 추가 독서를 돕기 위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
+affiliateDisclosure: '안내: 본 글은 공개된 산업 언론 보도와 메모리 시장 동향을 바탕으로 작성된 정보 제공용 분석이며 특정 종목 매수·매도를 권유하지 않습니다. 추천
+  링크는 추가 독서를 돕기 위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
 xShare: true
 draft: false
+noindex: true
 ---
 
 불과 2~3년 전만 해도 스마트폰 시장에서는 '노트북보다 램이 큰 24GB 스마트폰' 경쟁이 한창이었습니다. 온디바이스 AI 시대가 열리면 모바일 기기에도 초고용량 D램이 기본 탑재될 것이라는 장밋빛 전망이 지배적이었죠. 그런데 2026년 12월, 글로벌 메모리 업계의 흐름이 정반대로 꺾이는 상징적인 결정이 전해졌습니다.

@@ -37,7 +37,8 @@ const companionsByTool = new Map(
 ---
 
 <section class="tools-shell">
-  {/* 확장형 도구 선택기 (도구 리스트 펼침/접기 + 카테고리·검색 필터) */}
+  {/* 확장형 도구 선택기 (허브 페이지에서만 노출 — 단독 랜딩 페이지는 중복 DOM 방지를 위해 생략) */}
+  {!standalone && (
   <div class="tool-picker" id="tool-picker">
     <button
       type="button"
@@ -186,8 +187,10 @@ const companionsByTool = new Map(
       </p>
     </div>
   </div>
+  )}
 
   {/* ================= TOOL 1: 레버리지 ETF 음의 복리 시뮬레이터 ================= */}
+  {(!standalone || defaultTool.id === 'leverage-etf') && (
   <article id="leverage-etf" class="tool-panel" data-tool-panel="leverage-etf" hidden={defaultTool.id !== 'leverage-etf'}>
     <div class="tool-panel-head">
       <span class="tool-badge">{isEn ? TOOLS_REGISTRY[0].badgeEn : TOOLS_REGISTRY[0].badgeKo}</span>
@@ -280,8 +283,10 @@ const companionsByTool = new Map(
       </div>
     )}
   </article>
+  )}
 
   {/* ================= TOOL 2: 워런 버핏식 스노우볼 복리 계산기 ================= */}
+  {(!standalone || defaultTool.id === 'compound-snowball') && (
   <article id="compound-snowball" class="tool-panel" data-tool-panel="compound-snowball" hidden={defaultTool.id !== 'compound-snowball'}>
     <div class="tool-panel-head">
       <span class="tool-badge">{isEn ? TOOLS_REGISTRY[1].badgeEn : TOOLS_REGISTRY[1].badgeKo}</span>
@@ -367,8 +372,10 @@ const companionsByTool = new Map(
       </div>
     )}
   </article>
+  )}
 
   {/* ================= TOOL 3 (NEW #5): 대출 금리 스트레스 테스트 & 상환 방식 비교 ================= */}
+  {(!standalone || defaultTool.id === 'loan-stress') && (
   <article id="loan-stress" class="tool-panel" data-tool-panel="loan-stress" hidden={defaultTool.id !== 'loan-stress'}>
     <div class="tool-panel-head">
       <span class="tool-badge">{isEn ? toolById['loan-stress'].badgeEn : toolById['loan-stress'].badgeKo}</span>
@@ -476,8 +483,10 @@ const companionsByTool = new Map(
       </div>
     )}
   </article>
+  )}
 
   {/* ================= TOOL 4: 마이크로모트 일상 위험도 계산기 ================= */}
+  {(!standalone || defaultTool.id === 'micromort') && (
   <article id="micromort" class="tool-panel" data-tool-panel="micromort" hidden={defaultTool.id !== 'micromort'}>
     <div class="tool-panel-head">
       <span class="tool-badge">{isEn ? toolById['micromort'].badgeEn : toolById['micromort'].badgeKo}</span>
@@ -548,8 +557,10 @@ const companionsByTool = new Map(
       </div>
     )}
   </article>
+  )}
 
   {/* ================= TOOL 5: 예일대 CALERIE 12% 완만한 소식 계산기 ================= */}
+  {(!standalone || defaultTool.id === 'calerie-diet') && (
   <article id="calerie-diet" class="tool-panel" data-tool-panel="calerie-diet" hidden={defaultTool.id !== 'calerie-diet'}>
     <div class="tool-panel-head">
       <span class="tool-badge">{isEn ? toolById['calerie-diet'].badgeEn : toolById['calerie-diet'].badgeKo}</span>
@@ -631,8 +642,10 @@ const companionsByTool = new Map(
       </div>
     )}
   </article>
+  )}
 
   {/* ================= TOOL 6: 전기차 vs 하이브리드 총유지비(TCO) & 손익분기점 계산기 ================= */}
+  {(!standalone || defaultTool.id === 'ev-tco') && (
   <article id="ev-tco" class="tool-panel" data-tool-panel="ev-tco" hidden={defaultTool.id !== 'ev-tco'}>
     <div class="tool-panel-head">
       <span class="tool-badge">{isEn ? toolById['ev-tco'].badgeEn : toolById['ev-tco'].badgeKo}</span>
@@ -773,6 +786,7 @@ const companionsByTool = new Map(
       </div>
     )}
   </article>
+  )}
 </section>
 
 <script is:inline define:vars={{ isEn, totalTools: TOOLS_REGISTRY.length, initialToolId: defaultTool.id, standalone }}>
@@ -899,6 +913,76 @@ const companionsByTool = new Map(
       const rounded = Math.round(val);
       return isEn ? `$${rounded.toLocaleString('en-US')}` : `${rounded.toLocaleString('ko-KR')}만 원`;
     };
+
+    // ===== GA4 Tool Analytics + URLSearchParams Scenario Hydration & Sharing =====
+    const trackedTools = new Set();
+    const trackToolEvent = (eventName, toolId) => {
+      try {
+        if (typeof window.gtag === 'function') {
+          window.gtag('event', eventName, {
+            tool_id: toolId || initialToolId,
+            lang: isEn ? 'en' : 'ko',
+          });
+        }
+      } catch {}
+    };
+
+    // Hydrate input values from URL query parameters (?loan-principal=50000&...)
+    try {
+      const qs = new URLSearchParams(window.location.search);
+      qs.forEach((val, key) => {
+        const el = document.getElementById(key);
+        if (!el || !(el instanceof HTMLInputElement || el instanceof HTMLSelectElement)) return;
+        if (el instanceof HTMLInputElement && el.type === 'checkbox') {
+          el.checked = val === '1' || val === 'true';
+        } else {
+          el.value = val;
+        }
+      });
+    } catch {}
+
+    panels.forEach((panel) => {
+      const tid = panel.dataset.toolPanel || initialToolId;
+      panel.addEventListener('input', () => {
+        if (!trackedTools.has(tid)) {
+          trackedTools.add(tid);
+          trackToolEvent('tool_interact', tid);
+        }
+      });
+      panel.addEventListener('change', () => {
+        if (!trackedTools.has(tid)) {
+          trackedTools.add(tid);
+          trackToolEvent('tool_interact', tid);
+        }
+      });
+    });
+
+    const toolShareBtn = document.getElementById('tool-share-btn');
+    toolShareBtn?.addEventListener('click', async () => {
+      const activePanel = panels.find((p) => !p.hidden) || panels[0];
+      const tid = activePanel?.dataset.toolPanel || initialToolId;
+      const url = new URL(window.location.href);
+      url.search = '';
+      if (activePanel) {
+        activePanel.querySelectorAll('input[id], select[id]').forEach((el) => {
+          if (el instanceof HTMLInputElement && el.type === 'checkbox') {
+            if (el.checked) url.searchParams.set(el.id, '1');
+          } else if ('value' in el && el.value !== '') {
+            url.searchParams.set(el.id, String(el.value));
+          }
+        });
+      }
+      const orig = toolShareBtn.textContent;
+      try {
+        await navigator.clipboard.writeText(url.toString());
+        trackToolEvent('tool_share_copy', tid);
+        toolShareBtn.textContent = isEn ? 'Scenario Link Copied!' : '계산 조건 링크 복사 완료!';
+        setTimeout(() => (toolShareBtn.textContent = orig), 2000);
+      } catch {
+        toolShareBtn.textContent = isEn ? 'Copy Failed' : '복사 실패';
+        setTimeout(() => (toolShareBtn.textContent = orig), 1500);
+      }
+    });
 
     // ===== 1. Leveraged ETF Volatility Drag Simulator =====
     let etfMode = 'choppy';

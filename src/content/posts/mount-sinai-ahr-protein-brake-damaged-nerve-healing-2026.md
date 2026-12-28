@@ -1,8 +1,8 @@
 ---
 lang: ko
 title: 손상된 신경이 스스로 회복되지 못했던 진짜 이유 — 마운트 시나이 연구진이 찾아낸 단일 단백질 브레이크 'AHR'
-description: 피부나 뼈와 달리 척수·말초신경은 한 번 손상되면 왜 회복이 극도로 어려울까요? 마운트 시나이 의대 연구진이 네이처(Nature)에
-  발표한 신경 재생 브레이크 단백질 'AHR'의 작동 원리와 기존 약물 재창출 가능성을 정리했습니다.
+description: 피부나 뼈와 달리 척수·말초신경은 한 번 손상되면 왜 회복이 극도로 어려울까요? 마운트 시나이 의대 연구진이 네이처(Nature)에 발표한 신경 재생 브레이크
+  단백질 'AHR'의 작동 원리와 기존 약물 재창출 가능성을 정리했습니다.
 pubDate: '2026-12-05T18:00:00+09:00'
 category: 과학·테크
 tags:
@@ -16,18 +16,19 @@ tags:
 translationSlug: mount-sinai-ahr-protein-brake-damaged-nerve-healing-2026
 heroImage: /images/wk-nerve-lab.jpg
 heroAlt: '배양 접시 속 신경세포 네트워크를 형광 현미경으로 관찰한 연구 이미지 (사진: CatBS, CC BY-SA 4.0)'
-sourceNote: 국제 학술지 네이처(Nature) 게재 논문 및 미국 마운트 시나이 아이칸 의과대학(Icahn School of Medicine
-  at Mount Sinai) 발표·사이언스데일리 보도를 교차 확인해 재구성했습니다.
+sourceNote: 국제 학술지 네이처(Nature) 게재 논문 및 미국 마운트 시나이 아이칸 의과대학(Icahn School of Medicine at Mount Sinai) 발표·사이언스데일리
+  보도를 교차 확인해 재구성했습니다.
 affiliateItems:
 - badge: 추천 도서 · 뇌과학·신경의학
   title: 신경과학과 인체 재생 의학 교양 도서 살펴보기
   subtitle: 뉴런과 축삭 재생 원리, 척수·신경계 치료의 최신 과학을 담은 도서 검색
   url: https://www.yes24.com/Product/Search?domain=ALL&query=%EB%87%8C%EA%B3%BC%ED%95%99+%EC%8B%A0%EA%B2%BD%EC%9E%AC%EC%83%9D+%EC%B2%99%EC%88%98
   buttonText: 관련 도서 보기 →
-affiliateDisclosure: '안내: 본 글은 학술지 네이처(Nature) 발표 내용을 바탕으로 작성된 과학 정보 콘텐츠이며 의학적 진단이나
-  치료 조언을 대체하지 않습니다. 추천 링크는 추가 독서를 돕기 위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
+affiliateDisclosure: '안내: 본 글은 학술지 네이처(Nature) 발표 내용을 바탕으로 작성된 과학 정보 콘텐츠이며 의학적 진단이나 치료 조언을 대체하지 않습니다.
+  추천 링크는 추가 독서를 돕기 위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
 xShare: true
 draft: false
+noindex: true
 ---
 
 우리 몸의 피부에 상처가 나거나 뼈가 부러지면 몇 주 안에 놀라운 속도로 새 조직이 차오릅니다. 하지만 교통사고나 낙상 등으로 <strong>척수 신경이나 주요 말초신경</strong>이 크게 손상되면 사정이 완전히 달라집니다. 현대 의학으로도 영구적인 마비나 감각 상실로 이어지는 경우가 대부분입니다.

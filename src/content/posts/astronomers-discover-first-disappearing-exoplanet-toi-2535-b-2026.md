@@ -1,8 +1,8 @@
 ---
 lang: ko
 title: 우주에서 돌연 자취를 감춘 '사라지는 행성' 최초 발견 — 1,000광년 밖 뜨거운 목성 TOI-2535 b의 비밀
-description: UCLA 연구팀이 NASA TESS의 7년 관측 데이터를 분석해 인류 역사상 최초로 시야에서 사라진 외계행성 'TOI-2535
-  b'를 발견했습니다. 행성이 파괴된 것이 아니라 보이지 않는 이웃 행성의 중력에 궤도가 기울어진 원리와 30~50년 뒤 재등장 전망을 정리했습니다.
+description: UCLA 연구팀이 NASA TESS의 7년 관측 데이터를 분석해 인류 역사상 최초로 시야에서 사라진 외계행성 'TOI-2535 b'를 발견했습니다. 행성이 파괴된
+  것이 아니라 보이지 않는 이웃 행성의 중력에 궤도가 기울어진 원리와 30~50년 뒤 재등장 전망을 정리했습니다.
 pubDate: '2026-12-11T09:25:00+09:00'
 category: 과학·테크
 tags:
@@ -15,20 +15,19 @@ tags:
 - 천문학
 translationSlug: astronomers-discover-first-disappearing-exoplanet-toi-2535-b-2026
 heroImage: /images/fri-exo-jupiter.jpg
-heroAlt: '항성 아주 가까운 궤도를 공전하는 거대 가스 행성 ''뜨거운 목성''의 상상도 (사진: NASA, ESA and A. Schaller,
-  CC BY 4.0)'
-sourceNote: 미국 UCLA 천문학 연구팀 발표 및 사이언스데일리(ScienceDaily)·사이테크데일리·디스커버 매거진 보도(2026년 12월)를
-  교차 확인해 재구성했습니다.
+heroAlt: '항성 아주 가까운 궤도를 공전하는 거대 가스 행성 ''뜨거운 목성''의 상상도 (사진: NASA, ESA and A. Schaller, CC BY 4.0)'
+sourceNote: 미국 UCLA 천문학 연구팀 발표 및 사이언스데일리(ScienceDaily)·사이테크데일리·디스커버 매거진 보도(2026년 12월)를 교차 확인해 재구성했습니다.
 affiliateItems:
 - badge: 추천 도서 · 천문학·외계행성 탐사
   title: 외계행성 사냥과 현대 우주 천문학 교양서 살펴보기
   subtitle: TESS·제임스웹 우주망원경이 밝혀낸 뜨거운 목성과 외계 태양계의 비밀 도서 검색
   url: https://www.yes24.com/Product/Search?domain=ALL&query=%EC%99%B8%EA%B3%84%ED%96%89%EC%84%B1+%EC%B2%9C%EB%AC%B8%ED%95%99+%EB%AA%A9%EC%84%B1+%EC%9A%B0%EC%A3%BC
   buttonText: 관련 도서 보기 →
-affiliateDisclosure: '안내: 본 글은 UCLA 연구팀의 천문학 발표와 과학 외신 보도를 바탕으로 작성된 우주 과학 교양 콘텐츠입니다.
-  추천 링크는 추가 독서를 돕기 위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
+affiliateDisclosure: '안내: 본 글은 UCLA 연구팀의 천문학 발표와 과학 외신 보도를 바탕으로 작성된 우주 과학 교양 콘텐츠입니다. 추천 링크는 추가 독서를 돕기
+  위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
 xShare: true
 draft: false
+noindex: true
 ---
 
 지구에서 1,000광년 떨어진 별 앞을 8일마다 규칙적으로 지나가며 존재를 알리던 목성 크기의 거대 행성이, 몇 해에 걸쳐 점점 흔들리더니 <strong>2026년 초 마침내 지구 망원경의 시야에서 완전히 사라져 버렸습니다</strong>. 거대한 가스 행성이 우주 한복판에서 연기처럼 증발하기라도 한 걸까요?

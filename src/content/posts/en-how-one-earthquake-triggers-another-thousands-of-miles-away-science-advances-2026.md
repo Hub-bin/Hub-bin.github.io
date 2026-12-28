@@ -1,10 +1,10 @@
 ---
 lang: en
-title: 'How One Earthquake Wakes Another Thousands of Miles Away: Fluid Pressure and
-  the Rayleigh Wave Mystery'
-description: A Science Advances study from the University of Hong Kong explains two
-  long-standing puzzles of remote earthquake triggering—why triggered quakes strike
-  long after seismic waves pass, and why Rayleigh waves outperform Love waves.
+title: 'How One Earthquake Wakes Another Thousands of Miles Away: Fluid Pressure and the Rayleigh Wave
+  Mystery'
+description: A Science Advances study from the University of Hong Kong explains two long-standing puzzles
+  of remote earthquake triggering—why triggered quakes strike long after seismic waves pass, and why Rayleigh
+  waves outperform Love waves.
 pubDate: '2026-12-13T17:50:00+09:00'
 category: Knowledge
 tags:
@@ -17,20 +17,21 @@ tags:
 - EarthScience
 translationSlug: how-one-earthquake-triggers-another-thousands-of-miles-away-science-advances-2026
 heroImage: /images/wk2-eq-fault.jpg
-heroAlt: 'Aerial view of the San Andreas Fault slicing across California''s Carrizo
-  Plain (Photo: Ken Lund, CC BY-SA 2.0)'
-sourceNote: Cross-checked from the December 2026 Science Advances study led by University
-  of Hong Kong researchers and coverage by ScienceDaily and SciTechDaily.
-affiliateDisclosure: 'Note: This article is an independent geophysics and earth-science
-  explainer prepared for general informational purposes.'
+heroAlt: 'Aerial view of the San Andreas Fault slicing across California''s Carrizo Plain (Photo: Ken
+  Lund, CC BY-SA 2.0)'
+sourceNote: Cross-checked from the December 2026 Science Advances study led by University of Hong Kong
+  researchers and coverage by ScienceDaily and SciTechDaily.
+affiliateDisclosure: 'Note: This article is an independent geophysics and earth-science explainer prepared
+  for general informational purposes.'
 draft: false
+noindex: true
 ---
 
 When a massive earthquake ruptures along one side of the planet, seismometers thousands of miles away sometimes pick up an eerie echo: distant faults suddenly waking up and triggering earthquakes of their own. Seismologists call this phenomenon <strong>remote dynamic triggering</strong>.
 
 For decades, two stubborn riddles stood in the way of a clean explanation. First, why do many remotely triggered earthquakes erupt **hours or even days after** the passing seismic waves have already vanished? Second, why do **Rayleigh waves** trigger distant quakes far more reliably than <strong>Love waves</strong>, even though Love waves theoretically deliver stronger side-to-side shear stress?
 
-A study published in <strong>*Science Advances</strong>* by scientists at the <strong>University of Hong Kong (HKU)</strong> now brings both puzzles together under one unifying mechanism: <strong>trapped fluid pressure inside crushed fault rock</strong>.
+A study published in <strong><em>Science Advances</em></strong> by scientists at the <strong>University of Hong Kong (HKU)</strong> now brings both puzzles together under one unifying mechanism: <strong>trapped fluid pressure inside crushed fault rock</strong>.
 
 ## 1. The Slow Fuse Inside 'Fault Gouge'
 

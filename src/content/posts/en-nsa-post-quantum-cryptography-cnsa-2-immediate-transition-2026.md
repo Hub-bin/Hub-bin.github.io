@@ -1,10 +1,10 @@
 ---
 lang: en
-title: 'Why the NSA Is Urging an Immediate Shift to Post-Quantum Cryptography: Inside
-  CNSA 2.0 and the ''Harvest Now, Decrypt Later'' Threat'
-description: In an urgent advisory, the U.S. National Security Agency urged operators
-  and vendors to accelerate post-quantum cryptography migration ahead of 2027 CNSA
-  2.0 mandates. Here is what ML-KEM, ML-DSA, and HNDL mean for modern security.
+title: 'Why the NSA Is Urging an Immediate Shift to Post-Quantum Cryptography: Inside CNSA 2.0 and the
+  ''Harvest Now, Decrypt Later'' Threat'
+description: In an urgent advisory, the U.S. National Security Agency urged operators and vendors to accelerate
+  post-quantum cryptography migration ahead of 2027 CNSA 2.0 mandates. Here is what ML-KEM, ML-DSA, and
+  HNDL mean for modern security.
 pubDate: '2026-12-03T07:20:00+09:00'
 category: Science & Tech
 tags:
@@ -15,21 +15,12 @@ tags:
 - Cybersecurity
 translationSlug: nsa-post-quantum-cryptography-cnsa-2-immediate-transition-2026
 heroImage: /images/pqc-quantum-computer.jpg
-heroAlt: 'Cryogenic wiring and superconducting hardware inside a modern quantum computer
-  (Photo: Ragsxl, CC BY-SA 4.0, Wikimedia Commons)'
-sourceNote: Prompted by a viral Hacker News discussion around the NSA's cybersecurity
-  advisory 'Immediate Actions to Push Toward Post-Quantum' and cross-checked against
-  CNSA 2.0 and NIST FIPS 203/204 standards.
-affiliateItems:
-- badge: Recommended Reading
-  title: Books on Quantum Computing, Modern Cryptography & Cybersecurity
-  subtitle: Learn how public-key encryption works—and how lattice-based post-quantum
-    algorithms safeguard the future internet.
-  url: https://www.amazon.com/s?k=post+quantum+cryptography+quantum+computing+cybersecurity+books
-  buttonText: Explore Books →
-affiliateDisclosure: 'Note: Further reading links may include affiliate links at no
-  extra cost to you.'
+heroAlt: 'Cryogenic wiring and superconducting hardware inside a modern quantum computer (Photo: Ragsxl,
+  CC BY-SA 4.0, Wikimedia Commons)'
+sourceNote: Prompted by a viral Hacker News discussion around the NSA's cybersecurity advisory 'Immediate
+  Actions to Push Toward Post-Quantum' and cross-checked against CNSA 2.0 and NIST FIPS 203/204 standards.
 draft: false
+noindex: true
 ---
 
 For over a decade, the threat of quantum computers breaking modern internet encryption (RSA and elliptic-curve cryptography) felt comfortably distant. That calm just shattered. In an urgent cybersecurity advisory titled <strong>"Immediate Actions to Push Toward Post-Quantum,"</strong> the <strong>U.S. National Security Agency (NSA)</strong> urged operators and technology vendors of National Security Systems (NSS) to accelerate migration to <strong>post-quantum cryptography (PQC)</strong> without delay—igniting massive discussion across Hacker News and global engineering teams.

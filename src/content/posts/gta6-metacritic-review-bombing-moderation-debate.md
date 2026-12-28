@@ -1,8 +1,8 @@
 ---
 lang: ko
 title: '평론가 99점 GTA 6에 쏟아진 유저 리뷰 폭격과 대량 삭제 논란: 게임 평점 시스템의 민낯'
-description: 2026년 11월 출시 직후 메타크리틱 평론가 99점을 기록한 GTA 6가 10만 건 넘는 유저 리뷰 폭격과 운영진의 대규모
-  리뷰 삭제 논란에 휩싸였습니다. 평점 괴리의 원인과 플랫폼 신뢰도 논쟁을 정리했습니다.
+description: 2026년 11월 출시 직후 메타크리틱 평론가 99점을 기록한 GTA 6가 10만 건 넘는 유저 리뷰 폭격과 운영진의 대규모 리뷰 삭제 논란에 휩싸였습니다. 평점
+  괴리의 원인과 플랫폼 신뢰도 논쟁을 정리했습니다.
 pubDate: '2026-12-01T18:35:00+09:00'
 category: 이슈·트렌드
 tags:
@@ -13,19 +13,18 @@ tags:
 - 플랫폼신뢰도
 translationSlug: gta6-metacritic-review-bombing-moderation-debate
 heroImage: /images/gta-miami-night.jpg
-heroAlt: 'GTA 6의 배경 모티브가 된 미국 마이애미 비치 오션 드라이브의 네온 야경 (사진: Dough4872, CC BY-SA 4.0,
-  Wikimedia Commons)'
-sourceNote: 국내외 게임 커뮤니티에서 화제가 된 GTA 6 메타크리틱 유저 리뷰 삭제 논란을 계기로, IGN·Forbes·Kotaku 등
-  글로벌 게임 매체 보도를 교차 확인해 정리했습니다.
+heroAlt: 'GTA 6의 배경 모티브가 된 미국 마이애미 비치 오션 드라이브의 네온 야경 (사진: Dough4872, CC BY-SA 4.0, Wikimedia Commons)'
+sourceNote: 국내외 게임 커뮤니티에서 화제가 된 GTA 6 메타크리틱 유저 리뷰 삭제 논란을 계기로, IGN·Forbes·Kotaku 등 글로벌 게임 매체 보도를 교차 확인해
+  정리했습니다.
 affiliateItems:
 - badge: 추천 도서 · 게임 문화
   title: 오픈월드 게임 설계와 글로벌 게임 산업 이야기 도서 보기
   subtitle: 대작 게임의 개발 비화와 글로벌 게임 미디어·커뮤니티 문화를 다룬 도서 검색
   url: https://www.yes24.com/Product/Search?domain=ALL&query=%EA%B2%8C%EC%9E%84+%EC%82%B0%EC%97%85+%EC%98%A4%ED%94%88%EC%9B%94%EB%93%9C
   buttonText: 관련 도서 보기 →
-affiliateDisclosure: '안내: 위 링크는 관련 교양 도서 탐색을 돕기 위한 링크이며, 추후 제휴 링크 적용 시 소정의 수수료가 발생할
-  수 있습니다.'
+affiliateDisclosure: '안내: 위 링크는 관련 교양 도서 탐색을 돕기 위한 링크이며, 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
 draft: false
+noindex: true
 ---
 
 지난 2026년 11월 19일, 전 세계 게이머들이 10년 넘게 기다려 온 <strong>《그랜드 테프트 오토 VI(GTA 6)》</strong>가 마침내 모습을 드러냈습니다. 출시 직후 글로벌 리뷰 집계 사이트 메타크리틱(Metacritic)에서 <strong>평론가 점수 99점</strong>이라는 경이로운 기록을 세우며 역대 최고 평점작인 《젤다의 전설: 시간의 오카리나》와 어깨를 나란히 했습니다.

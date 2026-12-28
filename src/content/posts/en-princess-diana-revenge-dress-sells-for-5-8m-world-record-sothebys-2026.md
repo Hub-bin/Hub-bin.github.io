@@ -1,11 +1,10 @@
 ---
 lang: en
-title: Princess Diana's Iconic 'Revenge Dress' Shatters Fashion Auction World Record
-  at $7.2 Million in New York
-description: Selling for a $5.8 million hammer price—nearly $7.2 million with fees—at
-  Sotheby's New York on December 9, 2026, Princess Diana's 1994 Christina Stambolian
-  black silk dress has dethroned Marilyn Monroe's 1962 gown as the priciest garment
-  ever auctioned.
+title: Princess Diana's Iconic 'Revenge Dress' Shatters Fashion Auction World Record at $7.2 Million in
+  New York
+description: Selling for a $5.8 million hammer price—nearly $7.2 million with fees—at Sotheby's New York
+  on December 9, 2026, Princess Diana's 1994 Christina Stambolian black silk dress has dethroned Marilyn
+  Monroe's 1962 gown as the priciest garment ever auctioned.
 pubDate: '2026-12-10T07:20:00+09:00'
 category: World & Culture
 tags:
@@ -18,13 +17,14 @@ tags:
 - PopCulture
 translationSlug: princess-diana-revenge-dress-sells-for-5-8m-world-record-sothebys-2026
 heroImage: /images/thu-dia-portrait.jpg
-heroAlt: 'Diana, Princess of Wales attending a public engagement in 1997 (Photo: John
-  Mathew Smith, CC BY-SA 2.0)'
-sourceNote: Cross-checked from December 9, 2026 auction coverage by BBC World, CNN,
-  The Guardian, and Sotheby's New York.
-affiliateDisclosure: 'Note: This article is an independent cultural history and auction
-  report prepared for general informational purposes.'
+heroAlt: 'Diana, Princess of Wales attending a public engagement in 1997 (Photo: John Mathew Smith, CC
+  BY-SA 2.0)'
+sourceNote: Cross-checked from December 9, 2026 auction coverage by BBC World, CNN, The Guardian, and
+  Sotheby's New York.
+affiliateDisclosure: 'Note: This article is an independent cultural history and auction report prepared
+  for general informational purposes.'
 draft: false
+noindex: true
 ---
 
 Without uttering a single word to the press, **Princess Diana** once hijacked every front page in the world using nothing more than an off-the-shoulder black silk dress. More than three decades later, on <strong>December 9, 2026</strong>, that unforgettable garment made history all over again.

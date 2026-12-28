@@ -1,8 +1,8 @@
 ---
 lang: ko
 title: 엔비디아 × 스페이스X '우주 AI 데이터센터(Kyber Galaxy)' 전격 동맹 — 전력난 돌파구인가, 물리 법칙의 벽인가?
-description: 엔비디아와 스페이스X가 72개 루빈 GPU를 궤도에 올리는 '카이버 갤럭시'와 '스타마인드' 위성 구상을 공개했습니다. 24시간
-  태양광·우주 복사 냉각의 이점과 진공 방열·방사선·수리 불가라는 공학적 난제를 짚어봅니다.
+description: 엔비디아와 스페이스X가 72개 루빈 GPU를 궤도에 올리는 '카이버 갤럭시'와 '스타마인드' 위성 구상을 공개했습니다. 24시간 태양광·우주 복사 냉각의 이점과
+  진공 방열·방사선·수리 불가라는 공학적 난제를 짚어봅니다.
 pubDate: '2026-12-03T15:00:00+09:00'
 category: 과학·테크
 tags:
@@ -16,18 +16,19 @@ tags:
 translationSlug: nvidia-spacex-orbital-ai-datacenter-kyber-galaxy-2026
 heroImage: /images/space-falcon-launch.jpg
 heroAlt: '궤도 발사체를 실어 나르는 스페이스X 팰컨 9 로켓 발사 장면 (사진: SpaceX, CC0)'
-sourceNote: 엔비디아 공식 발표(NVIDIA Space Computing·Kyber Galaxy), 포브스·스페이스닷컴 보도 및 해커뉴스(Hacker
-  News) 엔지니어 토론 쟁점을 교차 확인해 재구성했습니다.
+sourceNote: 엔비디아 공식 발표(NVIDIA Space Computing·Kyber Galaxy), 포브스·스페이스닷컴 보도 및 해커뉴스(Hacker News) 엔지니어 토론
+  쟁점을 교차 확인해 재구성했습니다.
 affiliateItems:
 - badge: 추천 도서 · 우주산업·AI 인프라
   title: 뉴스페이스 우주 산업과 AI 데이터센터 아키텍처 도서 살펴보기
   subtitle: 재사용 로켓 경제학부터 초거대 AI 컴퓨팅·전력 인프라까지 다루는 기술서 검색
   url: https://www.yes24.com/Product/Search?domain=ALL&query=%EC%9A%B0%EC%A3%BC+%EC%82%B0%EC%97%85+AI+%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0
   buttonText: 관련 도서 보기 →
-affiliateDisclosure: '안내: 본 글은 공개된 기업 공식 발표와 우주공학·데이터센터 물리 원리를 바탕으로 작성된 정보 제공용 콘텐츠이며
-  특정 종목 매수·매도를 권유하지 않습니다. 추천 링크는 추가 독서를 돕기 위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
+affiliateDisclosure: '안내: 본 글은 공개된 기업 공식 발표와 우주공학·데이터센터 물리 원리를 바탕으로 작성된 정보 제공용 콘텐츠이며 특정 종목 매수·매도를 권유하지
+  않습니다. 추천 링크는 추가 독서를 돕기 위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
 xShare: true
 draft: false
+noindex: true
 ---
 
 지상 AI 데이터센터가 전력망 부족과 냉각수 고갈이라는 거대한 벽에 부딪히자, 글로벌 AI 칩 패권 기업 <strong>엔비디아(NVIDIA)</strong>와 우주 발사 시장의 최강자 <strong>스페이스X(SpaceX)</strong>가 아예 데이터센터를 지구 밖 궤도로 쏘아 올리겠다는 파격적인 동맹을 공식화했습니다.

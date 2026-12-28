@@ -1,11 +1,10 @@
 ---
 lang: en
-title: 'Breaking the ''Unbreakable'' Bond: How Hydrogen and Palladium Nanoparticles
-  Destroy Over 90% of Forever Chemicals (PFAS)'
-description: Instead of merely trapping PFAS in disposable filters, researchers led
-  by Arizona State University developed a hydrogen-fed palladium nanoparticle membrane
-  that removed over 90% of six PFAS compounds and achieved ~83% defluorination across
-  a 58-day continuous test.
+title: 'Breaking the ''Unbreakable'' Bond: How Hydrogen and Palladium Nanoparticles Destroy Over 90% of
+  Forever Chemicals (PFAS)'
+description: Instead of merely trapping PFAS in disposable filters, researchers led by Arizona State University
+  developed a hydrogen-fed palladium nanoparticle membrane that removed over 90% of six PFAS compounds
+  and achieved ~83% defluorination across a 58-day continuous test.
 pubDate: '2026-12-09T07:15:00+09:00'
 category: Science & Tech
 tags:
@@ -18,13 +17,13 @@ tags:
 - CleanTech
 translationSlug: hydrogen-palladium-nanoparticles-destroy-pfas-forever-chemicals-2026
 heroImage: /images/wed-pfas-water.jpg
-heroAlt: 'Municipal water filtration and treatment facility infrastructure (Photo:
-  Nbierma, CC BY-SA 4.0)'
-sourceNote: Cross-checked from December 2026 research reports from Arizona State University
-  and international collaborators featured in ScienceDaily, SciTechDaily, and Labcompare.
-affiliateDisclosure: 'Note: This article is an independent environmental science and
-  engineering report prepared for general informational purposes.'
+heroAlt: 'Municipal water filtration and treatment facility infrastructure (Photo: Nbierma, CC BY-SA 4.0)'
+sourceNote: Cross-checked from December 2026 research reports from Arizona State University and international
+  collaborators featured in ScienceDaily, SciTechDaily, and Labcompare.
+affiliateDisclosure: 'Note: This article is an independent environmental science and engineering report
+  prepared for general informational purposes.'
 draft: false
+noindex: true
 ---
 
 From nonstick cookware and water-repellent jackets to grease-resistant food wrappers and firefighting foams, <strong>per- and polyfluoroalkyl substances (PFAS)</strong> became indispensable to 20th-century manufacturing—and one of the 21st century's toughest environmental liabilities. Nicknamed <strong>"forever chemicals"</strong> because they resist natural breakdown for centuries, PFAS have now been detected in drinking water supplies across the globe.

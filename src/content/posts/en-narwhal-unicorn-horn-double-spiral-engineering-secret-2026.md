@@ -1,10 +1,10 @@
 ---
 lang: en
-title: 'The Hidden Engineering Secret Inside the Narwhal''s ''Unicorn Horn'': Opposing
-  Double Spirals Stronger Than Simple Ivory'
-description: 'Once sold in medieval Europe as magical unicorn horns, the narwhal''s
-  two-meter spiraled canine tooth hides a surprising materials-science secret: opposing
-  microscopic collagen double spirals revealed by advanced X-ray tomography.'
+title: 'The Hidden Engineering Secret Inside the Narwhal''s ''Unicorn Horn'': Opposing Double Spirals
+  Stronger Than Simple Ivory'
+description: 'Once sold in medieval Europe as magical unicorn horns, the narwhal''s two-meter spiraled
+  canine tooth hides a surprising materials-science secret: opposing microscopic collagen double spirals
+  revealed by advanced X-ray tomography.'
 pubDate: '2026-12-05T09:00:00+09:00'
 category: Science & Tech
 tags:
@@ -16,13 +16,14 @@ tags:
 - MarineBiology
 translationSlug: narwhal-unicorn-horn-double-spiral-engineering-secret-2026
 heroImage: /images/wk-nar-whale.jpg
-heroAlt: 'Narwhal surfacing in icy Arctic waters displaying its long spiraled tusk
-  (Photo: Wikimedia Commons, CC BY-SA 4.0)'
-sourceNote: Cross-checked from December 2026 ScienceDaily and EurekAlert reports on
-  international SAXS tensor tomography analysis of narwhal tusk microstructure.
-affiliateDisclosure: 'Note: This article is an educational science explainer based
-  on published peer-reviewed research coverage.'
+heroAlt: 'Narwhal surfacing in icy Arctic waters displaying its long spiraled tusk (Photo: Wikimedia Commons,
+  CC BY-SA 4.0)'
+sourceNote: Cross-checked from December 2026 ScienceDaily and EurekAlert reports on international SAXS
+  tensor tomography analysis of narwhal tusk microstructure.
+affiliateDisclosure: 'Note: This article is an educational science explainer based on published peer-reviewed
+  research coverage.'
 draft: false
+noindex: true
 ---
 
 For centuries in medieval Europe, Viking traders fetched astronomical sums—sometimes exceeding the weight of gold—selling long, spiraled ivory spears claimed to be the poison-neutralizing horns of mythical unicorns.

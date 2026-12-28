@@ -1,8 +1,8 @@
 ---
 lang: ko
 title: 범용 D램 가격 8개월 연속 상승 — AI HBM 쏠림이 부른 PC·스마트폰 원가 비상과 메모리 변곡점 신호
-description: PC용 범용 D램(DDR4 8Gb) 고정거래가격이 2026년 4월부터 11월까지 8개월 연속 오르며 완제품 제조사 원가를 압박하고
-  있습니다. AI HBM 생산 쏠림의 구조적 배경과 11월 상승폭 둔화·낸드 23개월 만의 하락이 뜻하는 변곡점을 분석합니다.
+description: PC용 범용 D램(DDR4 8Gb) 고정거래가격이 2026년 4월부터 11월까지 8개월 연속 오르며 완제품 제조사 원가를 압박하고 있습니다. AI HBM 생산
+  쏠림의 구조적 배경과 11월 상승폭 둔화·낸드 23개월 만의 하락이 뜻하는 변곡점을 분석합니다.
 pubDate: '2026-12-05T17:50:00+09:00'
 category: 이슈·트렌드
 tags:
@@ -16,18 +16,18 @@ tags:
 translationSlug: commodity-dram-price-8-months-rise-electronics-inflation-2026
 heroImage: /images/wk-dram-stick.jpg
 heroAlt: 'PC 메인보드에 장착되는 범용 DDR4 D램 메모리 모듈 (사진: Zicawei, CC BY-SA 4.0)'
-sourceNote: 매일경제·이데일리·MBC 보도(2026년 12월) 및 시장조사업체 D램익스체인지·트렌드포스(TrendForce) 월간 고정거래가격
-  통계를 교차 확인해 재구성했습니다.
+sourceNote: 매일경제·이데일리·MBC 보도(2026년 12월) 및 시장조사업체 D램익스체인지·트렌드포스(TrendForce) 월간 고정거래가격 통계를 교차 확인해 재구성했습니다.
 affiliateItems:
 - badge: 추천 도서 · 반도체 사이클·경제
   title: 메모리 반도체 사이클과 글로벌 IT 공급망 도서 살펴보기
   subtitle: D램·낸드·HBM 수급 구조와 반도체 업황 변곡점을 읽는 산업 분석서 검색
   url: https://www.yes24.com/Product/Search?domain=ALL&query=%EB%B0%98%EB%8F%84%EC%B2%B4+%EC%82%AC%EC%9D%B4%ED%81%B4+D%EB%9E%A8+HBM
   buttonText: 관련 도서 보기 →
-affiliateDisclosure: '안내: 본 글은 공개된 반도체 시장조사 통계와 언론 보도를 바탕으로 작성된 정보 제공용 분석이며 특정 종목
-  매매 추천이 아닙니다. 추천 링크는 추가 독서를 돕기 위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
+affiliateDisclosure: '안내: 본 글은 공개된 반도체 시장조사 통계와 언론 보도를 바탕으로 작성된 정보 제공용 분석이며 특정 종목 매매 추천이 아닙니다. 추천 링크는
+  추가 독서를 돕기 위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
 xShare: true
 draft: false
+noindex: true
 ---
 
 최근 노트북이나 데스크톱 PC, 스마트폰 업그레이드를 알아보다가 예상보다 부쩍 비싸진 가격표에 깜짝 놀란 소비자가 적지 않습니다. 그 배후에는 조용히, 하지만 무섭게 이어진 <strong>'범용 D램 가격의 8개월 연속 랠리'</strong>가 자리 잡고 있습니다.

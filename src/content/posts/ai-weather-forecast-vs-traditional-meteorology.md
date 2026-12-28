@@ -1,8 +1,8 @@
 ---
 lang: ko
 title: '''비 온다더니 해 쨍쨍'' 기상청 대신 AI가 일기예보를 하면 정말 다 맞을까?'
-description: 일기예보가 빗나갈 때마다 '기상청을 AI로 대체하자'는 농담이 쏟아집니다. 구글 딥마인드 GraphCast·GenCast와
-  유럽중기예보센터 AIFS의 실제 정확도, 그리고 한반도 날씨가 유독 까다로운 이유를 정리했습니다.
+description: 일기예보가 빗나갈 때마다 '기상청을 AI로 대체하자'는 농담이 쏟아집니다. 구글 딥마인드 GraphCast·GenCast와 유럽중기예보센터 AIFS의 실제 정확도,
+  그리고 한반도 날씨가 유독 까다로운 이유를 정리했습니다.
 pubDate: '2026-12-01T18:30:00+09:00'
 category: 과학·테크
 tags:
@@ -13,10 +13,9 @@ tags:
 - 기상과학
 translationSlug: ai-weather-forecast-vs-traditional-meteorology
 heroImage: /images/weather-typhoon-satellite.png
-heroAlt: '위성에서 관측한 동아시아 태풍의 중심 눈 구조 (사진: CSU/CIRA & NOAA/NESDIS, Public Domain, Wikimedia
-  Commons)'
-sourceNote: 일기예보와 AI 대체 가능성에 대한 커뮤니티 유머 화제를 계기로, Google DeepMind(GraphCast·GenCast),
-  ECMWF(AIFS) 및 동아시아 기상 연구 자료를 교차 확인해 정리했습니다.
+heroAlt: '위성에서 관측한 동아시아 태풍의 중심 눈 구조 (사진: CSU/CIRA & NOAA/NESDIS, Public Domain, Wikimedia Commons)'
+sourceNote: 일기예보와 AI 대체 가능성에 대한 커뮤니티 유머 화제를 계기로, Google DeepMind(GraphCast·GenCast), ECMWF(AIFS) 및 동아시아
+  기상 연구 자료를 교차 확인해 정리했습니다.
 affiliateItems:
 - badge: 추천 도서 · 기상·AI
   title: 날씨의 과학과 인공지능 예측 혁명 관련 도서 살펴보기
@@ -25,6 +24,7 @@ affiliateItems:
   buttonText: 관련 도서 보기 →
 affiliateDisclosure: '안내: 추천 링크는 추가 독서를 돕기 위한 링크이며, 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
 draft: false
+noindex: true
 ---
 
 '비 올 확률 60%라더니 하루 종일 맑고, 비 소식 없다더니 우산 없을 때 소나기가 쏟아진다.' 한국 온라인 커뮤니티에서 잊을 만하면 올라오는 단골 유머 중 하나가 바로 <strong>'하루빨리 AI가 장악해야 하는 기관 1순위 = 기상청'</strong>이라는 이야기입니다.

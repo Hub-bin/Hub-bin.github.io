@@ -1,11 +1,10 @@
 ---
 lang: en
-title: 'Why Blu-ray Discs Are Returning to Best Buy: Inside the Physical Media Comeback
-  in the Age of Streaming Fatigue'
-description: Two years after pulling movie discs from its shelves in 2024, Best Buy
-  confirmed that 4K Ultra HD Blu-rays are returning to most stores. Here is why streaming
-  fatigue, ownership anxiety, and uncompressed quality are fueling a vinyl-style physical
-  media revival.
+title: 'Why Blu-ray Discs Are Returning to Best Buy: Inside the Physical Media Comeback in the Age of
+  Streaming Fatigue'
+description: Two years after pulling movie discs from its shelves in 2024, Best Buy confirmed that 4K
+  Ultra HD Blu-rays are returning to most stores. Here is why streaming fatigue, ownership anxiety, and
+  uncompressed quality are fueling a vinyl-style physical media revival.
 pubDate: '2026-12-02T07:50:00+09:00'
 category: World & Culture
 tags:
@@ -16,21 +15,12 @@ tags:
 - HomeTheater
 translationSlug: best-buy-4k-bluray-physical-media-comeback-2026
 heroImage: /images/bluray-disc-stack.jpg
-heroAlt: '4K Ultra HD Blu-ray optical disc and home theater playback hardware (Photo:
-  Danino2200, CC BY-SA 4.0, Wikimedia Commons)'
-sourceNote: Prompted by Ars Technica's coverage of Best Buy's return to Blu-ray sales
-  and cross-checked against Best Buy's November 2026 earnings commentary and 4K UHD
-  physical media market trends.
-affiliateItems:
-- badge: Recommended Reading
-  title: Explore 4K Ultra HD Blu-ray Collector Editions & Cinema Guides
-  subtitle: Discover reference-grade 4K UHD releases, home theater calibration guides,
-    and film preservation books.
-  url: https://www.amazon.com/s?k=4K+Ultra+HD+Blu-ray+collector+edition+movies
-  buttonText: Explore Titles →
-affiliateDisclosure: 'Note: Further reading links may include affiliate links at no
-  extra cost to you.'
+heroAlt: '4K Ultra HD Blu-ray optical disc and home theater playback hardware (Photo: Danino2200, CC BY-SA
+  4.0, Wikimedia Commons)'
+sourceNote: Prompted by Ars Technica's coverage of Best Buy's return to Blu-ray sales and cross-checked
+  against Best Buy's November 2026 earnings commentary and 4K UHD physical media market trends.
 draft: false
+noindex: true
 ---
 
 When **Best Buy** announced in 2024 that it was phasing out DVDs and Blu-ray discs across its brick-and-mortar stores, many industry observers treated the decision as the final obituary for physical home video. In an era dominated by Netflix, Disney+, and Apple TV, plastic movie discs seemed destined for museum shelves.

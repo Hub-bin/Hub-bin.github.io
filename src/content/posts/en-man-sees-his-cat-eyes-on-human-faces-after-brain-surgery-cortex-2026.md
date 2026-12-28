@@ -1,10 +1,10 @@
 ---
 lang: en
-title: 'After Brain Surgery, a Man Saw His Cat''s Eyes on Human Faces: What a Rare
-  Case Reveals About How the Brain Builds Reality'
-description: A remarkable Cortex case study from Dartmouth College documents a 28-year-old
-  man who saw his tabby cat's eyes mapped onto human faces after right temporal lobe
-  surgery—exposing how memory actively shapes live visual perception.
+title: 'After Brain Surgery, a Man Saw His Cat''s Eyes on Human Faces: What a Rare Case Reveals About
+  How the Brain Builds Reality'
+description: A remarkable Cortex case study from Dartmouth College documents a 28-year-old man who saw
+  his tabby cat's eyes mapped onto human faces after right temporal lobe surgery—exposing how memory actively
+  shapes live visual perception.
 pubDate: '2026-12-10T07:25:00+09:00'
 category: Knowledge
 tags:
@@ -17,19 +17,19 @@ tags:
 - BrainScience
 translationSlug: man-sees-his-cat-eyes-on-human-faces-after-brain-surgery-cortex-2026
 heroImage: /images/thu-cat-tabby.jpg
-heroAlt: 'Close-up of a tabby cat''s almond-shaped eyes and striped fur (Photo: Alvesgaspar,
-  CC BY-SA 3.0)'
-sourceNote: Cross-checked from the late-2026 Cortex case report by Prof. Brad Duchaine's
-  Social Perception Lab at Dartmouth College and science coverage by ScienceDaily,
-  Popular Science, and New Atlas.
-affiliateDisclosure: 'Note: This article summarizes a peer-reviewed neurology case
-  report for educational purposes and is not medical advice.'
+heroAlt: 'Close-up of a tabby cat''s almond-shaped eyes and striped fur (Photo: Alvesgaspar, CC BY-SA
+  3.0)'
+sourceNote: Cross-checked from the late-2026 Cortex case report by Prof. Brad Duchaine's Social Perception
+  Lab at Dartmouth College and science coverage by ScienceDaily, Popular Science, and New Atlas.
+affiliateDisclosure: 'Note: This article summarizes a peer-reviewed neurology case report for educational
+  purposes and is not medical advice.'
 draft: false
+noindex: true
 ---
 
 Imagine waking up, making eye contact with your gray tabby cat before heading out the door, and then watching your cat's almond-shaped eye sockets, wide pupils, and fur stripes appear neatly stitched onto the face of every human being you meet all day—from coworkers across the desk to strangers on your phone screen.
 
-It sounds like a surrealist painting, yet it is a documented neurological case published in the journal <strong>*Cortex</strong>* and investigated by <strong>Professor Brad Duchaine's Social Perception Lab at Dartmouth College</strong>. The patient—a 28-year-old man referred to as <strong>Karl</strong>—offers neuroscientists an extraordinary window into how seamlessly visual memory bleeds into what we experience as live, objective reality.
+It sounds like a surrealist painting, yet it is a documented neurological case published in the journal <strong><em>Cortex</em></strong> and investigated by <strong>Professor Brad Duchaine's Social Perception Lab at Dartmouth College</strong>. The patient—a 28-year-old man referred to as <strong>Karl</strong>—offers neuroscientists an extraordinary window into how seamlessly visual memory bleeds into what we experience as live, objective reality.
 
 ## 1. The Morning 'Imprint' After Right Temporal Lobe Surgery
 

@@ -1,8 +1,8 @@
 ---
 lang: ko
 title: '물류 로봇 100만 대·AI 자동 구매·엔비디아 정면 도전: 2026년 연말 아마존의 거대한 판짜기'
-description: 12일간 블랙프라이데이 물류를 100만 대 로봇으로 소화하고, AWS re:Invent 2026에서 자체 AI 칩 Trainium
-  외부 직접 판매와 에이전트 오피스까지 꺼내 든 2026년 12월 아마존의 핵심 전략을 정리했습니다.
+description: 12일간 블랙프라이데이 물류를 100만 대 로봇으로 소화하고, AWS re:Invent 2026에서 자체 AI 칩 Trainium 외부 직접 판매와 에이전트 오피스까지
+  꺼내 든 2026년 12월 아마존의 핵심 전략을 정리했습니다.
 pubDate: '2026-12-01T19:25:00+09:00'
 category: 과학·테크
 tags:
@@ -13,19 +13,18 @@ tags:
 - AI쇼핑에이전트
 translationSlug: amazon-one-million-robots-ai-shopping-trainium-2026
 heroImage: /images/amazon-spheres-seattle.jpg
-heroAlt: '미국 워싱턴주 시애틀에 위치한 아마존 본사의 상징적 건축물 아마존 스피어스 (사진: Sea Cow, CC BY-SA 4.0, Wikimedia
-  Commons)'
-sourceNote: 2026년 11월 말~12월 초 진행된 아마존 블랙프라이데이·사이버먼데이 발표와 AWS re:Invent 2026 공개 자료,
-  TrendForce·AboutAmazon 보도를 교차 확인해 정리했습니다.
+heroAlt: '미국 워싱턴주 시애틀에 위치한 아마존 본사의 상징적 건축물 아마존 스피어스 (사진: Sea Cow, CC BY-SA 4.0, Wikimedia Commons)'
+sourceNote: 2026년 11월 말~12월 초 진행된 아마존 블랙프라이데이·사이버먼데이 발표와 AWS re:Invent 2026 공개 자료, TrendForce·AboutAmazon
+  보도를 교차 확인해 정리했습니다.
 affiliateItems:
 - badge: 추천 도서 · 빅테크·클라우드
   title: 아마존의 경영 철학과 AWS·AI 인프라 전략 도서 살펴보기
   subtitle: 온라인 서점에서 세계 최대 물류·클라우드·AI 제국으로 진화한 아마존의 전략서 검색
   url: https://www.yes24.com/Product/Search?domain=ALL&query=%EC%95%84%EB%A7%88%EC%A1%B4+%EA%B2%BD%EC%98%81+AWS
   buttonText: 관련 도서 보기 →
-affiliateDisclosure: '안내: 추천 링크는 관련 도서 탐색을 돕기 위한 링크이며, 추후 제휴 링크 적용 시 소정의 수수료가 발생할
-  수 있습니다.'
+affiliateDisclosure: '안내: 추천 링크는 관련 도서 탐색을 돕기 위한 링크이며, 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
 draft: false
+noindex: true
 ---
 
 2026년 11월 말부터 12월 초, 전 세계 테크·유통 업계의 시선이 다시 <strong>아마존(Amazon)</strong>으로 쏠리고 있습니다. 11월 19일부터 30일까지 12일간 이어진 초대형 블랙프라이데이·사이버먼데이 쇼핑 주간이 막을 내리자마자, 곧바로 미국 라스베이거스에서 연례 클라우드 축제 <strong>'AWS re:Invent 2026'</strong>이 개막하며 굵직한 전략 카드가 연달아 공개됐기 때문입니다.

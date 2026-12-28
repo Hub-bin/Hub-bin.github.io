@@ -32,11 +32,21 @@ interface Props {
 
 const { categoryName, posts } = Astro.props;
 const categoryDesc = CATEGORY_DESCRIPTIONS[categoryName];
+const koToEnCategory: Record<string, string> = {
+  '과학·테크': 'Science & Tech',
+  '세계·문화': 'World & Culture',
+  '이슈·트렌드': 'Trends & Economy',
+  '사람·사연': 'Human Stories',
+  '지식·상식': 'Knowledge',
+};
+const enCounterpart = koToEnCategory[categoryName];
+const alternatePath = enCounterpart ? `/en/category/${toUrlSlug(enCounterpart)}/` : '/en/';
 ---
 
 <BaseLayout
   title={`${categoryName} 글 모음`}
   description={categoryDesc ? `${categoryName}: ${categoryDesc} (${posts.length}편)` : `${categoryName} 카테고리의 큐레이션 콘텐츠 ${posts.length}건을 확인해 보세요.`}
+  alternatePath={alternatePath}
 >
   <div class="container">
     <div style="margin-bottom: 1.5rem;">

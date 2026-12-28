@@ -1,11 +1,10 @@
 ---
 lang: en
-title: 'Warren Buffett, the ''Oracle of Omaha,'' Dies at 96: Inside His $1 Trillion
-  Berkshire Legacy and the Post-Buffett Era'
-description: Legendary investor and Berkshire Hathaway Chairman Emeritus Warren Buffett
-  passed away peacefully on December 1, 2026, at age 96. We look back on his 60-year
-  journey from a struggling textile mill to a $1.1 trillion conglomerate, his orderly
-  handover to Greg Abel, and his timeless rules.
+title: 'Warren Buffett, the ''Oracle of Omaha,'' Dies at 96: Inside His $1 Trillion Berkshire Legacy and
+  the Post-Buffett Era'
+description: Legendary investor and Berkshire Hathaway Chairman Emeritus Warren Buffett passed away peacefully
+  on December 1, 2026, at age 96. We look back on his 60-year journey from a struggling textile mill to
+  a $1.1 trillion conglomerate, his orderly handover to Greg Abel, and his timeless rules.
 pubDate: '2026-12-02T09:02:00+09:00'
 category: Human Stories
 tags:
@@ -16,22 +15,12 @@ tags:
 - Legacy
 translationSlug: warren-buffett-passes-away-at-96-legacy-berkshire-hathaway-2026
 heroImage: /images/buffett-portrait-hero.jpg
-heroAlt: 'Warren Buffett speaking at the 2015 SelectUSA Investment Summit (Photo:
-  USA International Trade Administration, Public Domain, Wikimedia Commons)'
-sourceNote: Confirmed against Berkshire Hathaway's official December 1, 2026 statement
-  and reporting from CNN, The Guardian, Business Insider, and major financial news
-  outlets.
-affiliateItems:
-- badge: Recommended Reading
-  title: Essential Books on Warren Buffett & Value Investing
-  subtitle: Read Berkshire Hathaway's legendary shareholder letters and classic biographies
-    capturing Buffett's timeless philosophy.
-  url: https://www.amazon.com/s?k=Warren+Buffett+shareholder+letters+value+investing+books
-  buttonText: Explore Books →
-affiliateDisclosure: 'Note: Further reading links may include affiliate links at no
-  extra cost to you.'
+heroAlt: 'Warren Buffett speaking at the 2015 SelectUSA Investment Summit (Photo: USA International Trade
+  Administration, Public Domain, Wikimedia Commons)'
+sourceNote: Confirmed against Berkshire Hathaway's official December 1, 2026 statement and reporting from
+  CNN, The Guardian, Business Insider, and major financial news outlets.
 draft: false
-recommendedTool: "compound-snowball"
+recommendedTool: compound-snowball
 ---
 
 An era in modern finance has come to a close. <strong>Warren Buffett</strong>—the legendary investor, philanthropist, and longtime architect of **Berkshire Hathaway** universally known as the <strong>"Oracle of Omaha"</strong>—passed away peacefully on <strong>Tuesday, December 1, 2026, at the age of 96</strong>.

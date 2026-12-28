@@ -1,11 +1,10 @@
 ---
 lang: en
-title: 'NVIDIA and SpaceX Partner on ''Kyber Galaxy'' Orbital AI Data Centers: Solving
-  Power Bottlenecks or Fighting Physics?'
-description: NVIDIA and SpaceX unveiled Kyber Galaxy—a space-hardened 72-GPU Rubin
-  AI cluster bound for SpaceX's Starmind orbital data center satellites in 2027. We
-  examine the solar-power upside alongside the brutal thermodynamics of vacuum cooling
-  and cosmic radiation.
+title: 'NVIDIA and SpaceX Partner on ''Kyber Galaxy'' Orbital AI Data Centers: Solving Power Bottlenecks
+  or Fighting Physics?'
+description: NVIDIA and SpaceX unveiled Kyber Galaxy—a space-hardened 72-GPU Rubin AI cluster bound for
+  SpaceX's Starmind orbital data center satellites in 2027. We examine the solar-power upside alongside
+  the brutal thermodynamics of vacuum cooling and cosmic radiation.
 pubDate: '2026-12-03T15:00:00+09:00'
 category: Science & Tech
 tags:
@@ -18,15 +17,14 @@ tags:
 - ElonMusk
 translationSlug: nvidia-spacex-orbital-ai-datacenter-kyber-galaxy-2026
 heroImage: /images/space-falcon-launch.jpg
-heroAlt: 'SpaceX Falcon 9 rocket lifting off on an orbital mission (Photo: SpaceX,
-  CC0)'
-sourceNote: Synthesized and cross-checked from NVIDIA's Space Computing / Kyber Galaxy
-  announcement, Forbes and Space.com coverage, and aerospace engineering discussions
-  on Hacker News.
-affiliateDisclosure: 'Note: This article is an independent technical and industry
-  analysis based on public announcements and engineering physics. It is for informational
-  purposes only and is not financial or investment advice.'
+heroAlt: 'SpaceX Falcon 9 rocket lifting off on an orbital mission (Photo: SpaceX, CC0)'
+sourceNote: Synthesized and cross-checked from NVIDIA's Space Computing / Kyber Galaxy announcement, Forbes
+  and Space.com coverage, and aerospace engineering discussions on Hacker News.
+affiliateDisclosure: 'Note: This article is an independent technical and industry analysis based on public
+  announcements and engineering physics. It is for informational purposes only and is not financial or
+  investment advice.'
 draft: false
+noindex: true
 ---
 
 As terrestrial AI data centers collide with strained power grids, multi-year substation queues, and local water-cooling limits, the world's dominant AI chipmaker and its leading orbital launch provider are proposing a radical exit strategy: moving high-density compute off the planet.

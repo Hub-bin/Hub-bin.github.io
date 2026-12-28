@@ -1,8 +1,8 @@
 ---
 lang: ko
 title: 불에 타지도 않은 1860년대 유리를 바꿨다 — 파리 노트르담 대성당 새 현대 스테인드글라스 공개와 35만 명 청원 논란
-description: 2026년 12월 7일 파리 노트르담 대성당 재개관 2주년을 맞아 현대 화가 클레르 타부레의 새 스테인드글라스 6점이 공개됐습니다.
-  2019년 화재에서 멀쩡히 살아남은 비올레 르 뒤크의 19세기 창을 교체한 결정을 둘러싼 문화유산 복원 논쟁을 짚어봅니다.
+description: 2026년 12월 7일 파리 노트르담 대성당 재개관 2주년을 맞아 현대 화가 클레르 타부레의 새 스테인드글라스 6점이 공개됐습니다. 2019년 화재에서 멀쩡히
+  살아남은 비올레 르 뒤크의 19세기 창을 교체한 결정을 둘러싼 문화유산 복원 논쟁을 짚어봅니다.
 pubDate: '2026-12-08T07:15:00+09:00'
 category: 세계·문화
 tags:
@@ -16,17 +16,18 @@ tags:
 translationSlug: notre-dame-cathedral-new-contemporary-stained-glass-controversy-2026
 heroImage: /images/tue-nd-exterior.jpg
 heroAlt: '파리 센강 변에 자리한 고딕 건축의 걸작 노트르담 대성당 외관 전경 (사진: Uoaei1, CC BY-SA 4.0)'
-sourceNote: BBC World·가디언·워싱턴포스트 보도(2026년 12월 7일) 및 노트르담 대성당 복원 공식 기구(Rebâtir Notre-Dame
-  de Paris) 발표 자료를 교차 확인해 재구성했습니다.
+sourceNote: BBC World·가디언·워싱턴포스트 보도(2026년 12월 7일) 및 노트르담 대성당 복원 공식 기구(Rebâtir Notre-Dame de Paris) 발표
+  자료를 교차 확인해 재구성했습니다.
 affiliateItems:
 - badge: 추천 도서 · 건축사·파리 문화유산
   title: 노트르담 대성당과 유럽 고딕 건축·문화유산 도서 살펴보기
   subtitle: 고딕 성당의 스테인드글라스 예술, 비올레 르 뒤크와 문화재 복원 철학을 다룬 인문서 검색
   url: https://www.yes24.com/Product/Search?domain=ALL&query=%EB%85%B8%ED%8A%B8%EB%A5%B4%EB%8B%B4+%EB%8C%80%EC%84%B1%EB%8B%B9+%EA%B3%A0%EB%94%95+%EA%B1%B4%EC%B6%95+%EC%8A%A4%ED%85%8C%EC%9D%B8%EB%93%9C%EA%B8%80%EB%9D%BC%EC%8A%A4
   buttonText: 관련 도서 보기 →
-affiliateDisclosure: '안내: 본 글은 공개된 해외 언론 보도와 프랑스 문화유산 복원 발표를 바탕으로 작성된 세계 문화 교양 콘텐츠입니다.
-  추천 링크는 추가 독서를 돕기 위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
+affiliateDisclosure: '안내: 본 글은 공개된 해외 언론 보도와 프랑스 문화유산 복원 발표를 바탕으로 작성된 세계 문화 교양 콘텐츠입니다. 추천 링크는 추가 독서를 돕기
+  위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
 draft: false
+noindex: true
 ---
 
 2019년 대형 화재의 상처를 딛고 다시 문을 연 지 정확히 2년 만인 <strong>2026년 12월 7일</strong>, 프랑스 파리 **노트르담 대성당** 남쪽 측면 예배당에 눈부신 원색의 빛이 쏟아져 들어왔습니다. 에마뉘엘 마크롱 프랑스 대통령과 로랑 울리히 파리 대주교가 현대 미술가 <strong>클레르 타부레(Claire Tabouret)</strong>의 <strong>새 현대 스테인드글라스 창 6점</strong>을 공식 공개한 것입니다.

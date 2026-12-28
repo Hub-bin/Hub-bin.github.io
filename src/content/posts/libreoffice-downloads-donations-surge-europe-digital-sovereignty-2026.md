@@ -1,9 +1,8 @@
 ---
 lang: ko
 title: 유럽에 번지는 '탈(脫) 미국 빅테크' 물결 — 리브레오피스(LibreOffice) 월 600만 다운로드·후원 71% 폭증의 배경
-description: 2026년 12월 도큐먼트 재단 집계에서 오픈소스 오피스 리브레오피스(LibreOffice) 월간 다운로드가 600만 건(+61.6%),
-  개인 후원이 71.4% 급증했습니다. 유럽 공공기관의 '디지털 주권' 움직임과 강제 AI 기능 없는 LibreOffice 26.8 흥행 배경을
-  분석합니다.
+description: 2026년 12월 도큐먼트 재단 집계에서 오픈소스 오피스 리브레오피스(LibreOffice) 월간 다운로드가 600만 건(+61.6%), 개인 후원이 71.4%
+  급증했습니다. 유럽 공공기관의 '디지털 주권' 움직임과 강제 AI 기능 없는 LibreOffice 26.8 흥행 배경을 분석합니다.
 pubDate: '2026-12-12T18:00:00+09:00'
 category: 세계·문화
 tags:
@@ -16,19 +15,18 @@ tags:
 - 테크트렌드
 translationSlug: libreoffice-downloads-donations-surge-europe-digital-sovereignty-2026
 heroImage: /images/wk2-lib-logo.png
-heroAlt: '오픈소스 문서 편집 소프트웨어 리브레오피스 라이터(LibreOffice Writer) 실행 화면 (사진: Hérisson grognon,
-  CC BY-SA 4.0)'
-sourceNote: 도큐먼트 재단(The Document Foundation) 2026년 12월 공식 통계 및 해커뉴스·슬래시닷·디지털투데이 보도를
-  교차 확인해 재구성했습니다.
+heroAlt: '오픈소스 문서 편집 소프트웨어 리브레오피스 라이터(LibreOffice Writer) 실행 화면 (사진: Hérisson grognon, CC BY-SA 4.0)'
+sourceNote: 도큐먼트 재단(The Document Foundation) 2026년 12월 공식 통계 및 해커뉴스·슬래시닷·디지털투데이 보도를 교차 확인해 재구성했습니다.
 affiliateItems:
 - badge: 추천 도서 · 오픈소스·디지털 주권
   title: 오픈소스 소프트웨어와 글로벌 IT 플랫폼 주권 도서 살펴보기
   subtitle: 빅테크 종속(Lock-in) 문제, 유럽 데이터 규제, 자유 소프트웨어 생태계를 다룬 교양서 검색
   url: https://www.yes24.com/Product/Search?domain=ALL&query=%EC%98%A4%ED%94%88%EC%86%8C%EC%8A%A4+%EB%94%94%EC%A7%80%ED%84%B8+%EC%A3%BC%EA%B6%8C+%EB%B9%85%ED%85%8C%ED%81%AC+%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4
   buttonText: 관련 도서 보기 →
-affiliateDisclosure: '안내: 본 글은 공개된 오픈소스 재단 통계와 해외 테크 보도를 바탕으로 작성된 IT·세계 문화 분석 콘텐츠입니다.
-  추천 링크는 추가 독서를 돕기 위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
+affiliateDisclosure: '안내: 본 글은 공개된 오픈소스 재단 통계와 해외 테크 보도를 바탕으로 작성된 IT·세계 문화 분석 콘텐츠입니다. 추천 링크는 추가 독서를 돕기
+  위한 링크이며 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
 draft: false
+noindex: true
 ---
 
 구독형 클라우드 오피스와 강제 탑재되는 생성형 AI 기능에 피로감을 느끼는 사용자가 늘어나는 가운데, 유럽을 중심으로 <strong>무료 오픈소스 문서 도구 '리브레오피스(LibreOffice)'가 역사상 최대 규모의 제2전성기</strong>를 맞고 있습니다.

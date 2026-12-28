@@ -28,6 +28,7 @@ const posts = defineCollection({
     affiliateDisclosure: z.string().optional(),
     recommendedTool: z.string().optional(),
     xShare: z.boolean().default(false),
+    noindex: z.boolean().default(false),
     draft: z.boolean().default(false),
   }),
 });

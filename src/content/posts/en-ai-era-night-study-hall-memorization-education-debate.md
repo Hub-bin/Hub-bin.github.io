@@ -1,10 +1,10 @@
 ---
 lang: en
-title: 'From Night Study Halls to Generative AI: Why East Asia''s Memorization-Heavy
-  School Culture Faces Its Biggest Reckoning'
-description: A viral Korean online debate joking that mandatory night study halls
-  ('Yaja') became obsolete overnight in the age of AI reflects a deeper shift. Here
-  is how traditional rote-learning systems collide with OECD Education 2030 skills.
+title: 'From Night Study Halls to Generative AI: Why East Asia''s Memorization-Heavy School Culture Faces
+  Its Biggest Reckoning'
+description: A viral Korean online debate joking that mandatory night study halls ('Yaja') became obsolete
+  overnight in the age of AI reflects a deeper shift. Here is how traditional rote-learning systems collide
+  with OECD Education 2030 skills.
 pubDate: '2026-12-02T09:00:00+09:00'
 category: Trends & Economy
 tags:
@@ -15,21 +15,12 @@ tags:
 - FutureOfWork
 translationSlug: ai-era-night-study-hall-memorization-education-debate
 heroImage: /images/edu-korea-classroom.jpg
-heroAlt: 'Rows of desks stacked with textbooks inside an East Asian high school classroom
-  (Photo: Kychn, CC BY-SA 4.0, Wikimedia Commons)'
-sourceNote: Inspired by a widely shared South Korean online discussion on AI and mandatory
-  night study halls, cross-checked against historical education reforms and OECD Education
-  2030 / PISA frameworks.
-affiliateItems:
-- badge: Recommended Reading
-  title: Books on Education Reform & Critical Thinking in the AI Era
-  subtitle: Explore how schools worldwide are shifting from standardized testing toward
-    curiosity, inquiry, and AI literacy.
-  url: https://www.amazon.com/s?k=education+reform+AI+era+critical+thinking+future+of+learning
-  buttonText: Explore Books →
-affiliateDisclosure: 'Note: Further reading links may include affiliate links at no
-  extra cost to you.'
+heroAlt: 'Rows of desks stacked with textbooks inside an East Asian high school classroom (Photo: Kychn,
+  CC BY-SA 4.0, Wikimedia Commons)'
+sourceNote: Inspired by a widely shared South Korean online discussion on AI and mandatory night study
+  halls, cross-checked against historical education reforms and OECD Education 2030 / PISA frameworks.
 draft: false
+noindex: true
 ---
 
 A blunt, half-joking post recently struck a deep nerve across South Korean online forums: <strong>"What cultural habit turned out to be the biggest waste of energy once the AI era arrived? Mandatory night study halls."</strong>

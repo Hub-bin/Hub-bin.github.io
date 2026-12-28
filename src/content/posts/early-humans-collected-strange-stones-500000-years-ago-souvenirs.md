@@ -1,8 +1,8 @@
 ---
 lang: ko
 title: 50만 년 전 초기 인류는 왜 쓸모없는 '예쁜 돌과 화석'을 주워 모았을까? 인류 최초 기념품의 비밀
-description: 텔아비브대와 옥스퍼드대 공동 연구진이 국제 학술지 Evolutionary Anthropology에 발표한 연구에 따르면, 50만
-  년 전 선사시대 인류는 색깔 있는 조약돌과 화석을 '기념품'처럼 수집했습니다. 이 습관이 인간 기억과 정체성을 어떻게 진화시켰는지 정리했습니다.
+description: 텔아비브대와 옥스퍼드대 공동 연구진이 국제 학술지 Evolutionary Anthropology에 발표한 연구에 따르면, 50만 년 전 선사시대 인류는 색깔 있는
+  조약돌과 화석을 '기념품'처럼 수집했습니다. 이 습관이 인간 기억과 정체성을 어떻게 진화시켰는지 정리했습니다.
 pubDate: '2026-12-02T14:35:00+09:00'
 category: 세계·문화
 tags:
@@ -13,10 +13,9 @@ tags:
 - 인간기억
 translationSlug: early-humans-collected-strange-stones-500000-years-ago-souvenirs
 heroImage: /images/stone-colorful-pebbles.jpg
-heroAlt: '자연의 빛깔과 결을 간직한 해안가의 매끄러운 조약돌과 바위 풍경 (사진: Kirt Edblom, CC BY-SA 2.0, Wikimedia
-  Commons)'
-sourceNote: ScienceDaily의 2026년 11월 29일 보도를 바탕으로, 텔아비브대학교와 옥스퍼드대학교 공동 연구진이 Evolutionary
-  Anthropology에 발표한 선사시대 수집 유물(케셈 동굴·사크닌 계곡) 연구 내용을 교차 확인해 정리했습니다.
+heroAlt: '자연의 빛깔과 결을 간직한 해안가의 매끄러운 조약돌과 바위 풍경 (사진: Kirt Edblom, CC BY-SA 2.0, Wikimedia Commons)'
+sourceNote: ScienceDaily의 2026년 11월 29일 보도를 바탕으로, 텔아비브대학교와 옥스퍼드대학교 공동 연구진이 Evolutionary Anthropology에
+  발표한 선사시대 수집 유물(케셈 동굴·사크닌 계곡) 연구 내용을 교차 확인해 정리했습니다.
 affiliateItems:
 - badge: 추천 도서 · 인류학·고고학
   title: 인류의 기원과 고고학·진화심리학 교양 도서 살펴보기
@@ -25,6 +24,7 @@ affiliateItems:
   buttonText: 관련 도서 보기 →
 affiliateDisclosure: '안내: 추천 링크는 추가 독서를 돕기 위한 링크이며, 추후 제휴 링크 적용 시 소정의 수수료가 발생할 수 있습니다.'
 draft: false
+noindex: true
 ---
 
 바닷가 여행을 갔다가 반짝이는 조약돌이나 조개껍데기를 주머니에 슬쩍 넣어 온 경험, 누구나 한 번쯤 있을 것입니다. 실용적인 쓸모는 전혀 없는데도 그 작은 물건을 보면 여행지의 풍경과 함께했던 사람이 생생하게 떠오르곤 합니다.
