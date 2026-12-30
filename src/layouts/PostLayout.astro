@@ -203,7 +203,7 @@ const articleJsonLd = {
           <div class="tag-list" style="margin-top: 0;" aria-label="Tags">
             {tags.map((tag) => (
               <a
-                href={isEn ? withBase('/en/archive/') : withBase(`/tags/${toUrlSlug(tag)}/`)}
+                href={isEn ? withBase('/en/archive/') : noindex ? withBase('/archive/') : withBase(`/tags/${toUrlSlug(tag)}/`)}
                 class="tag-chip"
               >
                 #{tag}

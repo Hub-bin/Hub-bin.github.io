@@ -4,16 +4,23 @@ import PostLayout from '../../../layouts/PostLayout.astro';
 import { getCleanSlug, getPublishedPosts, getRelatedPosts, type BlogPost } from '../../../lib/posts';
 
 export async function getStaticPaths() {
-  const posts = await getPublishedPosts('en');
-  return posts.map((post, index) => ({
-    params: { slug: getCleanSlug(post) },
-    props: {
-      post,
-      allPosts: posts,
-      newerPost: index > 0 ? posts[index - 1] : null,
-      olderPost: index < posts.length - 1 ? posts[index + 1] : null,
-    },
-  }));
+  const allPosts = await getPublishedPosts('en', new Date(), { includeNoindex: true });
+  const indexablePosts = allPosts.filter((p) => !p.data.noindex);
+  const indexablePos = new Map(indexablePosts.map((p, idx) => [p.id, idx]));
+
+  return allPosts.map((post) => {
+    const idx = indexablePos.get(post.id);
+    return {
+      params: { slug: getCleanSlug(post) },
+      props: {
+        post,
+        allPosts: indexablePosts,
+        newerPost: idx !== undefined && idx > 0 ? indexablePosts[idx - 1] : null,
+        olderPost:
+          idx !== undefined && idx < indexablePosts.length - 1 ? indexablePosts[idx + 1] : null,
+      },
+    };
+  });
 }
 
 interface Props {

@@ -20,18 +20,24 @@ export function getTranslationPath(post: BlogPost): string | undefined {
 }
 
 /**
- * 예약 발행 + 언어별 필터:
+ * 예약 발행 + 언어별 + 색인 대상 필터:
  * - draft === true 인 글 제외
+ * - 기본값(includeNoindex: false)에서는 noindex === true 인 레거시 글 제외
+ *   (홈, 아카이브, 카테고리, 태그, 도구, RSS 등 모든 탐색·피드 표면에서 자동 숨김;
+ *    개별 포스트 라우트만 includeNoindex: true 로 직접 URL 접근을 유지)
  * - pubDate가 현재 빌드 시각(now)보다 미래인 글 제외
  * - lang 지정 시 해당 언어 글만 반환 (기본 'ko')
  */
 export async function getPublishedPosts(
   lang: PostLang = 'ko',
-  now: Date = new Date()
+  now: Date = new Date(),
+  options: { includeNoindex?: boolean } = {}
 ): Promise<BlogPost[]> {
   const includeFuture = import.meta.env.INCLUDE_FUTURE_POSTS === 'true';
+  const includeNoindex = options.includeNoindex ?? false;
   const posts = await getCollection('posts', ({ data }) => {
     if (data.draft) return false;
+    if (!includeNoindex && data.noindex) return false;
     if ((data.lang ?? 'ko') !== lang) return false;
     if (includeFuture) return true;
     return data.pubDate.getTime() <= now.getTime();
@@ -43,7 +49,7 @@ export async function getPublishedPosts(
 export function getRelatedPosts(current: BlogPost, allPosts: BlogPost[], limit = 3): BlogPost[] {
   const currentTags = new Set(current.data.tags);
   return allPosts
-    .filter((post) => post.id !== current.id)
+    .filter((post) => post.id !== current.id && !post.data.noindex)
     .map((post) => {
       let score = 0;
       if (post.data.category === current.data.category) score += 2;
