@@ -395,7 +395,7 @@ const companionsByTool = new Map(
       <div class="tool-controls">
         <label class="tool-field">
           <span>{isEn ? 'Loan Principal ($)' : '대출 원금 (만 원)'}</span>
-          <input id="loan-principal" type="number" min="100" step="500" value={isEn ? '300000' : '30000'} />
+          <input id="loan-principal" type="number" min="500" step="500" value={isEn ? '300000' : '30000'} />
         </label>
         <label class="tool-field">
           <span>{isEn ? 'Current Annual Interest Rate (%)' : '현재 연 대출 금리 (%)'}</span>
@@ -1274,6 +1274,7 @@ const companionsByTool = new Map(
       if (rEl) rEl.textContent = `${baseRate.toFixed(1)}%`;
       if (yEl) yEl.textContent = isEn ? `${years} yrs` : `${years}년`;
       if (sEl) sEl.textContent = `+${shock.toFixed(2)}%p`;
+      loanShockBtns.forEach((b) => b.classList.toggle('active', Number(b.dataset.loanShock) === shock));
 
       const nowM = monthlyEqualPayment(P, baseRate, months);
       const shockedRate = baseRate + shock;
